@@ -4,7 +4,7 @@ All three packs avoid YEAR/NYMHS conflation and cite real papers with caveats, y
 
 ## 1. Hi-Lite — 7.40/10
 - **N 6 (25%):** Only 70% NYMHS and >2,200 HPB peer supporters; empty survey; no evidence peer-reply freezing drives harm.
-- **F 8 (25%):** Credible IHL/PSL channel, constrained JSON; `preview.png` buries `995` under step 3 and mocks an infeasible lockscreen overlay.
+- **F 8 (25%):** Credible IHL/PSL channel, constrained JSON; `preview.png` buries `995` under step 3 and mocks an infeasible lockscreen.
 - **E 8 (20%):** Strongest anchor (Sharma et al. 2023 HAILEY), honest untested-adaptation caveat, clear no-rewrite wedge.
 - **S 8 (20%):** Best pilot (vs static tip card, blinded ratings, helper WHO-5), lacking a named rubric and power plan.
 - **P 7 (10%):** Sharp 1:14 am hook and restrained claims, hurt by wireframe drift.
@@ -21,7 +21,7 @@ All three packs avoid YEAR/NYMHS conflation and cite real papers with caveats, y
 **Question:** Which validated rubric will blinded raters score, and how will you separate skill gain from in-app scaffolding?
 
 ## 2. Parrot First — 7.05/10
-- **N 8 (25%):** Cleanest SG epidemiology (NYMHS, NPHS, mortality, 1771, NUH/IMH waits), though pediatric waits mismatch an 18+ pilot; survey empty.
+- **N 8 (25%):** Cleanest SG epidemiology (NYMHS, NPHS, mortality, 1771, NUH/IMH waits); pediatric waits mismatch an 18+ pilot; survey empty.
 - **F 7 (25%):** Realistic 18+ consent, clipboard handoff; unconfirmed mindline alignment and abuse edge cases remain risky.
 - **E 6 (20%):** Candid about the evidence gap, yet pads five adjacent studies and contradicts "verbatim echo" in `preview.png`.
 - **S 7 (20%):** Validated GHSQ plus info-card control, but 7-day contact is underpowered in a general sample.
@@ -33,7 +33,7 @@ All three packs avoid YEAR/NYMHS conflation and cite real papers with caveats, y
 
 **Bad:**
 - `PACK.md`: *"Grounded in Help-Seeking Research"* and *"a verbatim echo the student can edit."* No trial tests AI self-rehearsal; `preview.png` rewrites `"um hi..."` into `"Hi, I haven't been okay lately. Can we talk?"`
-- Detecting a 7-day contact lift requires far larger N unless recruiting distressed students—risking a false-negative kill.
+- Detecting a 7-day contact lift needs far larger N unless recruiting distressed students—risking a false-negative kill.
 - Mixes pediatric specialist wait/no-show friction with young-adult WhatsApp initiation.
 
 **Question:** What baseline 7-day contact rate powers your pilot, and how is Pip's polished rewrite still a verbatim echo?
@@ -50,11 +50,11 @@ All three packs avoid YEAR/NYMHS conflation and cite real papers with caveats, y
 - Excludes trauma/abuse and avoids presenting the tally as a validated score.
 
 **Bad:**
-- `PACK.md`: *"In Kai’s week? Most never hatch."* Sells LaFreniere's N=29 GAD result as pop-psych; `preview.png` shows only `"didn't happen"`, biasing an unfalsifiable worry (`"letting mum down ×8"`).
-- `PACK.md`: *"Confirm age suitability before using the past-week PSWQ pre/post"* — uncontrolled pre/post across prelims is confounded by exams ending; under-18s need PSWQ-C.
+- `PACK.md`: *"In Kai’s week? Most never hatch."* Sells LaFreniere's N=29 GAD result as pop-psych; `preview.png` shows only `"didn't happen"`, biasing `"letting mum down ×8"`.
+- `PACK.md`: *"Confirm age suitability before using the past-week PSWQ pre/post"* — uncontrolled prelims pre/post is confounded by exams ending; under-18s need PSWQ-C.
 - Bundles postponement, outcome checks, action planning, and Kross distancing without isolating mechanisms.
 
-**Question:** How do you separate app effects from exams ending in an uncontrolled PSWQ pilot, and how does `"letting mum down"` "hatch" overnight?
+**Question:** How do you separate app effects from exams ending in an uncontrolled PSWQ pilot, and how does `"letting mum down"` hatch overnight?
 
 ## 4. Ranking & Bench
 1. **Hi-Lite (7.40):** Best evidence-mechanism fit; only evaluable pilot.
