@@ -56,3 +56,4 @@
 - 2026-12-08 13:13 panel: NYC done (Hi-Lite 7.50, Parrot 7.10, Worry Bird 6.45). Wireframe nits to fix: Hi-Lite crisis card must put 995 first; Parrot must show 'not mindline' + keep user's own words; Worry Bird hatch-check should crack a concrete prediction, not 'letting mum down'.
 - 2026-12-08 13:15 orchestrator wireframe fixes from NYC panel: Hi-Lite crisis card now '995 first'; Parrot role label 'practice partner · not mindline' + echo labelled 'your words, 2nd try'; Worry Bird hatch-check now cracks a concrete prediction ('blank out in the paper'). Previews refreshed, 0 console errors.
 - 2026-12-08 13:15 panel: youth founder done (Worry Bird 7.65 + gut 8.5 = their winner; Hi-Lite 7.75 gut 7.0; Parrot 7.45 gut 6.5).
+- 2026-12-08 13:19 heartbeat: stage 10 (5-persona panel done; FINAL_EVAL being written), 3 finalists; queued note to orchestrator to address gen2-finalists-review; review thread idle/up to date.
