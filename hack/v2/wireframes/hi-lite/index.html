@@ -54,8 +54,8 @@
   /* 3: Heavy-text coach (WOW 1 — big highlight squeak + Nib + ONE move, no rewrite) */
   .draft-stage { --hl-x: 18px; --hl-y: 56px; --hl-w: 184px; position: relative; padding: 34px 20px 26px; border-radius: 20px; background: var(--soft); border: 1.5px solid var(--line); }
   .draft-text { margin: 0; font-size: 24px; line-height: 1.48; font-weight: 600; letter-spacing: -0.015em; }
-  .hl-wrap { position: relative; display: inline-block; padding: 0 4px; z-index: 1; }
-  .hl-bar { position: absolute; left: -4px; right: -4px; bottom: -1px; height: 1em; background: var(--accent); border-radius: 6px; z-index: -1; transform-origin: left center; transform: scaleX(1) rotate(-1deg); }
+  .hl-wrap { position: relative; display: inline-block; padding: 0 5px; margin-right: 1px; z-index: 1; }
+  .hl-bar { position: absolute; left: 0; right: 0; bottom: -1px; height: 1em; background: var(--accent); border-radius: 6px; z-index: -1; transform-origin: left center; transform: scaleX(1) rotate(-1deg); }
   .squeak-mark { position: absolute; right: -64px; top: -27px; display: inline-flex; align-items: center; gap: 3px; font-size: 14px; font-weight: 800; font-style: italic; color: var(--ink); letter-spacing: -0.01em; pointer-events: none; transform: rotate(-6deg); opacity: 1; }
   .squeak-mark svg { width: 20px; height: 20px; flex: none; }
   .sweeper { position: absolute; left: calc(var(--hl-x) - 34px); top: calc(var(--hl-y) - 8px); width: 72px; pointer-events: none; opacity: 0; z-index: 3; transform-origin: 36px 8px; }

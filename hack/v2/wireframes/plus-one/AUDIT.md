@@ -12,3 +12,4 @@
 - **Console errors:** `0` across all 6 static screens (`?screen=0..4,safety&static=1`) and interactive walkthrough.
 - **Layout / overflow:** `0` overflow or clipping across all 6 screens in `390×780` frame (`scrollHeight === clientHeight`).
 - **Artifacts updated:** `index.html`, `README.md`, `preview.png` (3×2 contact sheet, 1410×1776), `AUDIT.md`.
+- Orchestrator post-panel fix (21:00): time and place removed from the pass and Wingman card ("Time & place: in your chat"), matching PACK/SPEC privacy; 'poly FYP & prelims' → 'FYP started'. Re-checked in headless Chrome.

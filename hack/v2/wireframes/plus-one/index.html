@@ -215,11 +215,7 @@
             <span class="ticket-lock">No reason shared</span>
           </div>
           <p class="ticket-msg" id="ticketMsg">"Can you come with me somewhere on Wed? Zero questions."</p>
-          <div class="place-row" role="group" aria-label="Neutral meeting place">
-            <span>Wed 3:30pm ·</span>
-            <button class="place-pill" data-place="meet at canteen" aria-pressed="true" type="button">meet at canteen</button>
-            <button class="place-pill" data-place="MRT gantry" aria-pressed="false" type="button">MRT gantry</button>
-          </div>
+          <div class="place-row"><span>Time &amp; place: in your chat</span></div>
           <div class="ticket-tags" id="ticketTags"></div>
         </div>
       </div>
@@ -239,7 +235,7 @@
       <div class="pango-wrap" data-pango="walk"></div>
       <div class="wing-card">
         <div class="wing-meta">
-          <div class="wing-when" id="wingWhen">Wed 3:30pm · meet at canteen</div>
+          <div class="wing-when" id="wingWhen">Time &amp; place: in your chat</div>
           <div class="ticket-tags" id="wingTags"></div>
         </div>
         <ol class="move-list">
@@ -267,7 +263,7 @@
       <div class="door-col">
         <div class="door-card">
           <div class="door-dest"><span id="doorDest">School counsellor booking</span><span>Local only</span></div>
-          <p class="door-line" id="doorLine">"Hi, struggling since poly FYP &amp; prelims. Can I book a slot this week?"</p>
+          <p class="door-line" id="doorLine">"Hi, struggling since FYP started. Can I book a slot this week?"</p>
           <button class="btn-secondary" id="copyOpenBtn" type="button">Copy line &amp; open booking</button>
           <div class="status-note is-live" id="copyNote" aria-live="polite"></div>
         </div>
@@ -366,7 +362,7 @@
     },
     tutor: {
       dest: "Message tutor / form teacher",
-      line: '"Hi Cher, struggling since poly FYP & prelims. Could we talk for 10 mins?"',
+      line: '"Hi Cher, struggling since FYP started. Could we talk for 10 mins?"',
       cta: "Copy line & open email",
       opened: "Copied locally · email draft ready",
       act: "Messaged tutor with your +1",
@@ -375,7 +371,7 @@
     },
     counsellor: {
       dest: "School counsellor booking",
-      line: '"Hi, struggling since poly FYP & prelims. Can I book a slot this week?"',
+      line: '"Hi, struggling since FYP started. Can I book a slot this week?"',
       cta: "Copy line & open booking",
       opened: "Copied locally · booking page ready",
       act: "Walked in with your +1",
@@ -558,7 +554,7 @@
     $("ticketMsg").textContent = hasZeroQ
       ? '"Can you come with me somewhere on Wed? Zero questions."'
       : '"Can you come with me somewhere on Wed?"';
-    $("wingWhen").textContent = `Wed 3:30pm · ${place}`;
+    $("wingWhen").textContent = "Time & place: in your chat";
     const html = list.map(t => `<span class="mini-tag">${t}</span>`).join("");
     $("ticketTags").innerHTML = html;
     $("wingTags").innerHTML = html;
