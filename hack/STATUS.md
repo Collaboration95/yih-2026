@@ -66,3 +66,7 @@
 - 2026-12-08 13:39 heartbeat: ALL STAGES COMPLETE, 3 finalists + ~20 bench; summary posted to user; heartbeat paused (deadline reminder 9 Dec 07:00 still active).
 - 2026-12-08 19:51 BUILD PHASE started: apps/BUILD_BRIEF.md (Vite+React+TS, Vite-plugin /api/llm adapter, key server-side from .env.local, scripted demo mode default, deterministic safety.ts, playwright-core shots), root README run table. Ports: hi-lite 5181, worry-bird 5182, parrot-first 5183. Launching 3 Opus implementers in parallel.
 - 2026-12-08 19:58 BUILD RESTRUCTURE (user): one repo + one Opus T3 thread per finalist (Collaboration95/hi-lite, worry-bird, parrot-first). Codex+Neon code, GPT-6.2 Sol xhigh/priority checks, Opus UI/UX; loop until 07:00 then 2 videos each. yih-2026 orchestrator told to cancel its apps/ build.
+- 2026-12-08 20:11 hb hi-lite: R1 merging (PWA, 5 delegates), no score yet; BLOCKED keys
+- 2026-12-08 20:11 hb worry-bird: R1 running (PWA, 6 delegates, flow shots pass), no score yet
+- 2026-12-08 20:11 hb parrot-first: R1 Sol FAIL (safety recall) → R2 hardening, est 4.5/10; BLOCKED keys
+- 2026-12-08 20:11 hb: OPENAI + ELEVENLABS keys from voice-hk/.env rejected (expired/invalid); asked user for fresh keys
