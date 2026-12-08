@@ -39,3 +39,4 @@
 - 2026-12-08 12:49 review: astra-gen2-blind-spots (first-chair, clock-out-clip KEEP; two-beat KILL: one message can't establish safety). SAFETY DESIGN UPDATED in all 3 SPECs: persistent 'talk to a person now' button; ambiguous input → check-in with help visible, never cleared by 'just venting'.
 - 2026-12-08 12:50 stage 6: hi-lite PACK.md done (storyboard, wow, paper slide, Q&A, comparison, cost). Astra fact-check + apply-fixes launched.
 - 2026-12-08 12:50 stage 6: parrot-first PACK.md done. Astra fact-check + apply-fixes launched.
+- 2026-12-08 12:52 stage 6: worry-bird PACK.md done. Astra fact-check + apply-fixes launched. All 3 packs drafted.
