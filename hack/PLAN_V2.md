@@ -20,11 +20,11 @@ Work lives in `hack/v2/`. Never delete v1 work.
 
 ## Phase B: three Opus build loops (as soon as TOP3 is ready → 07:00 Wed)
 There is one public GitHub repo and one Opus T3 thread per finalist. The brief template is in `hack/v2/BUILD_THREAD_BRIEF_TEMPLATE.md`. In short:
-- **Coding:** Codex (Terra/Astra) and Gemini 4 Neon swarms.
-- **Checking:** GPT-6.2 Sol (xhigh, priority) for correctness and safety; GPT-6.2 Astra for review.
+- **Coding:** Gemini 4 Neon swarms write all the code. There's no code review: it just has to work.
+- **UI/UX audit:** GPT-6.2 Sol (xhigh, priority) and GPT-6.2 Astra audit UI/UX only.
 - **UI/UX:** Opus, styled on Prompt-Fu.
 - **README:** in Prompt-Fu's "golden" format.
-- **Each loop:** build → check → judge panel → EVAL → repeat. Each thread runs its own heartbeat.
+- **Each loop:** build → smoke-check → UI/UX audit → judge panel → EVAL → repeat. Each thread runs its own heartbeat.
 - **Deploy:** AWS Lightsail (needs IAM permission; see STATUS). The fallback is a Tailscale Funnel link.
 
 ## Phase C: media (07:00 → about 10:30 Wed)
