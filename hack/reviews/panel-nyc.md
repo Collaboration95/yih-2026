@@ -3,8 +3,8 @@
 *Lens: National Mental Health & Well-being Strategy 2023 (Tiered Care), MOE/IHL peer support, mindline 1771, school scale, PDPA/minors, headline risk.*
 
 ## 1. Hi-Lite (7.50/10)
-- **N (25%) 7:** Targets the Tier 1 gap between HPB/MOE training and 1 am texts; survey blank, no verified "friends first" stat.
-- **F (25%) 7:** Realistic IHL wedge (~S$380–620/yr), but cloud proxy exposes accidental friend pastes under PDPA; practitioner review unbudgeted.
+- **N (25%) 7:** Targets the Tier 1 gap between HPB/MOE training and 1 am texts; survey blank, lacks "friends first" stat.
+- **F (25%) 7:** Realistic IHL wedge (~S$380–620/yr), but cloud proxy exposes accidental friend pastes (PDPA); practitioner review unbudgeted.
 - **E (20%) 8:** Extends MOE PSL and HPB networks without duplicating mindline.sg; HAILEY-inspired highlight-only constraint is disciplined.
 - **S (20%) 8:** Best institutional home (IHL wellness, HPB refreshers, PSL onboarding), blind-rated vignette pilot, helper WHO-5 safeguard.
 - **P (10%) 8:** Crisp 1:14 am hook, grey cap-shut shift, candid caveats; fix wireframe crisis mismatch.
@@ -22,7 +22,7 @@
 
 ## 2. Parrot First (7.10/10)
 - **N (25%) 8:** Best public-sector framing (70% gap, 39k mindline contacts, 26-day NUH/IMH waits, 14% no-shows) at Tier 1→2; survey blank.
-- **F (25%) 6:** Low infra (~S$106–375/yr) and 18+ start, but unendorsed AI fronting mindline 1771 risks brand confusion, delay, and roleplay errors.
+- **F (25%) 6:** Cheap infra (~S$106–375/yr) and 18+ start, but unendorsed AI fronting mindline 1771 risks confusion, delay, and roleplay errors.
 - **E (20%) 7:** Complements mindline 1771 and campus booking pages, though brief LLM rehearsal sits near ChatGPT and lacks youth trials.
 - **S (20%) 7:** Controlled pilot (GHSQ + 7-day contact) and logical MOHT/IHL home; under-18 scale needs MOE/MOHT sign-off and S$2k–5k/yr audits.
 - **P (10%) 8:** Strong "leave the app for a human" climax and Q&A, undercut by wireframe drift.
@@ -41,8 +41,8 @@
 ## 3. Worry Bird (6.45/10)
 - **N (25%) 7:** Grounded in NYMHS anxiety (33.8%–34.1%), NYC's top stressor (studies), NS book-in; survey blank, crowded space.
 - **F (25%) 6:** Manual local mode is PDPA-sensible, yet cloud-clustering minors' worries hits MOE consent friction and week-3 drop-off.
-- **E (20%) 6:** Closest to Finch, Worry Watch, WorryTree, and mindline self-help; Singlish clustering is neat, evidence thin (small effects; N=29 GAD).
-- **S (20%) 6:** Honest <25% week-3 kill switch, but S$500–1,500/yr school SaaS misreads MOE procurement and needs subsidy at full use.
+- **E (20%) 6:** Closest to Finch, Worry Watch, WorryTree, mindline self-help; neat clustering, thin evidence (small effects; N=29 GAD).
+- **S (20%) 6:** Honest <25% week-3 kill switch, but S$500–1,500/yr school SaaS misreads MOE procurement and needs subsidy.
 - **P (10%) 8:** Best visual polish and recall (`13 became 2`), though one wireframe creates clinical risk.
 
 **Better than typical:**

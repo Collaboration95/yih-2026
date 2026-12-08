@@ -53,3 +53,4 @@
 - 2026-12-08 13:07 orchestrator visual check of all 21 wireframe screens (headless Chrome, 0 errors) → contact sheets saved as hack/wireframes/*/preview.png. Launching stage 10 judge-persona panel (5 Neon personas).
 - 2026-12-08 13:12 panel: practitioner done (Hi-Lite 6.95, Parrot 6.55, Worry Bird 5.85).
 - 2026-12-08 13:13 panel: tech/VC done (Hi-Lite 7.35, Worry Bird 7.25, Parrot 6.70).
+- 2026-12-08 13:13 panel: NYC done (Hi-Lite 7.50, Parrot 7.10, Worry Bird 6.45). Wireframe nits to fix: Hi-Lite crisis card must put 995 first; Parrot must show 'not mindline' + keep user's own words; Worry Bird hatch-check should crack a concrete prediction, not 'letting mum down'.
