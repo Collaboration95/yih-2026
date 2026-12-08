@@ -44,3 +44,4 @@
 - 2026-12-08 12:54 stage 7: hi-lite wireframe built (7 screens). Neon UI/UX audit launched.
 - 2026-12-08 12:54 stage 6: hi-lite PACK fact-checked by Astra (21 fixes applied: 995 first on crisis card, privacy honesty, HAILEY figures scoped; cost S$378–618/yr per 1,000 active students).
 - 2026-12-08 12:55 stage 6: parrot-first PACK fact-checked by Astra (13 grouped fixes: MOH 70% wording, Cross 2011 scoped to gatekeepers, CHAT = scheduled assessment, privacy honesty; MOH consultation ran 11 Nov–8 Dec 2026).
+- 2026-12-08 12:56 stage 6: worry-bird PACK fact-checked by Astra (22 fixes: safety rule, Dippel/McGowan/LaFreniere scoped, privacy flow). All 3 packs verified.
