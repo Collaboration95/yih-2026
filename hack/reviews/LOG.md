@@ -1,1 +1,2 @@
 - 2026-12-08 review thread: wrote 00-judge-lens.md and 00-blind-ideas.md (8 blind ideas, citations verified; top: Worry Bird, Kaki Coach). Shortlist not ready yet; waiting for heartbeat.
+- 2026-12-08 review thread: wrote gen1-review.md (6 gen-2 best versions; final 3 = Worry Bird [+Curtain skin, +Flipside module], Hi-Lite, Parrot First [fix impersonation/anchor]; Bet You Wrong benched; flagged 70% framing, parent-gap stat, Cross 2011 misapplied, Telegram privacy contradiction). Fixed my PMC citation error in 00-blind-ideas.md. blind-spots not yet reviewed.
