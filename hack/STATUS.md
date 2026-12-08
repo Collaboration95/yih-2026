@@ -1,3 +1,4 @@
 # STATUS (append-only log; newest at the bottom)
 
 - 2026-12-08 setup: repo + EVENT/RUBRIC/PLAN/IDEAS written. T&Cs read. OPEN: the Mental Health problem statement text is missing and the user needs to paste it.
+- 2026-12-08 12:20 SGT threads launched: orchestrator (Opus 5.5 high) mcp:launch:efed46a9…; review (Opus 5.5 high) mcp:launch:20ad022a…. Heartbeat every 20 min from root thread; deadline reminder 9 Dec 07:00 SGT.
