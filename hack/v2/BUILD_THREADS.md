@@ -8,4 +8,4 @@
 
 Local roots: /Users/speedpowermac/Documents/projects/CODE_MAIN/personal/<slug>. Plus-One got a fresh repo; v1 code in ../parrot-first may be borrowed (read only). Media priority: care-label > plus-one > hi-lite.
 
-Live URLs: care-label https://18-143-177-0.sslip.io · plus-one https://56-10-183-89.sslip.io · hi-lite https://54-251-104-130.sslip.io (v1 until v2 is merged)
+Live URLs (one shared host, yih-care-label @ static IP 54.251.104.130, since 21:41 SGT): landing https://54-251-104-130.sslip.io · care-label https://care-label.54-251-104-130.sslip.io · plus-one https://plus-one.54-251-104-130.sslip.io · hi-lite https://hi-lite.54-251-104-130.sslip.io. Redeploy one app: `deploy/deploy.sh [ref]` in its repo.
