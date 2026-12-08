@@ -15,68 +15,37 @@
   * { box-sizing: border-box; }
   html, body { height: 100%; margin: 0; }
   svg { display: block; width: 100%; height: auto; }
-  body {
-    background: var(--page); color: var(--ink); font-family: var(--font);
-    display: flex; flex-direction: column; align-items: center; justify-content: center;
-    gap: 10px; padding: 14px 12px; -webkit-font-smoothing: antialiased;
-  }
-  .phone {
-    position: relative; width: min(390px, calc(100vw - 24px));
-    height: min(780px, calc(100dvh - 58px));
-    background: var(--surface); border: 2px solid #232428; border-radius: 42px;
-    overflow: hidden; display: grid; user-select: none;
-  }
-  .notch {
-    position: absolute; top: 12px; left: 50%; transform: translateX(-50%);
-    width: 84px; height: 20px; border-radius: 999px; background: #18191b; z-index: 10; pointer-events: none;
-  }
-  .screen {
-    grid-area: 1 / 1; display: none; flex-direction: column; padding: 54px 24px 20px;
-    height: 100%; position: relative; overflow: hidden; background: var(--surface); color: var(--ink);
-  }
+  body { background: var(--page); color: var(--ink); font-family: var(--font); display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 10px; padding: 14px 12px; -webkit-font-smoothing: antialiased; }
+  .phone { position: relative; width: min(390px, calc(100vw - 24px)); height: min(780px, calc(100dvh - 58px)); background: var(--surface); border: 2px solid #232428; border-radius: 42px; overflow: hidden; display: grid; user-select: none; }
+  .notch { position: absolute; top: 12px; left: 50%; transform: translateX(-50%); width: 84px; height: 20px; border-radius: 999px; background: #18191b; z-index: 10; pointer-events: none; }
+  .screen { grid-area: 1 / 1; display: none; flex-direction: column; padding: 54px 24px 20px; height: 100%; position: relative; overflow: hidden; background: var(--surface); color: var(--ink); }
   .screen.active { display: flex; }
   button, textarea { font: inherit; color: inherit; }
   button { background: none; border: 0; cursor: pointer; padding: 0; }
   button:focus-visible, textarea:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; border-radius: 8px; }
-  .btn-primary, .btn-ink {
-    width: 100%; padding: 15px 18px; border-radius: 14px; border: 1.5px solid var(--ink);
-    font-weight: 650; font-size: 16px; letter-spacing: -0.01em; transition: transform 0.14s ease;
-  }
+  .btn-primary, .btn-ink { width: 100%; padding: 15px 18px; border-radius: 14px; border: 1.5px solid var(--ink); font-weight: 650; font-size: 16px; letter-spacing: -0.01em; transition: transform 0.14s ease; }
   .btn-primary { background: var(--accent); color: var(--ink); }
   .btn-ink { background: var(--ink); color: var(--accent); }
   .btn-primary:hover, .btn-ink:hover { transform: translateY(-1px); }
   .btn-ghost { padding: 8px 10px; border-radius: 10px; color: var(--muted); font-size: 14px; font-weight: 500; align-self: flex-start; }
   .btn-ghost:hover { color: var(--ink); background: var(--soft); }
-  .person-btn {
-    align-self: center; margin-top: 10px; padding: 6px 10px; border-radius: 8px;
-    font-size: 13px; font-weight: 500; color: var(--muted); text-decoration: underline; text-underline-offset: 3px;
-  }
+  .person-btn { align-self: center; margin-top: 10px; padding: 6px 10px; border-radius: 8px; font-size: 13px; font-weight: 500; color: var(--muted); text-decoration: underline; text-underline-offset: 3px; }
   .person-btn:hover { color: var(--ink); }
   .label { font-size: 22px; font-weight: 700; letter-spacing: -0.02em; margin: 0; line-height: 1.2; }
   .sub { font-size: 14px; color: var(--muted); margin: 6px 0 0; }
   .spacer { flex: 1; }
   [hidden] { display: none !important; }
 
-  /* 1: 5 situation chips */
+  /* 1–2: Chips + Draft */
   .mascot-top { width: 94px; margin: 4px auto 12px; }
   .screen.active .mascot-hop { animation: enter-hop 0.55s cubic-bezier(.22, 1, .36, 1) both; }
   .chips { display: flex; flex-direction: column; gap: 10px; margin-top: 18px; }
-  .chip {
-    width: 100%; text-align: left; padding: 14px 16px; border-radius: 14px; background: var(--soft);
-    border: 1.5px solid var(--line); font-size: 16px; font-weight: 550; color: var(--ink);
-    transition: border-color 0.14s ease, background 0.14s ease;
-  }
+  .chip { width: 100%; text-align: left; padding: 14px 16px; border-radius: 14px; background: var(--soft); border: 1.5px solid var(--line); font-size: 16px; font-weight: 550; color: var(--ink); transition: border-color 0.14s ease, background 0.14s ease; }
   .chip:hover { border-color: var(--ink); background: #fff; }
   .chip-crisis { background: #ecece7; border-color: #b5b3ab; margin-top: 6px; }
   .chip-crisis:hover { border-color: var(--ink); background: #e3e2dc; }
-
-  /* 2: User's draft */
   .ctx-label { font-size: 13px; color: var(--muted); margin: 0 0 6px; font-weight: 500; }
-  .draft-box {
-    width: 100%; margin-top: 14px; padding: 18px; min-height: 124px; border-radius: 16px;
-    background: var(--soft); border: 1.5px solid var(--ink); font-size: 18px; line-height: 1.5;
-    resize: none; overflow: hidden; user-select: text;
-  }
+  .draft-box { width: 100%; margin-top: 14px; padding: 18px; min-height: 124px; border-radius: 16px; background: var(--soft); border: 1.5px solid var(--ink); font-size: 18px; line-height: 1.5; resize: none; overflow: hidden; user-select: text; }
   .draft-box.good { background: #fff; }
   .quiet-cue { font-size: 13px; color: var(--muted); margin: 12px 2px 0; line-height: 1.4; }
 
@@ -92,50 +61,28 @@
   .wow-play .squeak-note { animation: squeak-pop 0.7s ease 0.3s forwards; }
   .card-stage { margin-top: 28px; display: flex; flex-direction: column; align-items: center; }
   .wow-play .card-stage { animation: card-in 0.42s cubic-bezier(.2, .9, .3, 1) 0.8s both; }
-  .move-card {
-    width: 100%; padding: 18px 40px; border-radius: 16px; background: #fff; border: 2px solid var(--ink);
-    text-align: center; font-size: 17px; font-weight: 700; letter-spacing: -0.01em; position: relative; z-index: 1;
-  }
-  .card-dismiss {
-    position: absolute; top: 50%; right: 10px; transform: translateY(-50%);
-    width: 28px; height: 28px; border-radius: 8px; display: grid; place-items: center;
-    font-size: 16px; color: var(--muted); line-height: 1;
-  }
+  .move-card { width: 100%; padding: 18px 40px; border-radius: 16px; background: #fff; border: 2px solid var(--ink); text-align: center; font-size: 17px; font-weight: 700; letter-spacing: -0.01em; position: relative; z-index: 1; }
+  .card-dismiss { position: absolute; top: 50%; right: 10px; transform: translateY(-50%); width: 28px; height: 28px; border-radius: 8px; display: grid; place-items: center; font-size: 16px; color: var(--muted); line-height: 1; }
   .card-dismiss:hover { color: var(--ink); background: var(--soft); }
   .holder-mascot { width: 118px; margin-top: -4px; position: relative; z-index: 2; border-radius: 14px; }
 
-  /* 4: Balance Beam coach (WOW 2 — "they opened up") */
+  /* 4–5: Balance Beam (WOW 2) + Rewrite */
   .beam-btn { display: block; width: 100%; margin-top: 16px; padding: 6px 0 4px; border-radius: 16px; }
   .beam-wrap { position: relative; height: 172px; display: flex; flex-direction: column; align-items: center; justify-content: flex-end; }
-  .beam-arm {
-    position: absolute; bottom: 54px; left: 50%; width: 264px; margin-left: -132px;
-    display: flex; flex-direction: column; align-items: center;
-    transform-origin: 50% 100%; transform: rotate(11deg);
-  }
+  .beam-arm { position: absolute; bottom: 54px; left: 50%; width: 264px; margin-left: -132px; display: flex; flex-direction: column; align-items: center; transform-origin: 50% 100%; transform: rotate(11deg); }
   .beam-mascot { width: 82px; margin-bottom: -5px; transform: translateX(18px); }
-  .beam-plank {
-    position: relative; width: 100%; height: 5px; border-radius: 999px; background: var(--ink);
-  }
-  .beam-plank::before, .beam-plank::after {
-    content: ""; position: absolute; top: 50%; width: 11px; height: 11px; border-radius: 999px;
-    border: 2.5px solid var(--ink); background: var(--surface); transform: translateY(-50%);
-  }
+  .beam-plank { position: relative; width: 100%; height: 5px; border-radius: 999px; background: var(--ink); }
+  .beam-plank::before, .beam-plank::after { content: ""; position: absolute; top: 50%; width: 11px; height: 11px; border-radius: 999px; border: 2.5px solid var(--ink); background: var(--surface); transform: translateY(-50%); }
   .beam-plank::before { left: -3px; }
   .beam-plank::after { right: -3px; background: var(--accent); }
   .beam-fulcrum { width: 24px; height: 18px; margin-bottom: 36px; }
-  .beam-labels {
-    position: absolute; bottom: 0; left: 0; right: 0;
-    display: flex; align-items: center; justify-content: space-between;
-    font-size: 13px; font-weight: 550; color: var(--muted);
-  }
+  .beam-labels { position: absolute; bottom: 0; left: 0; right: 0; display: flex; align-items: center; justify-content: space-between; font-size: 13px; font-weight: 550; color: var(--muted); }
   .beam-tag { padding: 3px 8px; border-radius: 8px; }
   .beam-tag.is-hit { background: var(--accent); color: var(--ink); font-weight: 700; }
   .beam-play .beam-arm { animation: beam-tip 0.78s cubic-bezier(.22, .95, .36, 1) 0.16s both; }
   .beam-play .hl-bar { animation: hl-sweep 0.56s cubic-bezier(.3, .8, .3, 1) 0.1s both; }
   .beam-play .beam-card { animation: card-in 0.42s cubic-bezier(.2, .9, .3, 1) 0.65s both; }
   .beam-card { margin-top: 16px; }
-
-  /* 5: Rewrite + Nod (and levelled Balance Beam for "they opened up") */
   .nod-mascot { width: 104px; margin: 10px auto 12px; }
   .screen.active .nod-mascot { animation: happy-nod 0.82s ease-in-out 0.15s 2; }
   .beam-level-wrap { margin: 4px 0 12px; }
@@ -200,16 +147,8 @@
     100% { opacity: 0; transform: translateY(-6px) rotate(-2deg); }
   }
   @keyframes card-in { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: translateY(0); } }
-  @keyframes beam-tip {
-    0%   { transform: rotate(0deg); }
-    62%  { transform: rotate(13deg); }
-    100% { transform: rotate(11deg); }
-  }
-  @keyframes beam-level {
-    0%   { transform: rotate(11deg); }
-    68%  { transform: rotate(-2deg); }
-    100% { transform: rotate(0deg); }
-  }
+  @keyframes beam-tip { 0% { transform: rotate(0deg); } 62% { transform: rotate(13deg); } 100% { transform: rotate(11deg); } }
+  @keyframes beam-level { 0% { transform: rotate(11deg); } 68% { transform: rotate(-2deg); } 100% { transform: rotate(0deg); } }
   @keyframes happy-nod { 0%, 100% { transform: translateY(0) rotate(0); } 45% { transform: translateY(6px) rotate(3deg); } }
   @keyframes reply-in { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: translateY(0); } }
 
@@ -379,42 +318,16 @@
 
 <script>
 (() => {
+  const $ = id => document.getElementById(id);
   const screens = [...document.querySelectorAll(".screen")];
-  const pager = document.getElementById("pager");
-  const wowScreen = document.getElementById("wowScreen");
-  const beamScreen = document.getElementById("beamScreen");
-  const editScreen = document.getElementById("editScreen");
-  const chatScreen = document.getElementById("chatScreen");
-  const draftStage = document.getElementById("draftStage");
-  const hlWrap = document.getElementById("hlWrap");
-  const ctxLabel = document.getElementById("ctxLabel");
-  const draftInput = document.getElementById("draftInput");
-  const draftCue = document.getElementById("draftCue");
-  const finalInput = document.getElementById("finalInput");
-  const nodVisual = document.getElementById("nodVisual");
-  const levelVisual = document.getElementById("levelVisual");
-  const helpStatus = document.getElementById("helpStatus");
+  const pager = $("pager"), wowScreen = $("wowScreen"), beamScreen = $("beamScreen"), editScreen = $("editScreen"), chatScreen = $("chatScreen");
+  const draftStage = $("draftStage"), hlWrap = $("hlWrap"), ctxLabel = $("ctxLabel"), draftInput = $("draftInput"), draftCue = $("draftCue");
+  const finalInput = $("finalInput"), nodVisual = $("nodVisual"), levelVisual = $("levelVisual"), helpStatus = $("helpStatus");
   const CRISIS = 5;
 
   const MODES = {
-    heavy: {
-      chip: "heavy text",
-      draft: "don't stress bro, sleep early",
-      cue: true,
-      coach: 2,
-      final: "eh that sounds damn heavy. still awake? want to vent or just call?",
-      avatar: "k", name: "kai", sentTime: "1:16 am",
-      reply: "actually yeah, can call for 10 mins?", replyTime: "1:17 am"
-    },
-    open: {
-      chip: "they opened up",
-      draft: "poor thing, we'll take your slides",
-      cue: false,
-      coach: 3,
-      final: "thanks for telling us. still want your part, or want to swap slides?",
-      avatar: "j", name: "jia · FYP", sentTime: "9:42 pm",
-      reply: "thanks for asking — I'll keep my slides, swap Q&A?", replyTime: "9:43 pm"
-    }
+    heavy: { chip: "heavy text", draft: "don't stress bro, sleep early", cue: true, coach: 2, final: "eh that sounds damn heavy. still awake? want to vent or just call?", avatar: "k", name: "kai", sentTime: "1:16 am", reply: "actually yeah, can call for 10 mins?", replyTime: "1:17 am" },
+    open: { chip: "they opened up", draft: "poor thing, we'll take your slides", cue: false, coach: 3, final: "thanks for telling us. still want your part, or want to swap slides?", avatar: "j", name: "jia · FYP", sentTime: "9:42 pm", reply: "thanks for asking — I'll keep my slides, swap Q&A?", replyTime: "9:43 pm" }
   };
 
   let idx = 0, prevIdx = 0, mode = "heavy";
@@ -474,38 +387,24 @@
     document.getElementById("replyTime").textContent = cfg.replyTime;
   }
 
+  function replay(el, cls, cardId) {
+    if (cardId) $(cardId).hidden = false;
+    el.classList.remove(cls);
+    void el.offsetWidth;
+    el.classList.add(cls);
+  }
   function playWow() {
-    document.getElementById("heavyCard").hidden = false;
-    wowScreen.classList.remove("wow-play");
-    const sr = draftStage.getBoundingClientRect();
-    const hr = hlWrap.getBoundingClientRect();
+    const sr = draftStage.getBoundingClientRect(), hr = hlWrap.getBoundingClientRect();
     if (hr.width > 20) {
       draftStage.style.setProperty("--hl-x", Math.round(hr.left - sr.left) + "px");
       draftStage.style.setProperty("--hl-y", Math.round(hr.top - sr.top + hr.height * 0.65) + "px");
       draftStage.style.setProperty("--hl-w", Math.round(hr.width) + "px");
     }
-    void wowScreen.offsetWidth;
-    wowScreen.classList.add("wow-play");
+    replay(wowScreen, "wow-play", "heavyCard");
   }
-
-  function playBeam() {
-    document.getElementById("beamCard").hidden = false;
-    beamScreen.classList.remove("beam-play");
-    void beamScreen.offsetWidth;
-    beamScreen.classList.add("beam-play");
-  }
-
-  function playLevel() {
-    editScreen.classList.remove("level-play");
-    void editScreen.offsetWidth;
-    editScreen.classList.add("level-play");
-  }
-
-  function playChat() {
-    chatScreen.classList.remove("chat-play");
-    void chatScreen.offsetWidth;
-    chatScreen.classList.add("chat-play");
-  }
+  const playBeam = () => replay(beamScreen, "beam-play", "beamCard");
+  const playLevel = () => replay(editScreen, "level-play");
+  const playChat = () => replay(chatScreen, "chat-play");
 
   const dots = screens.map((s, i) => {
     const b = document.createElement("button");
