@@ -2,7 +2,7 @@
 
 Gate: hack/PROBLEM_STATEMENT.md HMW + PS gate (PS < 7 out). Raw ideas: `hack/v2/ideas/raw/` (16 angles, ~175 ideas). Astra: `hack/v2/reviews/astra-*.md`. Red team: `hack/reviews/v2-*.md`. v1 re-score: `hack/v2/v1-ps-gate.md`. Score = `0.25N+0.25F+0.20E+0.20S+0.10P` (orchestrator, gen-1 v2).
 
-## Finalist families (gen 2 running → hack/v2/ideas/gen2/)
+## Finalist families → TOP 3 (hack/v2/TOP3.md; panel avg in hack/v2/FINAL_EVAL.md: Care Label 7.11 · Plus-One 7.01 · Hi-Lite v2 6.39)
 | fam | name | ≤2-line summary | PS | score | W·R·C·L·B | outcome hero |
 |---|---|---|---|---|---|---|
 | A | **Hi-Lite v2** (repo reuse `hi-lite`) | A friend texts something heavy; a highlighter squeaks under the minimising phrase in YOUR draft and shows one move. Never writes it. 2nd chip: responding when a friend discloses (Avoid ← Equal → Pity beam). | 9 | 8.0 | 8·9·8·9·9 | ① offering support |
