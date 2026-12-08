@@ -2,16 +2,16 @@
 
 Each idea has a ≤2-line summary. Scores use RUBRIC.md (`0.25N+0.25F+0.20E+0.20S+0.10P`, /10). Detail lives in `hack/ideas/raw/*.md` (gen 1) and `hack/ideas/gen2/*.md` (gen 2). Reviews: `hack/reviews/`.
 
-## Shortlist (live, ranked) — after gen 2 → 3 finalists
+## Shortlist (FINAL, ranked) — 3 finalists; see hack/FINAL_EVAL.md and hack/HANDOFF_TO_USER.md
 Converged from 92 gen-1 ideas → 7 gen-2 families (28 variants + 8 blind-spot ideas) → 3 finalists. Verdicts agreed by the orchestrator, the Opus red-team (`reviews/opus-gen2.md`) and Astra (`reviews/astra-gen2-*.md`). Specs in `hack/finalists/<slug>/SPEC.md`, packs in `PACK.md`, wireframes in `hack/wireframes/<slug>/`.
 
-| # | Finalist | ≤2-line summary | Score (rubric /10) | W·R·C·L·B | Strongest verified anchor |
+| # | Finalist | ≤2-line summary | Panel avg (5 judges) | W·R·C·L·B | Strongest verified anchor |
 |---|---|---|---|---|---|
-| 1 | **Worry Bird** (+ Curtain Call stage, + Flipside module) | Flick worries at a bird all day. At Worry Time it coughs them up and they snap into 2–3 eggs ("13 worries were really 2"). You fix the labels, pick one to act on, and next day see which never hatched. | 7.7 | 9·10·10·8·9 | Worry postponement (McGowan & Behar 2013; Dippel 2024 meta: small effects) + LaFreniere & Newman 2020 (91.4% of worries untrue, N=29 GAD) |
-| 2 | **Hi-Lite** | When a friend texts "I'm so done lol", a highlighter character highlights the minimising phrase in YOUR draft and gives one move. It never writes the reply. The crisis bridge shows you how to bring in a human together. | 7.8 | 8·9·8·9·9 | Sharma 2023 HAILEY, Nat Mach Intell (RCT N=300, +19.6% empathy) |
-| 3 | **Parrot First** (+ First Chair) | Practise the first message to mindline 1771 / a counsellor / your mum on Pip, a labelled practice parrot. Pip proudly repeats your best line, then one tap opens the real chat with your words ready to paste. | 7.7 | 8·9·9·9·9 | Gulliver 2010 (barriers to youth help-seeking); rehearsal anchor being verified |
+| 1 | **Hi-Lite** ⭐ | When a friend texts "I'm so done lol", a highlighter character highlights the minimising phrase in YOUR draft and gives one move. It never writes the reply. The crisis bridge shows you how to bring in a human together. | **7.39** | 8·9·8·9·9 | Sharma 2023 HAILEY, Nat Mach Intell (RCT N=300, +19.6% empathy; +38.9% for those who find supporting hard) + Cross 2011 (rehearsal RCT) |
+| 2 | **Worry Bird** (+ Curtain Call stage, + Flipside module) | Flick worries at a bird all day. At Worry Time it coughs them up and they snap into 2–3 eggs ("13 worries were really 2"). You fix the labels, pick one to act on, and next day check "did it happen?". | 6.72 (youth judge's #1, gut 8.5) | 9·10·10·8·9 | Worry postponement (McGowan & Behar 2013; Dippel 2024 meta: small effects) + LaFreniere & Newman 2020 (91.4% of worries untrue, N=29 GAD) |
+| 3 | **Parrot First** (+ First Chair) | Practise the first message to mindline 1771 / a counsellor / your mum on Pip, a labelled practice parrot. Pip proudly repeats your best line, then one tap opens the real chat with your words ready to paste. | 6.97 | 8·9·9·9·9 | MOH 2026: 70% of young persons with symptoms did not seek professional support; Gulliver 2010; Cross 2011 (related) |
 
-**Orchestrator note:** Hi-Lite scores highest on the rubric. Worry Bird is the one a crowd remembers and the closest to the user's cute/curtain taste. Parrot First is the best answer to the 70% help-seeking gap. Tonight's survey (`hack/SURVEY.md`, Q13–14) should decide.
+**Orchestrator note:** Hi-Lite wins on the rubric with every judge type (4 of 5 ranked it 1st). Worry Bird is the one a crowd remembers and the closest to the user's cute/curtain taste. Parrot First is the best answer to the 70% help-seeking gap and a natural phase 2 of Hi-Lite. Tonight's survey (`hack/SURVEY.md`, Q13–14) can break a tie.
 
 **Strong bench (≈20, kept):**
 - `bet-you-wrong` (bet how glad a friend will be, then send). Astra: don't show an individual score as proof.

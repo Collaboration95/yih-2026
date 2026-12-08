@@ -266,7 +266,7 @@ button:focus-visible, a:focus-visible, input:focus-visible { outline: 2.5px soli
     </section>
 
     <section class="screen s6" data-screen="6" aria-label="Screen 6: Next day payoff" inert aria-hidden="true">
-      <p class="label" id="s6Label">next day</p>
+      <p class="label" id="s6Label">next day · did it happen?</p>
       <div class="crack-stage">
         <button type="button" class="crack-egg" id="crackEgg" aria-label="mark parked worry as didn't happen">
           <svg class="crack-svg" viewBox="0 0 236 112" aria-hidden="true">
@@ -276,7 +276,11 @@ button:focus-visible, a:focus-visible, input:focus-visible { outline: 2.5px soli
           </svg>
           <span class="egg-text" id="crackEggText"></span>
         </button>
-        <button type="button" class="btn-primary" id="btnDidnt">didn't happen</button>
+        <div class="btn-row" id="hatchRow">
+          <button type="button" class="btn-primary" id="btnDidnt">no</button>
+          <button type="button" id="btnHappened">yes</button>
+          <button type="button" id="btnOpenStill">not yet</button>
+        </div>
         <div class="tally-card" id="tallyCard" aria-live="polite">
           <p class="tally-big">9 of 11 never hatched</p>
         </div>
@@ -401,7 +405,7 @@ button:focus-visible, a:focus-visible, input:focus-visible { outline: 2.5px soli
   function setCracked(state) {
     cracked = state;
     $('#crackEgg').classList.toggle('cracked', state); $('#tallyCard').classList.toggle('show', state);
-    $('#btnDidnt').style.display = state ? 'none' : ''; $('#s6Label').style.visibility = state ? 'hidden' : 'visible';
+    $('#hatchRow').style.display = state ? 'none' : ''; $('#s6Label').style.visibility = state ? 'hidden' : 'visible';
     const bird = $('#payoffBirdWrap .bird');
     bird.classList.toggle('pose-proud', state); bird.classList.toggle('pose-empty', !state);
   }
