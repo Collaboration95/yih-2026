@@ -20,3 +20,4 @@
 - 2026-12-08 12:35 stage 3–4 done: Astra reviewed 8/9 gen-1 files (llm-native/rituals pending). Opus red-team gen1 + review-thread blind ideas read. IDEAS.md rewritten: 79 live ideas scored, 13 in graveyard, 7 families evolving. Stage 5 (gen 2) launched: 7 Neon mutation briefs → hack/ideas/gen2/ (curtain-theatre, worry-bird, friend-coach, say-the-hard-thing, self-distancing, reach-out, blind-spots). Gen-2 must-fixes in hack/ideas/GEN2_BRIEF.md.
 - 2026-12-08 12:35 review: astra-llm-native done (KILL desk-capy, postbox-2028 → graveyard). Only astra-rituals pending.
 - 2026-12-08 12:35 review: astra-rituals done (KILL doomscroll-kueh; posture-merlion already in graveyard). All 9 gen-1 Astra reviews complete.
+- 2026-12-08 12:37 gen2: curtain-theatre done (best: 'Curtain Call' — park worries backstage, pet performs them in third person at Worry Time, you direct the ending, Stage Door to a human). Astra gen-2 review launched.
