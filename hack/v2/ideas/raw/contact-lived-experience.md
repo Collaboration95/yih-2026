@@ -236,7 +236,7 @@
 
 ---
 
-## ear-to-ear — Kopi-Line (Peer Voice-Flip Rehearsal)
+## kopi-line — Kopi-Line (Peer Voice-Flip Rehearsal)
 - **Pitch (1 line):** Hear a real Singapore youth explain how a friend's clumsy text accidentally stung — then try saying it your way to a tiny otter-shaped telephone that checks your draft against what real peers say actually helps.
 - **Summary (≤2 lines):** Youths avoid checking on struggling friends out of fear of saying something insensitive ("just think positive lah"). *Kopi-Line* pairs a **30-second consented lived-experience clip** (*"here's the well-meaning phrase that made me shut down — and what actually helped"*) with a 60-second voice/text tryout where an LLM coaches your own reply strictly against a rubric co-authored by real people with lived experience.
 - **The one flow (3–5 steps):**
@@ -261,7 +261,7 @@
 
 ---
 
-## plot-twist-wall — Same-Boat Bento
+## same-boat-bento — Same-Boat Bento
 - **Pitch (1 line):** At lunch, tap a cute bento-box frog on your canteen table to hear a 40-second real peer story of a "quiet win" — then drop one real-life invitation into your own chat so nobody eats alone after a hard week.
 - **Summary (≤2 lines):** Canteen lunch is where social exclusion feels sharpest for youths returning from mental-health breaks or struggling silently. *Same-Boat Bento* puts cute QR table-talkers in school canteens featuring a real consented student's 40-second audio story (*"Eating alone after my LOA felt impossible — until one classmate asked if I wanted to split fries"*) paired with a 1-tap **"Split Fries?"** low-pressure lunch invite you can send to a quiet classmate.
 - **The one flow (3–5 steps):**

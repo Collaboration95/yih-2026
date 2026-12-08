@@ -91,8 +91,8 @@ Pause it when HANDOFF.md is written.
 **2. Opus agents produce** the following. Record real app screens (Playwright video or CDP screencast) at 1920×1080. Compose with ffmpeg (brew install if missing).
 - **(a) Product demo:** 30–60 s. The story plus the wow moment.
 - **(b) Walkthrough:** 45–90 s, with on-screen tooltips and callouts ("Tap this → then this").
-- **(c) Pitch deck PDF:** follows PACK.md, maps to the 5 rubric criteria and the PS outcomes, and fits 5 minutes. Use the `pitch-deck` skill if available.
-- **(d) ≤5-min presentation video:** the official deliverable is a "video recording of presentation". Use deck slides plus an ElevenLabs voiceover (or a clear placeholder track for the team to re-record), with the demo clip embedded.
+- **(c) Pitch deck PDF: NOT yours.** A separate Opus slides thread (pitch-deck skill) owns `pitch/` and delivers `media/deck.pdf` by about 09:30, then messages you. Don't edit `pitch/`. Help it by keeping the app running and by pointing it at your best screens and clips (put them in `media/`).
+- **(d) ≤5-min presentation video:** the official deliverable is a "video recording of presentation". Use the slides thread's deck (`media/deck.pdf` / `pitch/`) plus an ElevenLabs voiceover (or a clear placeholder track for the team to re-record), with the demo clip embedded.
 
 **Rules for every video:**
 - **No zoom at all**: no zoom-ins, Ken Burns, crop-ins or weird crops. Show the full screen with fonts already readable. Clean cuts or simple fades.
