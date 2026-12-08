@@ -32,7 +32,7 @@ Repo: https://github.com/Collaboration95/yih-2026 (private). Read EVENT.md and R
 - Keep good ideas forever. Delete only the clearly bad ones, but leave a one-line graveyard entry.
 - Every idea keeps a **≤2-line summary** at the top of IDEAS.md so the user can skim.
 - Never invent statistics or papers. Every citation needs a URL or DOI, and Astra spot-checks them.
-- Safety by design for every idea: crisis escalation (SOS 1767, IMH helpline 6389 2222, mindline 1771), no diagnosis claims.
+- Safety by design for every idea: crisis escalation (SOS 1767, mindline 1771, 995; the IMH helpline 6389 2222 was retired Sept 2025 — never cite it), no diagnosis claims.
 - No secrets or personal data in briefs. Team particulars are the user's to fill in.
 
 ## Heartbeat

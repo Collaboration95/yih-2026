@@ -15,7 +15,7 @@ Judging: Needs assessment 25% · Feasibility 25% · Awareness of existing soluti
 
 ## Hard rules
 - **Never fabricate** statistics, papers, DOIs, URLs or quotes. If you are not sure a paper exists or says what you think, write `UNVERIFIED` next to it. A real citation we can check beats three plausible ones.
-- Safety by design: no diagnosis or clinical-treatment claims; crisis handoff to **SOS 1767**, **mindline 1771**, IMH helpline 6389 2222.
+- Safety by design: no diagnosis or clinical-treatment claims; crisis handoff to **SOS 1767** (24h, or SOS CareText) and **mindline 1771** (national); 995 for emergencies. The old IMH helpline 6389 2222 was retired in Sept 2025 — do not cite it.
 - No personal data. Do not touch files other than your own output file(s). Do **not** run git commit/push (the orchestrator does that).
 - Write plain, concise Markdown. No filler, no marketing fluff.
 
