@@ -23,3 +23,4 @@
 - 2026-12-08 12:37 gen2: curtain-theatre done (best: 'Curtain Call' — park worries backstage, pet performs them in third person at Worry Time, you direct the ending, Stage Door to a human). Astra gen-2 review launched.
 - 2026-12-08 12:38 gen2: reach-out done (best: 'Bet You Wrong' — bet how glad a friend will be, send via your own WhatsApp, Gap Card shows guess 3 vs reality 9). Astra gen-2 review launched.
 - 2026-12-08 12:38 gen2: friend-coach done (best: 'Hi-Lite' — a highlighter character marks the minimising phrase in YOUR draft, suggests one HAILEY move, crisis bridge as hero; no friend data). Astra gen-2 review launched.
+- 2026-12-08 12:39 gen2: say-the-hard-thing done (best: 'Parrot First' — rehearse first contact with mindline/CHAT/parent on Pip the parrot, then one-tap handoff prefilled with your own opener; anchors Gulliver 2012, Cross 2011). Astra gen-2 review launched.
