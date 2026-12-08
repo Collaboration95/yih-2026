@@ -39,8 +39,10 @@ The requester sends a zero-questions +1 Pass → the friend's phone pops the Win
 - **NUS (organiser reference):** "NUS researchers found that attitudes, stigma and self-reliance are relevant to young adults' mental-health help-seeking intentions in Singapore" (Chua & Lee 2024).
 - **NCSS 2026:** "NCSS reports that social-circle encouragement can influence young adults' help-seeking."
 - **SG:** the problem statement cites BtL FY2025: 94.1% of 2,087 programme participants aware, while help-seeking willingness fell 87.7% → 83.7% (secondary press). MOH 2026's 70% statement (safe wording in anchors-verified.md).
-- **Being checked by Terra** (hack/v2/research/stats-round2.md): NPHS informal-help willingness 88.7% at ages 18–29; Flynn & Lake 2008 / Zhao & Epley 2022 for the paiseh proof. Don't use these until they're verified.
-- **What's new:** MindSG already suggests bringing someone to a first visit. We make the *asking* easy, give the friend a role, and count whether it happened.
+- **NPHS (verified, hack/v2/research/stats-round2.md):** "In NPHS 2025, 86.9% of residents aged 18–29 said they would seek informal support if unable to cope with stress. Among residents aged 18–74, willingness to seek help from healthcare professionals was 53.6%, down from 64.0% in 2024." This is the hero needs stat: youths go to friends; make the friend the door.
+- **Pang 2017 (verified):** "In a survey of 940 Singapore students aged 14–18, 35.1% anticipated that most friends would see them as weak if they thought they had a mental illness."
+- **Paiseh proof (verified, qualified):** "Studies suggest people can underestimate others' willingness to help and how positively helpers feel" (Flynn & Lake 2008; Zhao & Epley 2022). Don't quote a percentage.
+- **What's new:** services may allow a trusted person to accompany you (generic guidance; a specific MindSG companion page was NOT FOUND). We make the *asking* easy, give the friend a role, and count whether it happened.
 
 ## Safety
 - Two-beat gate (`safety.ts`, before any model call). Clear risk shows Still Pango and help now. Ambiguous input gets a check-in with help visible.
