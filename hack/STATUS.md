@@ -92,3 +92,4 @@
 - 2026-12-08 20:55 v2 stage 6: Astra fix-passes done on care-label + hi-lite PACKs (all SPEC/red-team/Astra fixes applied; 4:45 storyboards; Pang 35.1% opener). plus-one PACK fix-pass + 3 wireframe UX audits still running.
 - 2026-12-08 20:55 v2 stage 6 done: all 3 PACKs Astra-fixed (4:45 storyboards). Stage 10 launching: 5-persona Neon judge panel (hack/v2/PANEL_BRIEF.md) → hack/v2/reviews/panel-*.md.
 - 2026-12-08 20:57 v2 stage 8: plus-one wireframe audited+fixed (ladder, generic pass + 'what your friend sees', I can come / I can't today, urgent-help bypass, Parent 'Is it safe?' chip, demo bars). 0 console errors. Orchestrator visual check OK.
+- 2026-12-08 21:00 supervisor: phase A final stretch (TOP3.md drafted: hi-lite / care-label / plus-one; panel fixes + FINAL_EVAL in progress, not READY); orchestrator running, reviewer done gen-2; no action.
