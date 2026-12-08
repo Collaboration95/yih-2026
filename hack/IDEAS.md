@@ -48,7 +48,6 @@ Gen 1 = 92 ideas, about 12 underlying interventions. Seven families are evolving
 | 21 | `kueh-shield` | Kueh Shield | An anxious little pineapple tart that roleplays kaypoh CNY aunties and results-day relatives so youths can rehearse polite Singlish boundaries before family dinners. | 6.8 | say-the-hard-thing | evolving → say-the-hard-thing | raw/sg-culture.md |
 | 22 | `pango-jio` | Pango Jio | A shy Singapore Sunda pangolin Telegram bot that curls into a ball in your close-friends chat to send zero-paiseh "low-battery jios" when you're too drained to ask for company. | 6.8 | reach-out | evolving → reach-out | raw/sg-culture.md |
 | 23 | `kind-echo` | Kind Echo | Rant your harshest self-criticism into a voice note, and hear the exact facts read back in third-person by a kind voice. | 6.8 | self-distancing | evolving → self-distancing | raw/voice.md |
-| 24 | `postbox-2028` | Postbox 2028 | Drop a panicked voice note into a miniature Singapore HDB letterbox and receive a stamped postcard from *Yourself 18 Months Ahead* — written in your own Singlish cadence. | 6.7 | future-self | bench | raw/llm-native.md |
 | 25 | `curtain-otter` | Curtain Otter | Two Bishan otters physically drag velvet theatre curtains across your laptop screen when you've been cramming too long, and only reopen them after 15 seconds of cyclic sighing and one gratitude line. | 6.7 | curtain | evolving → curtain-theatre | raw/pets.md |
 | 26 | `jio-pigeon` | JioPigeon | A weekly postal-pigeon nudge that beats the "they probably forgot about me" fear by pairing one dormant friend with three zero-cringe Singlish openers. | 6.7 | reach-out | evolving → reach-out | raw/social.md |
 | 27 | `plot-twist-cafe` | Plot Twist Café | A 2-minute late-night prata-shop micro-game where an LLM turns your real social-anxiety triggers into ambiguous text messages you resolve with benign plot twists. | 6.6 | reframing | bench | raw/games.md |
@@ -77,7 +76,6 @@ Gen 1 = 92 ideas, about 12 underlying interventions. Seven families are evolving
 | 50 | `kaya-cat` | KayaCat | A shared kaya-toast cat in your class, CCA, or NS Telegram group that stays toasted only when the squad does a 10-second nightly check-in. | 6.3 | reach-out | bench | raw/social.md |
 | 51 | `otter-hum` | Bishan Hum | A sleepy Bishan otter pup on your screen that can't fall asleep until you hum four slow breaths with it. | 6.3 | breathing | bench | raw/voice.md |
 | 52 | `vent-fable` | Pocket Fable | Brain-dump 3 messy lines about a terrible day and an LLM instantly turns your raw vent into a playable 3-room cosy storybook you gently resolve in 2 minutes. | 6.2 | expressive-writing | bench | raw/games.md |
-| 53 | `desk-capy` | Desk Capy | Frozen at 11pm in front of a messy desk or 40 browser tabs? A sleepy capybara takes one quick glance and points to one tiny 90-second task right in front of you. | 6.2 | behavioural-activation | bench | raw/llm-native.md |
 | 54 | `chope-care-tissue` | ChopeCare | Free cute "chope" tissue packets in school canteens and hawker centres that hide a tear-off encouragement note written by the student who ate at that table before you. | 6.2 | chope-tissue | bench | raw/physical.md |
 | 55 | `submit-pigeon` | Submit Pigeon | Right before you panic-click "Submit" on Canvas, a void-deck pigeon in a tiny mortarboard lands on the button and talks you down in third person. | 6.2 | self-distancing | bench | raw/rituals.md |
 | 56 | `kopi-check` | Kopi-O Kosong | A hawker kopi-uncle check-in widget where students log moods using kopi orders instead of cringe clinical scales and get one 2-minute action card. | 6.2 | emotion-labelling | bench | raw/sg-culture.md |
@@ -118,3 +116,5 @@ Gen 1 = 92 ideas, about 12 underlying interventions. Seven families are evolving
 - `mrt-delay-sigh`: haptic sighing apps exist, and the trial doesn't support 45-second panic relief.
 - `kaya-pause`: purchase-pause apps exist, and the claimed outcomes can't be measured.
 - `mynah-future-postcard`: delayed-postcard services already exist in SG, and storing home addresses breaks our privacy rule.
+- `desk-capy`: an existing app already photographs a messy room and highlights one tiny task (Astra).
+- `postbox-2028`: personalised future-self letters already exist, and the sample invents a successful future outcome (false reassurance).
