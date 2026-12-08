@@ -12,3 +12,4 @@
 - 2026-12-08 12:26 ideation: pets.md done (10; curtain-otter, chichak-distancer, doomscroll-pangolin…). Astra review launched.
 - 2026-12-08 12:27 ideation: physical.md done (10; Neon top: shred-otter-receipt, pango-bus-stop). Astra review launched.
 - 2026-12-08 12:27 ideation: llm-native.md done (10; Neon top: mochi-mirror, mynah-mail). Astra review launched.
+- 2026-12-08 12:28 ideation: rituals.md done → all 9 angles in, 91 raw ideas. Astra reviews running on all 9 files; Opus red-team gen-1 launched → reviews/opus-gen1.md. Orchestrator pre-read done; emerging families: curtain/friction pet, self-distancing narrator, friend-swap, pre-exam worry offload, peer-reply coach, doomscroll pet, savoring cat, chope tissue (non-tech).
