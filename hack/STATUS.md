@@ -49,3 +49,4 @@
 - 2026-12-08 12:59 heartbeat: stage 7–8 (3 finalists wireframed, UX audits running), 92+36 ideas; orchestrator waiting on audits; review thread sent the finalists + blind-spots.
 - 2026-12-08 13:01 stage 8: parrot-first UX audit done (Pip poses rebuilt, wow screen clarified, copy ≤6 words, slop stripped, a11y, 'talk to a person now' on every screen). See wireframes/parrot-first/AUDIT.md.
 - 2026-12-08 13:03 stage 8: hi-lite UX audit done (safety path on every screen, wow choreography fixed, slop/badges/dev controls stripped, copy tightened, contrast ≥6.3:1). See wireframes/hi-lite/AUDIT.md.
+- 2026-12-08 13:06 stage 8: worry-bird UX audit done (safety on every screen, belly-bulge + cough-up rebuilt, gradients/badges stripped, real buttons, AA contrast). All 3 wireframes audited.
