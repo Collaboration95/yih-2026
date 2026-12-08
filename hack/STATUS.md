@@ -16,3 +16,4 @@
 - 2026-12-08 12:29 review: astra-games done (6 FLAG/KEEP mix, KILL mrt-tetris). CORRECTION: IMH helpline 6389 2222 retired Sept 2025 → removed from BRIEF_COMMON/PLAN; use SOS 1767 + mindline 1771 + 995.
 - 2026-12-08 12:29 research: sg-pain-moments.md (top: late-night doomscroll, exam/results spiral, Sunday dread/NS book-in) + cute-design.md (mascot rules, 10 signature moments) done. Note: Neon files still cite the retired IMH line; swept at handoff. '1 in 10 parents notice' stat queued for Astra verification.
 - 2026-12-08 12:29 research: landscape.md done (15 SG + 21 global; key gaps: 3.3% 30-day app retention (Baumel 2019), Woebot consumer sunset 2025, companion-app lawsuits, nothing cute+SG+micro-moment).
+- 2026-12-08 12:31 research: past-winners.md done (26 winners; note BloomScroller won MindfulHacks 2021 with a doomscroll flower → doomscroll-pet ideas need a sharper twist; MindEase cat companion exists). All 6 research briefs complete.
