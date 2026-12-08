@@ -1,3 +1,42 @@
+# v2 board (official problem statement) — current
+
+Gate: hack/PROBLEM_STATEMENT.md HMW + PS gate (PS < 7 out). Raw ideas: `hack/v2/ideas/raw/` (16 angles, ~175 ideas). Astra: `hack/v2/reviews/astra-*.md`. Red team: `hack/reviews/v2-*.md`. v1 re-score: `hack/v2/v1-ps-gate.md`. Score = `0.25N+0.25F+0.20E+0.20S+0.10P` (orchestrator, gen-1 v2).
+
+## Finalist families (gen 2 running → hack/v2/ideas/gen2/)
+| fam | name | ≤2-line summary | PS | score | W·R·C·L·B | outcome hero |
+|---|---|---|---|---|---|---|
+| A | **Hi-Lite v2** (repo reuse `hi-lite`) | A friend texts something heavy; a highlighter squeaks under the minimising phrase in YOUR draft and shows one move. Never writes it. 2nd chip: responding when a friend discloses (Avoid ← Equal → Pity beam). | 9 | 8.0 | 8·9·8·9·9 | ① offering support |
+| B | **Care Label** (new repo `care-label`) | Ramble 30 s about what helps you on bad days; it stitches into a laundry care tag (Just Listen / Help Me Sort / Distract Me · keep jio-ing me · who I'd want looped in). Friends read it when you say "rough day". | 9 | 7.8 | 9·9·10·8·10 | ② inclusion (all 3) |
+| D | **Plus-One** (repo reuse `parrot-first`) | Send one friend a "+1 Pass": they walk you to the counsellor or sit with you while you WhatsApp mindline 1771. Even pros bring a spotter. | 8 | 7.7 | 8·9·8·7·9 | ③ help-seeking as strength |
+| C | Norms reveal (reserve #4) | Guess-the-room: the class guesses how many would pick up if someone said they weren't ok; the reveal locks one squad action. Also a 15-s pitch opener. | 7 | 7.4 | 9·8·8·5·9 | ② norms |
+| E | Catch-Up Cicak / Saved Seat (reserve #5) | When someone returns after MC/LOA (any reason), a gecko makes a "Previously On…" recap and a no-questions "walk in together?" invite. Astra's most-converged theme across 7 files. | 8 | 7.5 | 8·10·9·7·9 | ② inclusion |
+
+## Strong v2 bench (Astra top picks per angle, ≤1 line)
+- `milos-spare-seat` / `warm-seat` / `cushion-cat` / `comeback-pigeon` / `hi-again-oyen`: return after absence, seat saved, no "why" (→ E).
+- `walk-with-you` / `walk-to-door` / `plus-one-terrapin` / `footprints-door` / `relay-firefly`: walk a friend to help (→ D).
+- `kettle-capy` (Just Listen / Help Sort / Distract Me), `umbrella-pact`, `raincheck-bao` (→ B).
+- `no-eggshells` (benevolent-stigma beam), `cicak-check`, `baton-crab` ("promise you won't tell") (→ A).
+- `kueh-slice` / `wobbly-tofu` / `kaki-crab` / `toast-pact`: group-project task swap without disclosure (bench #6).
+- `kueh-table-pact`, `borrow-my-umbrella`, `cut-fruit-code`, Mum Mode (families; Mum Mode → D's Parent option).
+- `chope-chick`, `canteen-tapir`, `same-boat-bento`, `two-sip-check`, `side-door-duck` (everyday invites).
+- `lowkey-cicak` (bystander comeback to "siao" jokes), `alibi-cat`, `tapao-relay` (games), `kopi-coin` (non-tech).
+- v1 carry-overs that pass the gate: hi-lite (8), parrot-first (7 → absorbed into D), chope-flip, first-three-cards, sub-in-bench, bet-you-wrong.
+
+## v2 graveyard (one line each)
+- `worry-bird` (v1 finalist): solo worry tool, PS 4; no second person in the frame.
+- Family **F Tag-in** (`tag-in-otter`, `tactical-sub`): an unclaimed "need a call" in a group chat is a rejection moment + group-visible disclosure (red team); gaming frame trivialises.
+- `puff-check`: a poll + pinned sticker; nobody acts (Astra PS 5).
+- `under-the-cup`: a unanimous vote de-anonymises everyone.
+- `tap-back-tapir`: rewards the sender's reassurance, not support (PS 6).
+- `same-train`, `chair-pact`, `kopi-debrief`, `bench-pass-kueh`, `duck-walk`, `chair-across`: no peer gets support or inclusion from the core loop (PS 5–6).
+- car-ride parent decoder (families): asks a hurt youth to reinterpret a parent's motives (PS 5).
+- campus stamp wall / lecture-hall firefly reveal / results-week myth mynah: spectacle or mis-measured reveal, no behaviour (PS 5–6).
+- All v1 self-help families (curtain, savoring, self-distancing, breathing, worry): off-brief for v2 (PS ≤ 4), kept below as v1 history.
+
+---
+
+# v1 board (pre-problem-statement; kept for history)
+
 # Idea board
 
 Each idea has a ≤2-line summary. Scores use RUBRIC.md (`0.25N+0.25F+0.20E+0.20S+0.10P`, /10). Detail lives in `hack/ideas/raw/*.md` (gen 1) and `hack/ideas/gen2/*.md` (gen 2). Reviews: `hack/reviews/`.
