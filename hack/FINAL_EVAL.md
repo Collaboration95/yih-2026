@@ -69,3 +69,20 @@ No judge thought a bench idea beats Hi-Lite. Several thought **`fortnight-crumb`
 1. **Safest bet to win: Hi-Lite.** It's consistent across every judge type, has the best "we implemented a paper" story, and is cute enough (the squeak, the deadpan sigh, the cap-shut grey moment).
 2. **If the team wants the cute crowd-pleaser** (the user's stated taste) **and tonight's survey shows worry intrusions are the top pain:** Worry Bird, with the fixes above, especially a controlled pilot and one surface.
 3. Parrot First is a strong third and a natural **phase-2 feature of Hi-Lite** (the same "practise the hard conversation" skill pointed at yourself). Mention it on the roadmap slide.
+
+## Review-thread items (`reviews/gen2-finalists-review.md`): status
+| Item | Status |
+|---|---|
+| Caveats leaked into the VO and end cards → one "Dramatised demo" label plus one caveat box on the paper slide | **In progress**: Neon pitch-voice pass on all 3 PACKs (also one spoken stat, and claim → evidence → safeguard Q&A). Astra re-checks after. |
+| Worry Bird: "13 became 2" at hero size | **Fixed**: the biggest text on screen 4 (`wireframes/worry-bird/preview.png`) |
+| Worry Bird: the crack ran through "letting mum down" | **Fixed**: the check now asks about a concrete prediction, with no / yes / not yet |
+| Worry Bird: Q11 "is exam worry mental health?", widget vs PWA | **In progress** (pitch-voice pass) |
+| Parrot First: an AI-rewritten "your line" | **Fixed**: labelled "your words, 2nd try" (the student's own second attempt after the starter) |
+| Parrot First: mindline as hero / impersonation | **Fixed**: the counsellor is the hero in the SPEC and wireframe, mindline is an option, and the label reads "practice partner · not mindline" |
+| Hi-Lite: wow screen blank in a static render | **Fixed**: the end state is the default and the animation plays into it |
+| Hi-Lite: stray space, therapist-ish rewrite, missing friend reply, 995 order | **Fixed** |
+| Verify 33.8% / 34.1% | **Verified** (Terra, `anchors-verified.md` Round 3) |
+| `two-beat` side-by-side as a backup slide | Noted in each pack's safety section (pitch-voice pass) |
+| Egg speckles, low-count state, Day-3 bridge screen, SG slang crisis test set | Deferred to the build phase |
+
+**Split decision recorded:** the panel picks Hi-Lite and the review thread picks Worry Bird. See HANDOFF_TO_USER.md.
