@@ -19,8 +19,10 @@
 7. **Practice mode:** 5 fictional SG scenarios for peer-supporter onboarding (MOE Peer Support Leaders, IHL peer supporters).
 
 ## Paper slide (verified)
-- Sharma, Lin, Miner, Atkins & Althoff 2023, *Nature Machine Intelligence*: HAILEY, an RCT with 300 TalkLife peer supporters. AI feedback was associated with **19.6% higher conversational empathy** (larger for those who find supporting hard; confirm the exact sub-finding wording in anchors-verified.md).
-- Mental Health First Aid meta-analysis (Morgan, Ross & Reavley 2018): training improves helpers' knowledge and confidence.
+- Sharma, Lin, Miner, Atkins & Althoff 2023, *Nature Machine Intelligence*: HAILEY, an RCT with 300 TalkLife peer supporters. AI feedback was associated with **19.6% higher conversational empathy** and **38.9% among supporters who reported difficulty providing support** (relative increase, not percentage points).
+- Cross et al. 2011, *J Primary Prevention* (RCT): behavioural rehearsal improved suicide-prevention gatekeeper skills. This backs **Practice mode**.
+- Mental Health First Aid meta-analysis (Morgan, Ross & Reavley 2018): training improves adults' knowledge and confidence to help.
+- Reach: HPB trained over 2,200 IHL student peer supporters in 2023.
 - **Honest framing:** HAILEY suggested rewrites for adult peer supporters on a platform. We adapt it to *highlight-only* feedback for youths helping friends. That's untested, and we'll measure it.
 - **Why only now:** real-time empathy feedback on free text in a teen's own register. HAILEY is itself a language-model system.
 

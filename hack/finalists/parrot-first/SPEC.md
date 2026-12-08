@@ -19,7 +19,11 @@ Risk language → Pip goes still, plain copy, SOS 1767 · SOS CareText (WhatsApp
 
 ## Paper slide (to verify, see anchors-verified.md round 2)
 - Gulliver, Griffiths & Christensen 2010, *BMC Psychiatry*: a review of 22 studies. Youth help-seeking barriers include stigma, difficulty recognising symptoms, and preferring self-reliance.
-- A rehearsal/role-play anchor still to be confirmed: e.g. role-play in YAM (Wasserman et al. 2015, *Lancet*) or gatekeeper training with behavioural rehearsal; pre-session information and attendance (Oldham et al. 2012).
+- **Cross et al. 2011, *J Primary Prevention*** (RCT): "Does practice make perfect?" Behavioural rehearsal added to gatekeeper training improved gatekeeper skills. This is evidence that *practising the conversation* matters. It concerns helpers, not help-seekers, so say "related evidence".
+- **Wasserman et al. 2015, *Lancet*** (SEYLE cluster-RCT; YAM uses role-play) and Lindow et al. 2020 (YAM and help-seeking, uncontrolled): youth programmes with role-play.
+- Oldham et al. 2012 meta-analysis: preparation/attendance interventions improved psychotherapy attendance overall (adults).
+- **Headline stat, safe wording:** "MOH reported in 2026 that 70% of young persons with mental health symptoms did not seek professional support, citing the 2024 National Youth Mental Health Study."
+- mindline is 24/7 on 1771, WhatsApp +65 6669 1771, and webchat (mindline.sg/fsmh).
 - **Why only now:** a patient, realistic practice partner that adapts to whatever you say, at 10 pm, privately. Before LLMs, only a drama class or a counsellor could do that.
 
 ## Privacy
