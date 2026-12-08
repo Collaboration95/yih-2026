@@ -63,3 +63,4 @@
 - 2026-12-08 13:23 heartbeat: review-thread items folded into FINAL_EVAL.md (status table). All fixed except the pitch-voice pass (running) + deferred build-phase items.
 - 2026-12-08 13:26 pitch-voice pass done on all 3 PACKs (Dramatised-demo label, one caveat box, one spoken stat, 31 Q&A rewritten strength-first, WB Q11, HL practice-mode shot + friend-reply wow, PF counsellor hero). Astra final claim check launched.
 - 2026-12-08 13:29 Astra round-2 claim check on the rewritten packs: 8/7/4 fixes (WB/HL/PF); McGowan & Behar N=53 verified. ALL STAGES COMPLETE. Finalists ready → hack/HANDOFF_TO_USER.md. Waiting on the user: pick, survey, problem statement.
+- 2026-12-08 13:39 heartbeat: ALL STAGES COMPLETE, 3 finalists + ~20 bench; summary posted to user; heartbeat paused (deadline reminder 9 Dec 07:00 still active).
