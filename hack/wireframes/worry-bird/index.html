@@ -368,7 +368,7 @@ button:focus-visible, a:focus-visible, input:focus-visible { outline: 2.5px soli
   function syncLabels() {
     $$('[data-egg]').forEach(el => { const s = $('.egg-label', el); if (s) s.textContent = eggs[+el.dataset.egg]; });
     $('#activeEgg').textContent = eggs[picked];
-    $('#nestedEgg').textContent = $('#crackEggText').textContent = eggs[1 - picked];
+    $('#nestedEgg').textContent = eggs[1 - picked]; $('#crackEggText').textContent = 'blank out in the paper';
     $('#nestLabel').textContent = `nest full · ${Math.max(13, count)}`;
   }
   function runGulp(word, bumpCount) {
