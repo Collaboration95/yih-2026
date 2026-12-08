@@ -1,8 +1,8 @@
 # Care Label — SPEC (v2 finalist B, canonical)
 
-**Pitch:** Everyone gets a care label that tells friends exactly what helps on bad days.
+**Pitch:** Make a care label that tells your friends what helps on a rough day.
 **Tagline:** Not a diagnosis. A care label.
-(Don't use "Beyond the Label? We gave everyone one": BtL's message is "see the person, not the label", so NCSS/TOUCH judges would read it as anti-campaign. Present it as complementary to BtL.)
+Present Care Label as complementary to Beyond the Label's everyday supportive actions.
 **Repo:** new, `care-label`. Source: hack/v2/ideas/gen2/B-care-label.md (variant B1), review thread V1 (hack/reviews/v2-blind-ideas.md), red team hack/reviews/v2-gen1.md.
 
 ## The problem moment
@@ -19,54 +19,56 @@ ITE / poly / JC / uni students (16–25) in an existing small group: a CCA, proj
    - **Please don't:** one line ("Do not wring for details").
    - **Who I'd want looped in:** "If it's ever really heavy, bringing in an adult is loyalty, not snitching", plus a chosen person. Options are offered in this order: school counsellor · mindline 1771 · a trusted adult I name. Nothing is pre-filled (not Mum by default). Never called a "safety plan", and never makes a friend the rescuer.
    - Fine print: "A care label, not a diagnosis."
-3. **Swap.** Edit any line, then share as a PNG or sticker to chosen friends. **The label image living in the chat is the everyday touch.** If shared by link, the label data sits in the URL **fragment** (#…), so link previews never fetch it. Sharing is owner-only, and nothing is group-visible by default.
+3. **Swap.** Edit any line, then share as a PNG or sticker to chosen friends. **The label image living in the chat is the everyday touch.** For optional link sharing, keep label data in the URL **fragment** (#…), which browsers omit from their HTTP requests. Test generic previews in the supported chat apps. Anyone with the complete link can read or forward it. Sharing is owner-initiated and private by default.
 4. **Clothesline (a convenience).** Friends' labels you've saved hang on a little HDB bamboo pole (the label image in the chat works without it). When a friend says "rough day", you tap their tag.
 5. **Move card (the behaviour).** It shows their symbol (e.g. **Just Listen**) and one move in their own words ("sit with me, no advice"). You do it in WhatsApp. Tap "Did it ✓" (stored locally). Peggy nods: "Seat saved."
 
 The safety screen is reachable from every screen (see below).
 
 ## Wow moment (projector)
-A messy 30-second Singlish ramble ("idk when I'm sian I just go MIA, don't lecture me, just bring bubble tea and sit") collapses stitch by stitch into a crisp, unmistakably personal laundry tag. The group's tags then clip onto a clothesline. One tap flips a friend's tag into tonight's exact move.
+A fictional Singlish ramble ("idk when I'm sian I just go MIA, don't lecture me, just bring bubble tea and sit") stitches into a personal laundry tag. In the 20-second shot, one friend finds the approved image in chat and offers to save a seat. The optional Clothesline displays only tags saved or imported on that phone.
 
 ## Character
-**Peggy**, a plump olive-backed sunbird (a common Singapore garden bird) with a wooden clothes-peg beak and a red thread.
+**Peggy**, a plump olive-backed sunbird with a wooden clothes-peg beak and a red thread. [NParks on Singapore's sunbirds](https://www.nparks.gov.sg/publications-resources/articles/identifying-the-sunbirds-of-singapore)
 - **Poses:** Stitching (bobbing with thread) · Clipping (on the pole) · Nod (wing tuck) · **Still** (safety: wings folded, muted, no puns).
 - **Voice (≤6 words):** "Spill messy. I'll stitch neat." · "Just vibes? Also valid." · "Loyalty, not snitching." · "Seat saved."
 
 ## PS mapping
 | Outcome | Screen | Behaviour metric | Barrier |
 |---|---|---|---|
-| ① Concrete, respectful action | Clothesline → Move card | **Primary: a friend acted on your label within 14 days** (owner self-report) + "Did it" taps | Uncertainty ("what do they want?") |
-| ② Inclusive spaces | Universal labels + "keep jio-ing me" + Just vibes | Re-invites sent after a quiet stretch; BtL-comparable attitude item | Stigma (no one is singled out), norms ("leave them alone") |
-| ③ Help-seeking as strength | "Who I'd want looped in" | % who name an adult/service; BtL-comparable willingness item | Self-reliance ("help = weakness") |
+| ① Concrete, respectful action | Chat image or Move card | **Primary: recipient-reported welcome offer or re-invite in the past 14 days**, same question in both arms. Reader "Did it" taps stay local and separate. | Uncertainty ("what do they want?") |
+| ② Inclusive spaces | Universal labels + "keep jio-ing me" + Just vibes | Recipient-reported re-invites and unwelcome offers. Optional attitude item on a theme in the BtL evaluation. | Stigma about disclosure, norms ("leave them alone") |
+| ③ Help-seeking as strength | "Who I'd want looped in" | Optional willingness item in both arms. Privately record whether the owner chose an adult or service as a preference. | Self-reliance ("help = weakness") |
 
 ## Evidence (safe wording only; see hack/v2/research/behaviour-evidence.md)
-- **Problem gap:** the problem statement cites Beyond the Label FY2025: 94.1% of 2,087 programme participants were aware of support, yet positive attitudes and help-seeking willingness declined (secondary press; primary report not opened). Hart 2022: "Teen MHFA improved students' intended responses to a peer in a vignette, while measured peer-helping behaviours did not significantly improve at 12 months." Knowing ≠ doing.
+- **Problem gap:** the hackathon brief cites a Beyond the Label evaluation suggesting a gap between awareness and supportive attitudes. Resource awareness was reported as **94.1% of 2,087 BtL programme participants (FY2025, secondary press)**. The original evaluation could not be independently verified. Hart 2022: "Teen MHFA improved students' intended responses to a peer in a vignette, while measured peer-helping behaviours did not significantly improve at 12 months."
 - **Design anchors:**
   - Mulfinger 2018 (HOP): "A small adolescent trial found that peer-led support for personal disclosure decisions reduced stigma stress and improved short-term quality of life." This is why the user chooses what to share.
-  - WRAP's supporter section (Cook 2012, adults with serious mental illness, multi-session): **cite as inspiration only, with no effect claim**.
-- **SG:** Pang 2017: "In a 2016 survey of 940 Singapore students aged 14–18, 44.5% associated at least one pejorative term with mental illness."
+  - WRAP's [supporter worksheet](https://www.wellnessrecoveryactionplan.com/wp-content/uploads/2015/07/CrisisPlan2012Manual.pdf#page=3) inspires the preference field. [Cook et al. (2012)](https://pmc.ncbi.nlm.nih.gov/articles/PMC3406522/) studied the full multi-session programme for adults with severe and persistent mental illness.
+- **SG:** In a 2016 survey of 940 Singapore students aged 14–18, 35.1% anticipated that most friends would see them as weak if they thought they had a mental illness. [Pang et al. (2017), Table 4](https://doi.org/10.1136/bmjopen-2017-016432)
 - **What we'll test:** label vs generic tip card, with the **same outcome in both arms**. Recipients are asked: "In the past 14 days, did your friend offer company or invite you again in a way you wanted?" (yes / no / no opportunity / unwelcome / skip). Counts and denominators are reported by arm.
 
 ## Safety
+- **"When quiet stops being ordinary"** (practitioner panel): every label carries the boundary "If I'm quiet much longer than usual, or you're worried, check in today and loop someone in." A calm-day preference never overrides a worry. The facilitator guide says the same.
+- **No impossible states in the UI:** the app can't know a friend is having a rough day (no accounts, no monitoring), so there's no status badge. The friend tells you in chat, and *you* open their tag. Contact fields are blank by default.
 - **Every export and every move card** carries a footer legible at chat size: "Everyday preference. Ask what helps today. Danger now? Call 995." A screenshot of "leave me alone" must never stop a friend from getting help.
 - **Testable gate:** the full draft is held before animation, save or export. On detected danger, uncertain transcription, a failed check or a timeout, no tag is generated, and plain human-help options show instead. Help stays reachable regardless of detection. The test set covers indirect Singlish distress, a transcription error, a timeout and unsafe instructions.
-- **Two-beat gate:** on-device keyword pre-screen, then a model risk check. Crisis or self-harm text **never becomes a cute tag**. It switches to Still Peggy and the human card.
-- **Persistent "talk to a person now":** **995** (danger now) · **SOS 1767** · **SOS CareText WhatsApp 9151 1767** · **mindline 1771** (WhatsApp +65 6669 1771). Never 6389 2222.
-- The move card for a friend never asks the reader to diagnose or rescue. "Who I'd want looped in" is shown whenever the reader marks "this feels heavy".
+- **Two-beat gate:** on-device input pre-screen, then a risk check of the full cloud draft before release, including after edits. When the gate detects danger, suppress the tag and switch to Still Peggy and the human card.
+- **Persistent "talk to a person now":** **995** first for immediate danger · **SOS 1767** · **SOS CareText WhatsApp 9151 1767** · **mindline 1771** (WhatsApp +65 6669 1771).
+- The Move card guides the reader to human help. "This feels heavy" shows "Who I'd want looped in" if the owner chose to share it.
 
 ## Privacy
 - No accounts and no server database. Friends' labels, names and "Did it" taps stay on the phone.
-- Only the owner's own ramble is sent, transiently, to the model to stitch. It isn't retained. Just vibes is fully offline. Honest caveats: an owner could still name a peer or an adult in a ramble (the prompt strips names), browser speech recognition may send audio to a vendor, and exported images can be forwarded. Per-tag deletion is available, but copies already shared persist. The pilot uses typed text or presets, and the demo uses fictional voice.
-- **Consent:** under PDPC guidance, 13–17-year-olds can consent if they understand the collection, use and withdrawal. Otherwise guardian consent applies, and the host school's policy can be stricter. Agree this with the host's data-protection lead, with a private, plain-language opt-out.
+- Live stitching is intended for the owner's own ramble. An owner could still include someone else's details. Ask them to omit those details, strip names before sending and allow review. Browser speech recognition may send audio to a vendor. Verify processing and retention before enabling live cloud use. The demo uses fictional voice and the pilot uses locally edited typed text or offline presets. Exported images can be forwarded, and shared copies persist after local deletion.
+- **Consent:** under PDPC guidance, 13–17-year-olds may consent if they understand collection, use, disclosure, withdrawal and the consequences of consenting or withdrawing. Seek guardian consent when understanding is insufficient. Agree the process with the host's data-protection lead, including any stricter school policy and a private, plain-language opt-out. [PDPC guidance, §4.2](https://www.dataguidance.com/sites/default/files/advisory_guidelines_on_the_pdpa_for_childrens_personal_data_in_the_digital_environment_mar24.pdf#page=5)
 
 ## What's new vs existing
-- **Prior art (credit it):** Iowa State's child-welfare curriculum already has students make laundry-style care labels about stress and support (Astra: hack/v2/reviews/astra-gen2-care-label.md). Our additions: (1) the label is stitched **in your own words** from a messy ramble, (2) it lives in the friend's chat and is **read and acted on at the moment** ("want me to save you a seat again?"), and (3) we **count** whether a friend acted.
-- **BtL "half steps":** they're content you watch. This is a personal instruction read at the moment, with a counted action.
-- **Kognito Friend2Friend:** a simulated peer. This is your real friends' real preferences.
-- **Chat Circles:** scheduled groups. This takes 2 minutes to make, 5 seconds to read, inside chats you already use.
-- **MOE PSL / HPB peer supporters:** a few trained helpers. This is universal, so everyone is a supporter and nobody is "the case".
-- **mindline 1771:** a helpline. This pre-authorises looping in help as loyalty.
+- **Prior art:** Iowa State's *Handle with Care* curriculum has students make care labels about stress and support. Care Label proposes an editable tag stitched from the owner's words, use in chat and recipient follow-up. [Iowa State curriculum, p. 1](https://childwelfareproject.hs.iastate.edu/files/documents/2025-02/Current%20Curriculum%20Jan%20%26%23039%3B25.pdf#page=1)
+- **Beyond the Label:** its mini-series suggests everyday half steps. The tag lets someone share the actions they prefer. [Beyond the Label](https://beyondthelabel.sg/btl-mini-series)
+- **Kognito Friend2Friend:** adolescents practise in a role-play simulation. The tag shares an existing friend's preferences. [Kognito](https://kognito.com/solution/friend2friend/)
+- **Empact's Chat Circles:** scheduled conversations pair young people with volunteer listeners. The tag's two-minute creation and five-second reading times are design targets. [MCCY](https://www.mccy.gov.sg/about-us/news-and-resources/launch-of-empact-s-chat-circles/)
+- **MOE Peer Support Leaders and HPB-trained IHL peer supporters:** existing school and campus roles. The tag is designed for any friend in the target audience. [MOE](https://www.moe.gov.sg/news/parliamentary-replies/20210225-peer-support-network-programmes) · [HPB](https://www.hpb.gov.sg/schools/school-programmes/health-promoting-programmes-for-tertiary-institutions/)
+- **mindline 1771:** direct human support. The owner can name it as a service to contact together.
 
 ## Distinctness vs the other finalists
 | | A Hi-Lite v2 | **B Care Label** | D Plus-One |
@@ -77,11 +79,11 @@ A messy 30-second Singlish ramble ("idk when I'm sian I just go MIA, don't lectu
 | Wow | the highlighter on your draft | the ramble stitches into a tag | the +1 Pass + the plate clangs off |
 
 ## Pilot + cost
-- **Partners:** PAYM Sengkang East Youth Network (Rivervale CC) "Hang Your Label" icebreaker at an intake, with prompt co-review by Impart NEXT lived-experience mentors. A printable cardstock tag kit means volunteers can run it with no tech.
-- **Month 1:** wk 1 co-review copy; wk 2 a 10-min session (n≈40); wks 3–4 measure the 14-day "acted on" + BtL items.
-- **Cost (estimates pending quotes):** about S$300 for the month-1 pilot (printing about S$180, model calls about S$0.01/label), and about S$0/month to run (static hosting). Funding: PAYM YN project grant / NYC Microgrant (verify caps).
+- **Proposed outreach:** PAYM Sengkang East Youth Network for a paper activity at Rivervale CC, and Impart and young people with lived experience for copy review.
+- **Month 1:** week 1 co-review copy. Week 2 target a ten-minute session with about 40 consenting participants. Weeks 3–4 ask both arms the 14-day recipient question and optional attitude and willingness questions.
+- **Cost (estimates pending quotes):** about S$300 for the first month (including about S$180 for printing and S$15 for fictional model tests, using an illustrative S$0.01 per stitched label). Static hosting assumes S$0/month within a suitable free tier. Ask PAYM about local funding and consider the NYC Microgrant. Eligibility and caps are to verify.
 
 ## Demo/build notes
 - PWA, mobile-first, scripted demo mode (works with no key).
-- Live mode: one LLM call (ramble → label JSON with fixed fields), with the safety gate before and after.
+- Live mode: one model call to stitch the ramble into fixed fields, plus the safety checks before and after stitching.
 - The label is an SVG → PNG export. The clothesline uses local storage.

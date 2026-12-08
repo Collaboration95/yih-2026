@@ -40,7 +40,7 @@ button:focus-visible, a:focus-visible, input:focus-visible, textarea:focus-visib
 .peggy-btn:hover { background: transparent; }
 .peggy { width: 148px; height: 120px; overflow: visible; }
 .peggy.sm { width: 82px; height: 68px; }
-.peggy.md { width: 118px; height: 96px; }
+.peggy.md { width: 126px; height: 102px; }
 .p-body { transform-origin: 96px 86px; transition: transform .35s cubic-bezier(.34,1.56,.64,1); }
 .p-wing { transform-origin: 72px 86px; transition: transform .35s ease; }
 .p-peg-top { transform-origin: 120px 67px; transition: transform .25s ease; }
@@ -104,20 +104,20 @@ button:focus-visible, a:focus-visible, input:focus-visible, textarea:focus-visib
 .s2.animating .ramble-ghost { animation: collapseRamble .75s cubic-bezier(.22,1,.36,1) forwards; }
 @keyframes collapseRamble { 0% { opacity: 1; transform: translate(-50%, -8px) scale(1); } 75% { opacity: 1; transform: translate(-50%, 34px) scale(.84); } 100% { opacity: 0; transform: translate(-50%, 54px) scale(.35); } }
 
-.cotton-tag { width: 100%; flex: 1; background: var(--card); border: 2px solid var(--ink); border-radius: 20px; padding: 18px 16px 14px; position: relative; display: flex; flex-direction: column; justify-content: space-between; gap: 10px; }
+.cotton-tag { width: 100%; flex: 1; background: var(--card); border: 2px solid var(--ink); border-radius: 20px; padding: 18px 16px 14px; position: relative; display: flex; flex-direction: column; justify-content: space-between; gap: 12px; }
 .cotton-tag::before { content: ''; position: absolute; top: -10px; left: 50%; transform: translateX(-50%); width: 64px; height: 11px; background: var(--surface); border: 2px solid var(--ink); border-bottom: 0; border-radius: 7px 7px 0 0; }
 .cotton-tag::after { content: ''; position: absolute; inset: 6px; border: 1.5px dashed var(--accent); border-radius: 14px; pointer-events: none; opacity: .5; }
 .tag-top { display: flex; align-items: center; justify-content: space-between; font-size: 11.5px; font-weight: 800; letter-spacing: .07em; text-transform: uppercase; color: var(--muted); }
 .tag-pill { background: var(--accent-soft); color: var(--accent); padding: 3px 9px; border-radius: 99px; font-size: 11.5px; font-weight: 800; letter-spacing: 0; text-transform: none; }
-.wash-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
-.wash-btn { display: flex; flex-direction: column; align-items: center; gap: 6px; padding: 12px 4px 10px; border-radius: 14px; border: 1.5px solid var(--line); background: var(--screen); color: var(--muted); font-size: 11.5px; font-weight: 700; line-height: 1.15; text-align: center; position: relative; }
-.wash-btn svg { width: 36px; height: 36px; }
+.wash-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 9px; }
+.wash-btn { display: flex; flex-direction: column; align-items: center; gap: 7px; padding: 15px 4px 12px; border-radius: 14px; border: 1.5px solid var(--line); background: var(--screen); color: var(--muted); font-size: 12px; font-weight: 700; line-height: 1.15; text-align: center; position: relative; }
+.wash-btn svg { width: 40px; height: 40px; }
 .wash-btn.mine { background: var(--accent-soft); border-color: var(--accent); color: var(--accent); }
 .wash-btn.mine::after { content: ''; position: absolute; top: 7px; right: 7px; width: 7px; height: 7px; border-radius: 50%; background: var(--accent); }
-.tag-row { border-top: 1px dashed var(--line); padding-top: 10px; display: flex; flex-direction: column; gap: 4px; }
+.tag-row { border-top: 1px dashed var(--line); padding-top: 11px; display: flex; flex-direction: column; gap: 4px; }
 .tag-k { font-size: 11px; font-weight: 800; text-transform: uppercase; letter-spacing: .05em; color: var(--muted); display: flex; justify-content: space-between; align-items: baseline; }
 .tag-k small { text-transform: none; letter-spacing: 0; font-weight: 600; font-size: 11.5px; }
-.tag-v { font-size: 15px; font-weight: 700; color: var(--ink); line-height: 1.32; margin: 0; }
+.tag-v { font-size: 15.5px; font-weight: 700; color: var(--ink); line-height: 1.32; margin: 0; }
 .loop-chips { display: flex; gap: 5px; flex-wrap: wrap; margin-top: 3px; }
 .loop-opt { padding: 5px 9px; border-radius: 99px; font-size: 11.5px; font-weight: 700; background: var(--screen); border: 1.5px solid var(--line); color: var(--ink); }
 .loop-opt.picked { background: var(--ink); border-color: var(--ink); color: #FFF; }
@@ -146,19 +146,19 @@ button:focus-visible, a:focus-visible, input:focus-visible, textarea:focus-visib
 .chat-who { display: flex; align-items: center; gap: 7px; font-size: 12.5px; font-weight: 800; color: var(--ink); }
 .chat-av { width: 24px; height: 24px; border-radius: 50%; background: var(--surface); border: 1.5px solid var(--line); display: grid; place-items: center; font-size: 10.5px; font-weight: 800; color: var(--ink); }
 .owner-pill { font-size: 10.5px; font-weight: 800; color: var(--muted); background: var(--surface); padding: 2px 8px; border-radius: 99px; }
-.chat-body { flex: 1; padding: 11px 11px 10px; display: flex; flex-direction: column; justify-content: space-between; gap: 9px; }
-.wa-bubble { align-self: flex-end; width: 96%; background: var(--wa-out); border: 1.5px solid #C8D4BE; border-radius: 16px 4px 16px 16px; padding: 8px 8px 6px; display: flex; flex-direction: column; gap: 5px; }
-.sticker-card { background: var(--card); border: 1.5px solid var(--ink); border-radius: 13px; padding: 11px 11px 9px; position: relative; display: flex; flex-direction: column; gap: 7px; }
-.sticker-card::after { content: ''; position: absolute; inset: 4px; border: 1px dashed var(--accent); border-radius: 9px; pointer-events: none; opacity: .5; }
+.chat-body { flex: 1; padding: 14px 12px 12px; display: flex; flex-direction: column; justify-content: space-between; gap: 12px; }
+.wa-bubble { align-self: flex-end; width: 100%; flex: 1; background: var(--wa-out); border: 1.5px solid #C8D4BE; border-radius: 18px 4px 18px 18px; padding: 9px 9px 7px; display: flex; flex-direction: column; gap: 6px; }
+.sticker-card { flex: 1; background: var(--card); border: 1.5px solid var(--ink); border-radius: 14px; padding: 14px 13px 11px; position: relative; display: flex; flex-direction: column; justify-content: space-between; gap: 9px; }
+.sticker-card::after { content: ''; position: absolute; inset: 5px; border: 1px dashed var(--accent); border-radius: 10px; pointer-events: none; opacity: .5; }
 .st-top { display: flex; align-items: center; justify-content: space-between; gap: 6px; }
-.st-name { font-size: 11px; font-weight: 800; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); }
-.st-syms { display: flex; gap: 6px; flex-wrap: wrap; }
-.st-sym { display: inline-flex; align-items: center; gap: 5px; background: var(--accent-soft); border: 1.5px solid var(--accent); color: var(--accent); border-radius: 10px; padding: 4px 8px; font-size: 12px; font-weight: 800; }
-.st-sym svg { width: 22px; height: 22px; flex: 0 0 auto; }
-.st-line { font-size: 13px; font-weight: 700; color: var(--ink); line-height: 1.3; margin: 0; border-top: 1px dashed var(--line); padding-top: 6px; }
-.st-line span { display: block; font-size: 10px; font-weight: 800; text-transform: uppercase; letter-spacing: .04em; color: var(--muted); margin-bottom: 1px; }
-.st-foot { border-top: 1px dashed var(--line); padding-top: 6px; }
-.wa-meta { align-self: flex-end; font-size: 10.5px; font-weight: 700; color: var(--muted); padding-right: 3px; }
+.st-name { font-size: 11.5px; font-weight: 800; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); }
+.st-syms { display: flex; gap: 7px; flex-wrap: wrap; }
+.st-sym { display: inline-flex; align-items: center; gap: 6px; background: var(--accent-soft); border: 1.5px solid var(--accent); color: var(--accent); border-radius: 11px; padding: 6px 10px; font-size: 12.5px; font-weight: 800; }
+.st-sym svg { width: 26px; height: 26px; flex: 0 0 auto; }
+.st-line { font-size: 14px; font-weight: 700; color: var(--ink); line-height: 1.32; margin: 0; border-top: 1px dashed var(--line); padding-top: 8px; }
+.st-line span { display: block; font-size: 10.5px; font-weight: 800; text-transform: uppercase; letter-spacing: .04em; color: var(--muted); margin-bottom: 2px; }
+.st-foot { border-top: 1px dashed var(--line); padding-top: 8px; display: flex; flex-direction: column; gap: 2px; }
+.wa-meta { align-self: flex-end; font-size: 11px; font-weight: 700; color: var(--muted); padding-right: 3px; }
 .friend-import { align-self: flex-start; width: 100%; background: var(--card); border: 1.5px solid var(--line); border-radius: 14px; padding: 8px 10px; display: flex; align-items: center; justify-content: space-between; gap: 8px; }
 .friend-import-label { font-size: 11.5px; font-weight: 700; color: var(--muted); }
 .import-btn { padding: 6px 11px; border-radius: 10px; font-size: 12px; font-weight: 800; border-color: var(--ink); background: var(--screen); color: var(--ink); white-space: nowrap; }
@@ -189,14 +189,14 @@ button:focus-visible, a:focus-visible, input:focus-visible, textarea:focus-visib
 .bamboo-bar::before, .bamboo-bar::after { content: ''; position: absolute; top: -1px; bottom: -1px; width: 4px; background: #9F895B; border-left: 1.5px solid var(--ink); border-right: 1.5px solid var(--ink); }
 .bamboo-bar::before { left: 32%; } .bamboo-bar::after { left: 72%; }
 .hang-row { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; padding: 10px 2px 0; position: relative; z-index: 1; }
-.hang-tag { position: relative; background: var(--card); border: 1.5px solid var(--ink); border-radius: 16px; padding: 26px 10px 14px; display: flex; flex-direction: column; align-items: center; gap: 6px; text-align: center; transform-origin: top center; }
+.hang-tag { position: relative; background: var(--card); border: 1.5px solid var(--ink); border-radius: 16px; padding: 24px 10px 14px; display: flex; flex-direction: column; align-items: center; gap: 6px; text-align: center; transform-origin: top center; }
 .hang-tag::after { content: ''; position: absolute; inset: 5px; border: 1px dashed var(--line); border-radius: 11px; pointer-events: none; }
 .hang-tag.urgent::after { border-color: var(--accent); opacity: .5; }
 .hang-tag:nth-child(odd) { transform: rotate(-1.3deg); } .hang-tag:nth-child(even) { transform: rotate(1.2deg); }
 .hang-tag:hover { transform: rotate(0deg) translateY(-2px); background: #FFF; }
-.hang-tag::before { content: ''; position: absolute; top: -15px; left: 50%; transform: translateX(-50%); width: 13px; height: 24px; background: var(--wood); border: 1.5px solid var(--ink); border-radius: 4px; z-index: 2; }
+.hang-tag::before { content: ''; position: absolute; top: -18px; left: 50%; transform: translateX(-50%); width: 13px; height: 22px; background: var(--wood); border: 1.5px solid var(--ink); border-radius: 4px; z-index: 2; }
 .hang-tag.urgent { border-color: var(--accent); background: #FFFDFB; }
-.hang-badge { background: var(--accent-soft); color: var(--accent); font-size: 10.5px; font-weight: 800; padding: 2px 8px; border-radius: 99px; margin-top: -6px; }
+.hang-badge { background: var(--accent-soft); color: var(--accent); font-size: 10.5px; font-weight: 800; padding: 2px 8px; border-radius: 99px; margin-top: -2px; }
 .hang-icon { width: 46px; height: 46px; border-radius: 12px; background: var(--accent-soft); color: var(--accent); display: grid; place-items: center; }
 .hang-icon svg { width: 34px; height: 34px; }
 .hang-icon.self { background: var(--surface); color: var(--ink); }
@@ -206,9 +206,9 @@ button:focus-visible, a:focus-visible, input:focus-visible, textarea:focus-visib
 .hang-mode.self { color: var(--ink); background: var(--surface); }
 
 /* Screen 5: Move card (friend's decision visible + heavy loop-in sheet) */
-.s5 { justify-content: space-between; gap: 10px; padding: 14px 18px 8px; }
-.move-stack { width: 100%; display: flex; flex-direction: column; gap: 9px; }
-.move-card { width: 100%; background: var(--card); border: 1.5px solid var(--ink); border-radius: 20px; padding: 14px 15px 12px; display: flex; flex-direction: column; gap: 9px; position: relative; }
+.s5 { justify-content: center; gap: 18px; padding: 14px 18px 10px; }
+.move-stack { width: 100%; display: flex; flex-direction: column; gap: 10px; }
+.move-card { width: 100%; background: var(--card); border: 1.5px solid var(--ink); border-radius: 20px; padding: 16px 16px 13px; display: flex; flex-direction: column; gap: 10px; position: relative; }
 .move-head { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
 .move-who { font-size: 14px; font-weight: 800; }
 .done-stamp { font-size: 11.5px; font-weight: 800; color: var(--accent); background: var(--accent-soft); border: 1.5px solid var(--accent); padding: 2px 9px; border-radius: 99px; opacity: 0; transform: scale(.88); transition: opacity .22s ease, transform .22s ease; }
@@ -232,15 +232,16 @@ button:focus-visible, a:focus-visible, input:focus-visible, textarea:focus-visib
 .btn-done { background: var(--surface); border-color: var(--ink); color: var(--ink); }
 .payoff-peggy { display: flex; flex-direction: column; align-items: center; gap: 2px; }
 
-/* Heavy loop-in sheet (overlay inside Screen 5) */
-.heavy-sheet { position: absolute; inset: 12px 14px 10px; background: var(--card); border: 2px solid var(--ink); border-radius: 22px; padding: 16px; display: none; flex-direction: column; justify-content: space-between; gap: 10px; z-index: 6; }
-.heavy-sheet.open { display: flex; }
+/* Heavy loop-in sheet (grounded modal sheet inside Screen 5) */
+.heavy-scrim { position: absolute; inset: 0; background: rgba(31,30,27,.26); display: none; align-items: flex-end; padding: 16px 14px 10px; z-index: 6; }
+.heavy-scrim.open { display: flex; }
+.heavy-sheet { width: 100%; background: var(--card); border: 2px solid var(--ink); border-radius: 22px; padding: 18px 16px 16px; display: flex; flex-direction: column; gap: 13px; }
 .hs-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 8px; }
 .hs-title { font-size: 16px; font-weight: 800; margin: 0; color: var(--ink); }
 .hs-sub { font-size: 12.5px; font-weight: 600; color: var(--muted); margin: 2px 0 0; }
 .hs-close { padding: 4px 10px; border-radius: 99px; font-size: 12.5px; }
 .hs-list { display: flex; flex-direction: column; gap: 8px; }
-.hs-item { display: flex; justify-content: space-between; align-items: center; gap: 8px; background: var(--screen); border: 1.5px solid var(--line); border-radius: 13px; padding: 11px 12px; text-decoration: none; color: var(--ink); }
+.hs-item { display: flex; justify-content: space-between; align-items: center; gap: 8px; background: var(--screen); border: 1.5px solid var(--line); border-radius: 13px; padding: 12px 13px; text-decoration: none; color: var(--ink); }
 .hs-item strong { font-size: 13.5px; }
 .hs-item span { font-size: 12px; font-weight: 600; color: var(--muted); text-align: right; }
 .hs-help { width: 100%; text-align: center; }
@@ -405,20 +406,22 @@ button:focus-visible, a:focus-visible, input:focus-visible, textarea:focus-visib
         <div class="peggy-wrap" data-peggy="stitch" data-size="md" id="s5Peggy"></div>
         <p class="voice" id="s5Voice" aria-live="polite">Their move, tonight.</p>
       </div>
-      <aside class="heavy-sheet" id="heavySheet" role="dialog" aria-label="Who they would want looped in">
-        <div class="hs-head">
-          <div>
-            <h2 class="hs-title">Who I'd want looped in</h2>
-            <p class="hs-sub">Loyalty, not snitching.</p>
+      <div class="heavy-scrim" id="heavyScrim">
+        <aside class="heavy-sheet" id="heavySheet" role="dialog" aria-label="Who they would want looped in">
+          <div class="hs-head">
+            <div>
+              <h2 class="hs-title">Who I'd want looped in</h2>
+              <p class="hs-sub" id="heavySub">Loyalty, not snitching.</p>
+            </div>
+            <button type="button" class="hs-close" id="closeHeavy" aria-label="Close">✕</button>
           </div>
-          <button type="button" class="hs-close" id="closeHeavy" aria-label="Close">✕</button>
-        </div>
-        <div class="hs-list" id="heavyList"></div>
-        <div style="display:flex;flex-direction:column;gap:8px;">
-          <button type="button" class="btn-primary hs-help" id="heavyToSafety">Talk to a person now →</button>
-          <p class="safety-foot">Everyday preference. Ask what helps today. Danger now? Call 995.</p>
-        </div>
-      </aside>
+          <div class="hs-list" id="heavyList"></div>
+          <div style="display:flex;flex-direction:column;gap:8px;">
+            <button type="button" class="btn-primary hs-help" id="heavyToSafety">Talk to a person now →</button>
+            <p class="safety-foot">Everyday preference. Ask what helps today. Danger now? Call 995.</p>
+          </div>
+        </aside>
+      </div>
     </section>
 
     <section class="screen s6" data-screen="6" aria-label="Talk to a person now" inert aria-hidden="true">
@@ -495,7 +498,7 @@ button:focus-visible, a:focus-visible, input:focus-visible, textarea:focus-visib
     },
     sort: {
       name: 'Help Me Sort',
-      svg: '<svg class="care-svg" viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5.5" y="5.5" width="25" height="25" rx="3"/><path d="M10.5 13 H25.5 M10.5 18 H25.5 M10.5 23 H20.5"/></svg>'
+      svg: '<svg class="care-svg" viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5.5" y="5.5" width="25" height="25" rx="3"/><path d="M10 18 H26 M12.5 13 H23.5 M12.5 23 H23.5"/></svg>'
     },
     distract: {
       name: 'Distract Me',
@@ -509,7 +512,7 @@ button:focus-visible, a:focus-visible, input:focus-visible, textarea:focus-visib
       move: '"Bring iced teh, sit with me, no advice."',
       dont: "Please don't: wring me for details.",
       actions: ['"Want me to save you a seat again?"', '"Bringing iced teh — no advice, just sit."'],
-      counsellor: 'Ms Tan · Poly Counsellor', adult: 'Trusted adult they name'
+      counsellor: 'The one they choose', adult: 'Trusted adult they name'
     },
     {
       id: 'hz', name: 'Haziq', ctx: 'NS book-in', sym: 'distract', urgent: false,
@@ -531,7 +534,7 @@ button:focus-visible, a:focus-visible, input:focus-visible, textarea:focus-visib
   const state = {
     cur: 1, prev: 1, vibes: false, pickedFriend: 'jw', pickedAction: 0,
     mine: new Set(['listen', 'distract']),
-    jio: "If I'm quiet 3 days, still invite. No need to reply.",
+    jio: "If I'm quiet 3 days, still invite. Longer, or worried? Check in today.",
     dont: 'Do not wring for details — no lectures.',
     loopChoice: '', trustedName: '', imported: false, doneIds: new Set()
   };
@@ -586,11 +589,11 @@ button:focus-visible, a:focus-visible, input:focus-visible, textarea:focus-visib
     const syms = [...state.mine].map(k => `<span class="st-sym">${ICONS[k].svg}${ICONS[k].name}</span>`).join('');
     const title = state.vibes ? 'CARE LABEL · JUST VIBES' : 'CARE LABEL · KAI';
     $('#swapSticker').innerHTML = `
-      <div class="st-top"><span class="st-name">${title}</span></div>
+      <div class="st-top"><span class="st-name">${title}</span><span class="tag-pill">${state.vibes ? 'ready-made' : 'your words'}</span></div>
       <div class="st-syms">${syms}</div>
       <p class="st-line"><span>Keep jio-ing me</span>${esc(state.jio)}</p>
       <p class="st-line"><span>Please don't</span>${esc(state.dont)}</p>
-      <div class="st-foot"><p class="safety-foot">${SAFETY_FOOT}</p></div>
+      <div class="st-foot"><p class="fine-print">A care label, not a diagnosis.</p><p class="safety-foot">${SAFETY_FOOT}</p></div>
     `;
   }
 
@@ -600,7 +603,7 @@ button:focus-visible, a:focus-visible, input:focus-visible, textarea:focus-visib
       const ic = ICONS[f.sym];
       return `<button type="button" class="hang-tag${f.urgent ? ' urgent' : ''}" data-pick="${f.id}">
         <span class="hang-icon${isSelf ? ' self' : ''}">${ic.svg}</span>
-        ${f.urgent ? '<span class="hang-badge">rough day</span>' : ''}
+        
         <span class="hang-name">${f.name}</span><span class="hang-ctx">${f.ctx}</span>
         <span class="hang-mode${isSelf ? ' self' : ''}">${ic.name}</span>
       </button>`;
@@ -627,6 +630,7 @@ button:focus-visible, a:focus-visible, input:focus-visible, textarea:focus-visib
     }));
     const msg = f.actions[state.pickedAction].replace(/^"|"$/g, '');
     $('#waLink').href = `https://wa.me/?text=${encodeURIComponent(msg)}`;
+    $('#heavySub').textContent = `${f.name} · Loyalty, not snitching.`;
     $('#heavyList').innerHTML = `
       <div class="hs-item"><strong>School counsellor</strong><span>${esc(f.counsellor)}</span></div>
       <a class="hs-item" href="tel:1771"><strong>mindline 1771</strong><span>24/7 · WA 6669 1771</span></a>
@@ -636,7 +640,7 @@ button:focus-visible, a:focus-visible, input:focus-visible, textarea:focus-visib
   }
 
   function toggleHeavy(open) {
-    $('#heavySheet').classList.toggle('open', open);
+    $('#heavyScrim').classList.toggle('open', open);
     $('#heavyToggle').setAttribute('aria-expanded', String(open));
   }
 
@@ -741,6 +745,7 @@ button:focus-visible, a:focus-visible, input:focus-visible, textarea:focus-visib
 
   $('#heavyToggle').addEventListener('click', e => { e.stopPropagation(); toggleHeavy(true); });
   $('#closeHeavy').addEventListener('click', e => { e.stopPropagation(); toggleHeavy(false); });
+  $('#heavyScrim').addEventListener('click', e => { if (e.target === $('#heavyScrim')) { e.stopPropagation(); toggleHeavy(false); } });
   $('#heavyToSafety').addEventListener('click', e => { e.stopPropagation(); toggleHeavy(false); go(6); });
   $('#didItBtn').addEventListener('click', e => {
     e.stopPropagation();
@@ -752,12 +757,12 @@ button:focus-visible, a:focus-visible, input:focus-visible, textarea:focus-visib
   $('#backSafety').addEventListener('click', e => { e.stopPropagation(); go(state.prev); });
 
   $('#viewport').addEventListener('click', e => {
-    if (e.target.closest('button, a, input, textarea, .heavy-sheet')) return;
+    if (e.target.closest('button, a, input, textarea, .heavy-scrim')) return;
     if (state.cur >= 1 && state.cur < 5) go(state.cur + 1);
   });
   document.addEventListener('keydown', e => {
     if (e.target && e.target.matches && e.target.matches('input, textarea')) return;
-    if (e.key === 'Escape' && $('#heavySheet').classList.contains('open')) { toggleHeavy(false); return; }
+    if (e.key === 'Escape' && $('#heavyScrim').classList.contains('open')) { toggleHeavy(false); return; }
     if (e.key === 'ArrowRight' && state.cur >= 1 && state.cur < 5) go(state.cur + 1);
     else if (e.key === 'ArrowLeft') { if (state.cur === 6) go(state.prev); else if (state.cur > 1) go(state.cur - 1); }
     else if (e.key === 'Escape' && state.cur === 6) go(state.prev);
