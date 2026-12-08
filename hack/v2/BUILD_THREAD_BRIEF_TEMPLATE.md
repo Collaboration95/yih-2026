@@ -22,21 +22,11 @@ Copy `OPENAI_API_KEY` and `ELEVENLABS_API_KEY` into this repo's gitignored `.env
 Choose a PWA, Mac desk pet, Telegram bot or a combination. Pick whatever makes the wow moment land on a projector and in the video, while staying honest about everyday use by SG youths. Record the choice in docs/DECISIONS.md.
 
 ## Team (use `delegate_task`; call `orchestrator_capabilities` once first)
-- **Coding:** run many in parallel with `isolation:"worktree"`, with narrow slices and clear file ownership. You merge.
-  - **Codex:** provider `codex`, `gpt-6.1-terra` / `gpt-6.2-astra`, reasoningEffort `high`.
-  - **Gemini 4 Neon swarms:** provider `antigravity`, `gemini-4-neon`, thought_level `high`. Neon is effectively unlimited, so burn it: coding slices, copy passes, audits, judge panels, frame checks.
-- **Checking gate:** **GPT-6.2 Sol** (provider `codex`, `gpt-6.2-sol`, reasoningEffort `xhigh`, serviceTier `priority`) checks every round:
-  - build green
-  - flow works
-  - safety branch correct
-  - no secrets
-  - no fabricated claims
-  - matches SPEC and PS
-  - no regressions
-  
-  Nothing is done until Sol passes it.
-- **Review:** **GPT-6.2 Astra** (reasoningEffort `high`) does a code and product review each round. Use it as a second opinion on UX logic and claims.
-- **UI/UX:** **Opus** delegates (provider `claudeAgent`, `claude-opus-5-5`, effort `high`) do visual design and UI/UX. You orchestrate, audit and finalise.
+**User directive: this is a hackathon. It just needs to WORK and look great. No code review.**
+- **Coding:** **Gemini 4 Neon swarms write all the code** (provider `antigravity`, `gemini-4-neon`, thought_level `high`). Run many in parallel with `isolation:"worktree"`, with narrow slices and clear file ownership. You merge. Neon is effectively unlimited, so burn it: coding slices, copy passes, judge panels, frame checks. Don't spend review effort on code quality, architecture or tests beyond "it builds and the flow runs".
+- **UI/UX audit:** **GPT-6.2 Sol** (provider `codex`, `gpt-6.2-sol`, reasoningEffort `xhigh`, serviceTier `priority`) and **GPT-6.2 Astra** (provider `codex`, `gpt-6.2-astra`, reasoningEffort `high`) audit the **UI/UX** each round from the running app and screenshots. They look at visual quality, clarity of the flow, the wow moment, copy (no slop), how faithful it is to Prompt Fu, mobile and projector legibility, and the safety-sheet tone. Each returns a ranked fix list, which you hand back to Neon. They do not review code.
+- **Must-work smoke check (you, each round, quick):** build passes, the full flow clicks through in the browser with zero console errors, the safety sheet opens, and the secret-scan script is clean. The secret scan stays because the repo is public.
+- **Design lead:** you (Opus) set the visual direction and make the final calls. You may use an Opus delegate (provider `claudeAgent`, `claude-opus-5-5`) for mascot and art direction.
 
 ## Visual direction
 The golden reference is **Prompt Fu**: /Users/speedpowermac/Documents/projects/CODE_MAIN/personal/aisgp/prompt-fu (GitHub Collaboration95/prompt-fu). Study its screens, docs/ and art: a charming mascot, bold, playful but clean. Carry that feeling here, in a warm and calm tone, with a still mascot on safety screens.
@@ -70,8 +60,11 @@ Also glance at Collaboration95/sollu and /Users/speedpowermac/Documents/projects
 - If the deploy fails, use the fallback: a Tailscale Funnel public URL from this Mac (see the `live-link` skill if available), and retry Lightsail next round.
 
 ## The loop (repeat until 07:00)
-1. Build or improve, using parallel delegates.
-2. Check: Sol gate, Astra review, real-browser screenshots at 390×844 and desktop, zero console errors.
+1. Build or improve, using parallel Neon coding delegates.
+2. Check:
+   - your must-work smoke check;
+   - real-browser screenshots at 390×844 and desktop;
+   - the Sol and Astra **UI/UX** audits, whose fix lists go to Neon next round.
 3. Evaluate: a Neon judge panel (5 personas) scores against RUBRIC + PS. A Neon UI/UX audit strips wordy copy and checks it feels on-brand with Prompt Fu.
 4. Record: docs/EVAL.md gets round N, score, the top 3 weaknesses and the next plan.
 5. Commit and push. docs/LOOP.md gets one line per round.
@@ -106,7 +99,7 @@ Pause it when HANDOFF.md is written.
 - A "Dramatised demo" label where PACK.md says.
 - Royalty-free, credited audio only.
 
-**3. Neon frame audit.** Extract every changed frame (`ffmpeg -vf "select='gt(scene,0.02)'" -vsync vfr`, plus 1 fps samples). Fan them out across many Neon agents, roughly 10–20 frames each. Each checks cropping, cut-off text, legibility, callout alignment, typos, overlaps, flashes, colour and "eye test" quality, and reports per frame. Opus fixes and re-renders, then re-audits until clean. Sol does a final check.
+**3. Neon frame audit.** Extract every changed frame (`ffmpeg -vf "select='gt(scene,0.02)'" -vsync vfr`, plus 1 fps samples). Fan them out across many Neon agents, roughly 10–20 frames each. Each checks cropping, cut-off text, legibility, callout alignment, typos, overlaps, flashes, colour and "eye test" quality, and reports per frame. Opus fixes and re-renders, then re-audits until clean. Sol and Astra do a final UI/UX and visual check.
 
 **4. Outputs** go in `media/`: mp4s, poster PNGs and the deck PDF, each ≤50 MB (otherwise use a GitHub release asset). Link them from the README.
 
