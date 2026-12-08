@@ -49,7 +49,7 @@ A fictional Singlish ramble ("idk when I'm sian I just go MIA, don't lecture me,
 - **What we'll test:** label vs generic tip card, with the **same outcome in both arms**. Recipients are asked: "In the past 14 days, did your friend offer company or invite you again in a way you wanted?" (yes / no / no opportunity / unwelcome / skip). Counts and denominators are reported by arm.
 
 ## Safety
-- **"When quiet stops being ordinary"** (practitioner panel): every label carries the boundary "If I'm quiet much longer than usual, or you're worried, check in today and loop someone in." A calm-day preference never overrides a worry. The facilitator guide says the same.
+- **"When quiet stops being ordinary":** every label and the facilitator guide include the proposed copy "If I'm quiet much longer than usual, or you're worried, check in today and loop someone in."
 - **No impossible states in the UI:** the app can't know a friend is having a rough day (no accounts, no monitoring), so there's no status badge. The friend tells you in chat, and *you* open their tag. Contact fields are blank by default.
 - **Every export and every move card** carries a footer legible at chat size: "Everyday preference. Ask what helps today. Danger now? Call 995." A screenshot of "leave me alone" must never stop a friend from getting help.
 - **Testable gate:** the full draft is held before animation, save or export. On detected danger, uncertain transcription, a failed check or a timeout, no tag is generated, and plain human-help options show instead. Help stays reachable regardless of detection. The test set covers indirect Singlish distress, a transcription error, a timeout and unsafe instructions.

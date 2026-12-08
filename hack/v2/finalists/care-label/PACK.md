@@ -121,7 +121,7 @@ Static hosting assumes **S$0/month** if usage stays inside a suitable free tier.
 6. **How do you know a tag works?** We have research on intentions and disclosure decisions. The pilot would provide the first recipient-reported evidence for Care Label.
 7. **Could a generated line be unsafe?** The full draft stays hidden through checking, including after edits. A failed or uncertain check opens human help. The owner approves every line before sharing.
 8. **Where do other people's details go?** Owners are prompted to leave names and quoted messages out. Pilot participants use local text or presets. A friend can save or forward anything they receive.
-9. **Who has agreed to take part?** The pitch proposes PAYM as host and Impart NEXT for copy review. No pilot agreement, student interview or endorsement is claimed here.
+9. **Who has agreed to take part?** The pitch proposes PAYM as host and Impart for copy review. Those discussions and student interviews are still ahead.
 10. **What counts as success?** Report welcome offers, unwelcome offers, no opportunities, skips and missing follow-ups by arm. A tap by the reader cannot tell us how the recipient felt.
 
 ## 10. Safety, privacy and additions for the brief
@@ -129,6 +129,8 @@ Static hosting assumes **S$0/month** if usage stays inside a suitable free tier.
 **Every export and every Move card.** Place this footer on each PNG, sticker, link-rendered tag, paper tag and Move card. Check it at ordinary chat size and on paper:
 
 > Everyday preference. Ask what helps today. Danger now? Call 995.
+
+Keep the separate everyday check-in line on each label and in the facilitator guide. “If I'm quiet much longer than usual, or you're worried, check in today and loop someone in.”
 
 **Human help.** Keep “Talk to a person now” reachable from every screen regardless of detection. Show **995** first for immediate danger, then **SOS 1767 · SOS CareText WhatsApp 9151 1767 · mindline 1771 (WhatsApp +65 6669 1771)**. A reader can seek help without waiting for the owner, a parent or another contact. “This feels heavy” also opens the owner's *Who I'd want looped in* field if they chose to share it. For everyday support the prompt is “Loop them in with your friend.” Offer **school counsellor → mindline 1771 → a trusted adult I name**. Start blank, let the owner skip it, and ask separately before including it in an export. [Singapore emergency medical services](https://www.scdf.gov.sg/home/about-scdf/emergency-medical-services) · [SOS](https://www.sos.org.sg/contact-us/) · [National mindline](https://www.moh.gov.sg/newsroom/national-mindline-1771-to-provide--round-the-clock-support-for-mental-health/)
 

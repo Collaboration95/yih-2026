@@ -9,8 +9,8 @@
 ## Who
 Any 16–25 student who is the friend someone texts. Proposed first users include MOE Peer Support Leaders and HPB-trained IHL peer supporters.
 
-## Entry point (panel fix: avoid "1 am friction")
-Hi-Lite is learned **in a group first**. A 20-minute **Marker & Beam** table game is run by a peer-supporter club, a CCA or a PAYM youth night: friends roast their own "don't stress bro" drafts on fictional scenario cards, then try the app's practice mode. The pocket app is the takeaway (QR on the card), so by 1 am it's a habit, not a discovery. First adopters are 18+ IHL peer supporters, IMPART LEVEL and Youth Corps volunteers. JC PSL cohorts follow once school consent is in place.
+## Entry point
+Propose a 20-minute **Marker & Beam** introduction at a peer-supporter club, a CCA or a PAYM youth night. Friends discuss fictional drafts and try practice mode. A QR code on the card lets them open the app again when writing a reply. Invite IHL peer supporters aged 18+ first, and approach IMPART LEVEL and Youth Corps Singapore about facilitating. Approach JC Peer Support Leader cohorts after agreeing consent arrangements with the school.
 
 ## The one flow (5 screens)
 1. **Situation.** First and biggest: **"⚠ I'm worried they may be unsafe"**, which goes straight to the crisis bridge, before any typing. Then chips, with no login and no paste: `heavy text` · `they opened up` · `exhausted / numb` · `family / NS`. Subline: "their text stays out".
@@ -33,7 +33,7 @@ Messy draft → Nib's deadpan sigh → the marker **squeak** under "don't stress
 
 ## Character
 **Nib**, a chunky lime-yellow felt-tip highlighter with stubby arms, big eyes and a clickable cap.
-- **Precedent named on the comparison slide:** HAILEY (feedback and suggested rewrites for adult peer supporters), Kognito (simulated conversations), Grammarly tone, Koko. Hi-Lite's testable contribution is **one cue on your own words, with no rewrite**, that preserves the friend's or teammate's choice.
+- **Precedents named on the comparison slide:** HAILEY (feedback and suggested rewrites for TalkLife peer supporters), Kognito (simulated conversations), Grammarly tone and Koko. Hi-Lite tests whether **one cue on your own words** helps you preserve the friend's or teammate's choice.
 - **Poses:** sweep-squeak · beam-tilt / card-hold · happy nod · **capped grey** (safety: still, matte, no jokes).
 - **Voice:** "their text stays out" · "ask before you fix" · "equal teammate, not porcelain" · "your words, not mine".
 
@@ -45,7 +45,7 @@ Messy draft → Nib's deadpan sigh → the marker **squeak** under "don't stress
 | ③ Help-seeking as strength | Crisis bridge | Bridge completion in practice, reported adult handoff where relevant, helper help-seeking willingness and the [WHO-5 wellbeing questionnaire](https://www.who.int/publications/m/item/who-ucn-msd-mhe-2024.01). | "Snitching" norm, secrecy |
 
 ## Evidence (safe wording from hack/research/anchors-verified.md + hack/v2/research/behaviour-evidence.md)
-- **HAILEY (Sharma 2023, Nat Mach Intell):** "In a 300-person TalkLife trial, AI feedback was associated with 19.6% higher conversational empathy", and 38.9% higher among supporters who reported difficulty providing support. Caveat: adults, suggested rewrites. Our highlight-only youth adaptation is untested, and the pilot tests it.
+- **HAILEY (Sharma 2023, Nat Mach Intell):** In a 300-person TalkLife trial, feedback with suggested rewrites was associated with 19.6% higher expressed empathy in replies, and 38.9% higher among supporters who reported difficulty providing support. A secondary exploration of empathy scores had mixed results. Hi-Lite's youth draft cue remains untested. [Author manuscript, pp. 10–12](https://behavioral-data.github.io/resources/pubpdfs/sharma2023human.pdf#page=12)
 - **Hart 2022:** "Teen MHFA improved students' intended responses to a peer in a vignette, while measured peer-helping behaviours did not significantly improve at 12 months." This is why the help sits at the moment.
 - **Dazzi 2014:** "A review of 13 studies found no statistically significant increase in suicidal thoughts after participants were asked about suicide." The review concerns direct enquiry in studied settings. The draft-only safety gate still needs testing.
 - **SG:** the hackathon brief cites a Beyond the Label evaluation suggesting a gap between awareness and supportive attitudes. Resource awareness was reported as **94.1% of 2,087 BtL programme participants (FY2025, secondary press)**. The original evaluation could not be independently verified. MOH reported in 2026 that 70% of young persons with mental health symptoms did not seek professional support, citing the 2024 National Youth Mental Health Study. HPB trained over 2,200 IHL student peer supporters in 2023.
@@ -57,7 +57,7 @@ Messy draft → Nib's deadpan sigh → the marker **squeak** under "don't stress
 ## Privacy
 - The app has no chat import. Ask helpers to type their own reply and omit names. The on-device blocker checks for pasted friend quotes and can miss typed names or identifying details.
 - **Practice mode (fictional drafts)** uses the cloud model via a server-side proxy that returns strict JSON `{span, zone, moveId}`. It never returns a generated reply.
-- **Real conversations are on-device only in the pilot** (NYC panel fix). A typed draft can still name a classmate, so real drafts are never sent to the cloud. Feedback comes from on-device pattern rules + a phrase library, with a small local model as phase 2. The cloud model is used only for fictional practice scenarios. Any later live cloud mode would need an explicit opt-in, verified retention terms and checked network logs. Give age-appropriate privacy information and a separate choice about pilot research.
+- **Real conversations are on-device only in the pilot.** A typed draft can still name a classmate. Feedback comes from on-device pattern rules and a phrase library, with a small local model as a later option. Cloud practice uses fictional drafts. Any later live cloud mode would need explicit opt-in, verified retention terms and checked network logs. Give age-appropriate privacy information and a separate choice about pilot research.
 - No accounts. Cache the crisis bridge after the first load and verify offline display on pilot devices. Calls and messages require service.
 
 ## What we added to fit the PS (vs the v1 Hi-Lite build)
@@ -84,6 +84,6 @@ Messy draft → Nib's deadpan sigh → the marker **squeak** under "don't stress
 - **ChatGPT:** can draft messages. Hi-Lite offers one cue from a fixed library. [OpenAI Academy](https://academy.openai.com/public/clubs/work-users-ynjqu/resources/chatgpt-for-any-role)
 
 ## Pilot + cost
-- **Proposed outreach:** one IHL peer-supporter club, one JC Peer Support Leader cohort and facilitators from IMPART's LEVEL training programme. Ask practitioners to review the copy.
-- **Month 1:** consent + baseline → 10-min practice + live use vs a static tip card → 7-day self-report + blind vignette rating.
+- **Proposed outreach:** one IHL peer-supporter club, IMPART LEVEL and Youth Corps Singapore as possible facilitators, and one JC Peer Support Leader cohort after school consent arrangements. Ask practitioners to review the copy.
+- **Month 1:** consent and baseline → facilitated introduction with ten minutes of practice, followed by optional everyday use. Compare Hi-Lite with a static tip card using seven-day self-report and blind vignette ratings.
 - **Cost:** proposed free access for students. About S$380–620/year for hosting and model use at 1,000 active students, a planning estimate using the assumptions in PACK §8. Ask PAYM about local funding and consider NYC's Young ChangeMakers grant. Eligibility and caps are to verify.
