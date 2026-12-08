@@ -171,9 +171,9 @@ Designed to open **any** finalist's 5-minute video or live finals pitch with zer
 | **0:12–0:15** | **Bridge to Finalist** | Second half fades in: *BtL FY2025 (n=2,087 participants, secondary press): 94.1% aware, yet attitudes & help-seeking willingness fell.* | *(Insert 1-line bridge for A, B, or D below.)* | *(Insert 1-line bridge for A, B, or D below.)* |
 
 ### 1-Line Bridge into Each Finalist (0:12–0:15)
-- **Into Finalist A (Hi-Lite v2):** *"Even when 94.1% of Beyond the Label participants know help exists, stigma and uncertainty make friends freeze at 1 am—so we built **Hi-Lite** to coach that exact reply."*
+- **Into Finalist A (Hi-Lite v2):** *"Even though 94.1% of 2,087 Beyond the Label programme participants (FY2025, secondary press) knew where to get support, stigma and uncertainty make friends freeze at 1 am—so we built **Hi-Lite** to coach that exact reply."*
 - **Into Finalist B (Care Label):** *"Awareness didn't fix the awkwardness—so we went beyond the label by giving **everyone** a **Care Label** you swap with friends before a rough week hits."*
-- **Into Finalist D (Plus-One):** *"When one in three fears looking weak to friends—and MOH reported 70% of young persons with symptoms didn't seek professional support—we turn a friend into your **Plus-One** to the door."*
+- **Into Finalist D (Plus-One):** *"With that stigma hanging over peers—and MOH reporting in 2026 that 70% of young persons with mental health symptoms did not seek professional support (citing the 2024 National Youth Mental Health Study)—we turn a friend into your **Plus-One** to the door."*
 
 ### Optional Live-Finals QR Upgrade (only if room Wi-Fi is pre-tested)
 - If finals give 30 seconds before the timer starts, display a Blur Sotong QR asking the judges the matched behavioural question (*"Would you pick up if a teammate texted they weren't ok?"* + *"Guess the room %"*)—showing the live ink-pop in 5 seconds flat, then cutting straight to the Pang 2017 slide. **Default to hands-up** if room Wi-Fi is untested so nothing stalls the 5-minute clock.

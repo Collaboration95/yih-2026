@@ -1,0 +1,76 @@
+# Plus-One — SPEC (v2 finalist D, canonical)
+
+**Pitch:** Nobody should walk to counselling alone. Send one friend a +1 Pass.
+**Deck hook:** Youths go to friends first. Make the friend the door, not the destination.
+**Repo:** reuse `parrot-first` (Collaboration95/parrot-first); rename at the build thread's discretion. v1 spec: hack/finalists/parrot-first/SPEC.md. Gen-2 detail: hack/v2/ideas/gen2/D-plus-one.md (variant `plus-one-pango`). Red team: hack/reviews/v2-gen1.md.
+
+## The problem moment
+You've decided you probably should see the school counsellor, or WhatsApp mindline 1771. You've had the booking page open for a week. What stops you isn't knowing where help is. It's walking in **alone**, feeling weak ("can tahan one"), and not knowing what to say. Your friends would come if you asked, but asking feels like a burden.
+
+## Who
+A 16–25 student who is ready-ish to take a first formal step (a counsellor, mindline 1771, CHAT, or telling a parent), and the one friend they trust. Guys / NS get a "spotter" skin.
+
+## The one flow (5 screens)
+1. **Step + paiseh meter.** Pick the step: `School counsellor` · `mindline 1771 (WhatsApp)` · `CHAT` · `Tell a parent`. Drag "how awkward will asking a friend be?" (1–10).
+2. **Build the +1 Pass.** Tap boundary chips: `Zero questions` · `Don't read my screen` · `Kopi after` · `Just walk me to the door`. Add a time and place. Send the pass link to **one** friend through your own WhatsApp/Telegram. The pass carries **no reason and no symptoms**.
+3. **Friend's Wingman card** (the friend's phone). Three moves: **1. Sit beside / walk to the door. 2. Don't peek or quiz. 3. Mark the win, then kopi.** Plus the line "You're a friend, not their counsellor." The friend taps **"I'm your +1"**.
+4. **Doorway** (together). One tap opens the booking page or mindline 1771 WhatsApp, with your first line copied locally. Optional: "practise your first line", a 2-turn rehearsal (the v1 Parrot First mechanic, now a drawer). Optional Parent option: draft in Mandarin, Malay or Tamil with an English back-translation, locked out if the home is unsafe.
+5. **Clang + proof.** Tap "Sent / walked in". **CLANG**: the iron **"CAN TAHAN"** plate falls off Pango. Paiseh proof: "You guessed asking would be 8/10 awkward. It was 3." Pango clinks an iced Milo with the friend.
+
+The safety screen is reachable from every screen.
+
+## Wow moment (projector, split screen, 20 s)
+The requester sends a zero-questions +1 Pass → the friend's phone pops the Wingman card → "I'm your +1" → the two walk to the door → **CLANG**, the plate drops → the paiseh bar collapses 8 → 3.
+
+## Character
+**Pango**, a Sunda pangolin (native to Singapore) slumped under a clunky iron plate stamped "CAN TAHAN".
+- **Poses:** Armoured (slumped) · Wingman walk (standing tall beside a mate) · Unarmoured win (plate on the floor, Milo) · **Still** (safety: seated, grey, no props).
+- **Voice:** "Even pros bring a spotter." · "Zero questions. Just sit beside." · "Drop the plate." · "Your words. Your send."
+
+## PS mapping
+| Outcome | Screen | Behaviour metric | Barrier |
+|---|---|---|---|
+| ③ Help-seeking as strength (hero) | 1, 4, 5 | **7-day self-reported first contact or attendance** vs a static resource-card control; GHSQ intentions | Self-reliance stigma ("help = weak"), uncertainty |
+| ① Concrete, respectful action | 3 | % of passes accepted and completed (the friend showed up) | Uncertainty for the friend ("what do I do?") |
+| ② Inclusive spaces | 2–3 | Perceived respect/privacy rating; no disclosure needed to get company | Stigma (gossip), norms (solo is "normal") |
+
+## Evidence (safe wording only)
+- **Gulliver 2010 (verified):** "A review of 22 studies identified stigma, difficulty recognizing symptoms, and self-reliance among youth help-seeking barriers." Encouragement from others was a facilitator.
+- **NUS (organiser reference):** "NUS researchers found that attitudes, stigma and self-reliance are relevant to young adults' mental-health help-seeking intentions in Singapore" (Chua & Lee 2024).
+- **NCSS 2026:** "NCSS reports that social-circle encouragement can influence young adults' help-seeking."
+- **SG:** the problem statement cites BtL FY2025: 94.1% of 2,087 programme participants aware, while help-seeking willingness fell 87.7% → 83.7% (secondary press). MOH 2026's 70% statement (safe wording in anchors-verified.md).
+- **Being checked by Terra** (hack/v2/research/stats-round2.md): NPHS informal-help willingness 88.7% at ages 18–29; Flynn & Lake 2008 / Zhao & Epley 2022 for the paiseh proof. Don't use these until they're verified.
+- **What's new:** MindSG already suggests bringing someone to a first visit. We make the *asking* easy, give the friend a role, and count whether it happened.
+
+## Safety
+- Two-beat gate (`safety.ts`, before any model call). Clear risk shows Still Pango and help now. Ambiguous input gets a check-in with help visible.
+- Persistent "talk to a person now": **995 first** · **SOS 1767** · **SOS CareText WhatsApp 9151 1767** · **mindline 1771** (WhatsApp +65 6669 1771). Never 6389 2222. An SAF counselling line can be added only after verification.
+- Plus-One is for a *first step*, not a crisis. If the step is urgent, the pass screen points to 995 / SOS, not a friend.
+- The Wingman card protects the friend: "You're a friend, not their counsellor."
+
+## Privacy
+- No accounts and no server database. The pass link encodes only the boundary-chip IDs plus a neutral time and place.
+- Rehearsed text and the first line stay on the device (clipboard only, never in a URL). Paiseh data is local and expires in 7 days.
+- No third party's text ever reaches a model.
+
+## What we added to fit the PS (vs v1 Parrot First)
+- Kept: the 390px PWA shell, `/api/llm` + demo mode, `safety.ts`, the local-copy handoff, and the 2-turn rehearsal (now optional).
+- Added:
+  - the **+1 Pass** and **Wingman card**, which make a solo help-seeking tool a two-person behaviour (outcome ① + ②)
+  - boundary chips, so no disclosure is needed
+  - Pango's **CAN TAHAN** clang as "help-seeking is strength" (outcome ③) + the spotter/NS skin
+  - the paiseh-meter proof screen
+  - the optional multilingual Parent option
+
+## Distinctness
+| | A Hi-Lite v2 | B Care Label | **D Plus-One** |
+|---|---|---|---|
+| Who's struggling | the friend | anyone | **me** |
+| When | the 1 am text | calm day → read on rough days | **before the scary step** |
+| Hero | ① support | ② inclusion | **③ help-seeking** |
+| Wow | highlighter | stitched tag | **+1 Pass + clang** |
+
+## Pilot + cost
+- **Partners:** CCSS CareCounselling / CareYouth + one poly/ITE student wellness office (a "Bring a +1" link on the booking page) + PAYM Sengkang East YN (printable pocket +1 cards).
+- **Month 1:** wk 1 co-review copy with counsellors + 5–8 youths with lived experience; wks 2–4 a feasibility pilot (18+ or with consent) vs a static resource card, measuring 7-day contact / show-up, Wingman completion and GHSQ. Kill it if there's no lift.
+- **Cost:** a static PWA, with an optional model call only for the rehearsal drawer. Under S$400/yr per 10,000 sessions (estimate); S$0.15 per printed card.
