@@ -11,7 +11,7 @@ You are the **lead Opus orchestrator for __NAME__**, one of the top 3 ideas for 
 - **EVENT.md, RUBRIC.md** (with the PS gate), **anchors-verified.md** (the only citation wording allowed; add verified organiser references as needed), **cute-design.md**.
 
 ## Keys
-Copy `OPENAI_API_KEY` and `ELEVENLABS_API_KEY` into this repo's gitignored `.env.local` (chmod 600) from `/Users/speedpowermac/Documents/projects/CODE_MAIN/personal/yih-2026/.env` if that exists, else from `/Users/speedpowermac/Documents/projects/CODE_MAIN/personal/voice-hk/.env`. The user is refreshing these files tonight. **Re-copy and re-test whenever a key is rejected.** Never print keys, and never put them in the bundle, logs, screenshots, videos or the README. Run a secret-scan script (build output, tracked files, git history, the literal key values) before every push. Scripted demo mode must always work with no key. If keys are still invalid, write `BLOCKED: keys` at the top of docs/LOOP.md and carry on.
+Copy `OPENAI_API_KEY` and `ELEVENLABS_API_KEY` into this repo's gitignored `.env.local` (chmod 600) from `/Users/speedpowermac/Documents/projects/CODE_MAIN/personal/yih-2026/.env`; both keys were verified working at 20:45 Tue. **Re-copy and re-test whenever a key is rejected.** Never print keys, and never put them in the bundle, logs, screenshots, videos or the README. Run a secret-scan script (build output, tracked files, git history, the literal key values) before every push. Scripted demo mode must always work with no key. If keys are still invalid, write `BLOCKED: keys` at the top of docs/LOOP.md and carry on.
 
 ## Timeline (SGT)
 - **Now → 07:00 Wed:** continuous build → eval → improve loop.
@@ -64,7 +64,10 @@ Also glance at Collaboration95/sollu and /Users/speedpowermac/Documents/projects
 - Region `ap-southeast-1`. The smallest instance or container service that works.
 - HTTPS (Caddy or a Lightsail cert). Serve the production build plus the server-side LLM proxy. Keys go in server env only, never in the repo.
 - Add `deploy/` with scripts and a README section.
-- **Known blocker:** the local IAM user `macos-m1` currently has **no Lightsail permissions** (AccessDenied on lightsail:GetInstances). Test with `aws lightsail get-instances --region ap-southeast-1`. If it's still denied, write `BLOCKED: lightsail IAM` in LOOP.md and use the fallback: a Tailscale Funnel public URL from this Mac (see the `live-link` skill if available) so judges still get a working link. Retry Lightsail each heartbeat.
+- **AWS access:** always use `AWS_PROFILE=rewind-terraform-apply`. The default profile has no Lightsail rights; this one was verified working. Region `ap-southeast-1`.
+- **The account already has 4 unrelated Lightsail instances. NEVER modify, stop, reboot, delete or reuse any existing resource.** Create only new resources named `yih-__SLUG__` (instance, static IP, firewall rules, certs), tagged `project=yih-2026`. Before any delete or update, confirm the name starts with `yih-__SLUG__`.
+- Record what you created in deploy/RESOURCES.md.
+- If the deploy fails, use the fallback: a Tailscale Funnel public URL from this Mac (see the `live-link` skill if available), and retry Lightsail next round.
 
 ## The loop (repeat until 07:00)
 1. Build or improve, using parallel delegates.
