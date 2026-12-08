@@ -82,3 +82,4 @@
 - 2026-12-08 20:43 v2 IDEAS.md: v2 section added on top (families A–E with scores, bench, graveyard; v1 kept below). 13/16 Astra reviews in; strongest convergent theme = 'return after absence, seat saved, no why' (reserve E).
 - 2026-12-08 20:44 v2 stage 3 done: all 16 Astra reviews in (hack/v2/reviews/). v1-mutations: Hi-Lite Inclusion Edition #1.
 - 2026-12-08 20:45 supervisor: phase A, gen-2 evolving (families A Hi-Lite v2 / B Care Label / D Plus-One; reserve C), ~175 v2 ideas; orchestrator running, reviewer up to date; no action.
+- 2026-12-08 20:47 v2 stage 5→6: gen-2 in (A/B/D canonicals + C/E reserves in hack/v2/ideas/gen2/). Opus wrote canonical SPECs: hack/v2/finalists/{hi-lite,care-label,plus-one}/SPEC.md. Running: 3 Neon PACK writers, 3 Neon wireframe builders, Astra gen-2 reviews (care-label; hi-lite+plus-one), Terra stats round 2 (NPHS 88.7%, Pang 35.1%, Flynn & Lake, Zhao & Epley).
