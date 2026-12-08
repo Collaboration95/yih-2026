@@ -26,3 +26,4 @@
 - 2026-12-08 12:39 gen2: say-the-hard-thing done (best: 'Parrot First' — rehearse first contact with mindline/CHAT/parent on Pip the parrot, then one-tap handoff prefilled with your own opener; anchors Gulliver 2012, Cross 2011). Astra gen-2 review launched.
 - 2026-12-08 12:39 gen2: self-distancing done (best: 'Flipside' — your spiral becomes a friend's text, you write the kind reply, it flips back to your name; verdict: MODULE inside a host). Astra gen-2 review launched.
 - 2026-12-08 12:39 heartbeat: gen 2 in progress (5/7 families done), 92 gen-1 ideas; orchestrator running; review thread sent gen-1 shortlist + gen-2 files.
+- 2026-12-08 12:39 gen2: worry-bird done (best: Telegram bot + Mini App; flick worries all day, 13 collapse into 2 eggs at Worry Time, crack yesterday's false alarms → Worry Reality Rate). Astra gen-2 review launched.
