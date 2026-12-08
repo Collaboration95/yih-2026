@@ -40,3 +40,4 @@
 - 2026-12-08 12:50 stage 6: hi-lite PACK.md done (storyboard, wow, paper slide, Q&A, comparison, cost). Astra fact-check + apply-fixes launched.
 - 2026-12-08 12:50 stage 6: parrot-first PACK.md done. Astra fact-check + apply-fixes launched.
 - 2026-12-08 12:52 stage 6: worry-bird PACK.md done. Astra fact-check + apply-fixes launched. All 3 packs drafted.
+- 2026-12-08 12:53 stage 7: parrot-first wireframe built (7 screens, 0 console errors). Stage 8 Neon UI/UX audit launched (fix-in-place + AUDIT.md).

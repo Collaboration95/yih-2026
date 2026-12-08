@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Hi-Lite — Wireframe</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23d8ff3d'/%3E%3C/svg%3E">
 <style>
   :root {
     --page: #f4f1ea; --surface: #fdfcf9; --soft: #f3f1eb; --crisis: #ecece8;
@@ -115,7 +116,7 @@
     border-radius: 16px; background: var(--soft); border: 1.5px solid var(--line);
   }
   .draft-text { margin: 0; font-size: 20px; line-height: 1.55; font-weight: 500; }
-  .hl-wrap { position: relative; display: inline-block; padding: 0 3px; margin: 0 -3px; z-index: 1; }
+  .hl-wrap { position: relative; display: inline-block; padding: 0 2px; z-index: 1; }
   .hl-bar {
     position: absolute; left: 0; right: 0; bottom: 2px; height: 0.72em;
     background: var(--accent); border-radius: 4px; z-index: -1;
@@ -147,7 +148,7 @@
     content: ""; display: block; width: 44px; height: 6px; border-radius: 999px;
     background: var(--accent); border: 1px solid var(--ink); margin: 0 auto 12px;
   }
-  .holder-mascot { width: 112px; margin-top: -22px; z-index: 1; }
+  .holder-mascot { width: 112px; margin-top: -12px; z-index: 1; }
   .replay-btn { margin-top: 8px; font-size: 13px; color: var(--muted); padding: 4px 10px; border-radius: 999px; }
   .replay-btn:hover { color: var(--ink); background: var(--soft); }
 
@@ -420,7 +421,7 @@
       : pose === "nod"
       ? `<path d="M30 76Q16 66 20 54M90 76Q104 66 100 54" fill="none" stroke="#18191b" stroke-width="4" stroke-linecap="round"/>`
       : pose === "peek"
-      ? `<path d="M30 76Q15 70 19 56M90 82Q100 88 96 96" fill="none" stroke="#18191b" stroke-width="4" stroke-linecap="round"/>`
+      ? `<path d="M30 76Q14 68 18 54M90 82Q100 88 96 96" fill="none" stroke="#d8ff3d" stroke-width="5" stroke-linecap="round"/>`
       : `<path d="M30 79Q20 87 24 96M90 79Q100 87 96 96" fill="none" stroke="#18191b" stroke-width="4" stroke-linecap="round"/>`;
 
     return `<svg viewBox="0 0 120 128" role="img" aria-hidden="true">${squeak}${arms}${tip}<rect x="30" y="40" width="60" height="74" rx="20" fill="${fill}" stroke="#18191b" stroke-width="3"/><line x1="42" y1="104" x2="78" y2="104" stroke="#18191b" stroke-width="2" stroke-linecap="round" opacity=".2"/>${eyes}${mouth}<path d="M44 114v6M76 114v6" stroke="#18191b" stroke-width="4.5" stroke-linecap="round"/></svg>`;
