@@ -2,20 +2,67 @@
 
 Each idea has a ≤2-line summary. Scores use RUBRIC.md (`0.25N+0.25F+0.20E+0.20S+0.10P`, /10). Detail lives in `hack/ideas/raw/*.md` (gen 1) and `hack/ideas/gen2/*.md` (gen 2). Reviews: `hack/reviews/`.
 
-## Shortlist (live, ranked) — after gen 1, gen 2 in progress
-Gen 1 = 92 ideas, about 12 underlying interventions. Seven families are evolving in gen 2. Each gets 4 mutated variants plus a fused "best version", fixing the red-team issues in `hack/ideas/GEN2_BRIEF.md`.
+## Shortlist (live, ranked) — after gen 2 → 3 finalists
+Converged from 92 gen-1 ideas → 7 gen-2 families (28 variants + 8 blind-spot ideas) → 3 finalists. Verdicts agreed by the orchestrator, the Opus red-team (`reviews/opus-gen2.md`) and Astra (`reviews/astra-gen2-*.md`). Specs in `hack/finalists/<slug>/SPEC.md`, packs in `PACK.md`, wireframes in `hack/wireframes/<slug>/`.
 
-| Rank | Family (gen-2 file) | ≤2-line summary | Why it's alive | Main risk |
-|---|---|---|---|---|
-| 1 | **Friend Coach** (`gen2/friend-coach.md`) | A tiny buddy helps you reply well when a friend texts something heavy, and walks you through the crisis branch. Anchor: HAILEY (Sharma 2023, Nat Mach Intell). | Both red-teams' top rubric fit. The AI coaches a human helper and never replaces one. | The least cute; "AI-written empathy" optics |
-| 2 | **Say the Hard Thing** (`gen2/say-the-hard-thing.md`) | Practise the conversation you're dreading (parent, counsellor, CNY relatives) on a cute parrot in realtime voice, then do it for real with one tap. | Hits the 70%-don't-seek-help stat head on. Realtime voice roleplay is LLM-native. | Paper anchor still to find; mustn't re-enact harm |
-| 3 | **Curtain Theatre** (`gen2/curtain-theatre.md`) | The user's seed reborn: curtains close at your Worry Time and the pet performs your day's worries as a third-person puppet show. You direct the ending. | The most video-able image. Theatre = self-distancing (Kross). The user loves it. | Forced interrupts; dose honesty |
-| 4 | **Worry Bird** (`gen2/worry-bird.md`) | Flick worries at a bird while studying. At Worry Time it coughs them back up grouped: "13 worries were really 2." | Blind-review top pick. The clustering moment is the CBT insight, made visible in 3 s. | "Just a journal"; small effect sizes |
-| 5 | **Self-distancing flip** (`gen2/self-distancing.md`) | Your self-attack flips into a text from your best friend. You reply kindly, then it flips back to you, by name. | Cleanest one-moment wow. Kross 2014, Neff. Might be a module of #3/#4 instead. | Crowded; "it's a prompt" |
-| 6 | **Reach Out** (`gen2/reach-out.md`) | One-tap "low-battery jio" / thank-you nudges that make the prediction gap visible (you guess 3/10, they felt 9/10). | Moves youths toward each other. Liu 2023, Kumar & Epley 2018. | Two-user cold start |
-| 7 | **Blind spots** (`gen2/blind-spots.md`) | New ideas for boys/NS, the wait for professional care, parents, ITE, multiracial youth, crisis ambiguity. | Gaps that judges care about and that nobody covered. | Unknown yet |
+| # | Finalist | ≤2-line summary | Score (rubric /10) | W·R·C·L·B | Strongest verified anchor |
+|---|---|---|---|---|---|
+| 1 | **Worry Bird** (+ Curtain Call stage, + Flipside module) | Flick worries at a bird all day. At Worry Time it coughs them up and they snap into 2–3 eggs ("13 worries were really 2"). You fix the labels, pick one to act on, and next day see which never hatched. | 7.7 | 9·10·10·8·9 | Worry postponement (McGowan & Behar 2013; Dippel 2024 meta: small effects) + LaFreniere & Newman 2020 (91.4% of worries untrue, N=29 GAD) |
+| 2 | **Hi-Lite** | When a friend texts "I'm so done lol", a highlighter character highlights the minimising phrase in YOUR draft and gives one move. It never writes the reply. The crisis bridge shows you how to bring in a human together. | 7.8 | 8·9·8·9·9 | Sharma 2023 HAILEY, Nat Mach Intell (RCT N=300, +19.6% empathy) |
+| 3 | **Parrot First** (+ First Chair) | Practise the first message to mindline 1771 / a counsellor / your mum on Pip, a labelled practice parrot. Pip proudly repeats your best line, then one tap opens the real chat with your words ready to paste. | 7.7 | 8·9·9·9·9 | Gulliver 2010 (barriers to youth help-seeking); rehearsal anchor being verified |
 
-**Bench highlights (kept, not evolving yet):** `chope-a-seat` / `chope-table` (best non-tech: a reversible "share table?" tissue pack), `oyen-photo-cat` & `kopi-receipt` (a vision-LLM savoring cat), `kopi-mood` (affect labelling as kopi orders), `boss-hugger` (attacking the boss makes it bigger, kindness shrinks it), `plot-twist-cafe`, `otter-hum`.
+**Orchestrator note:** Hi-Lite scores highest on the rubric. Worry Bird is the one a crowd remembers and the closest to the user's cute/curtain taste. Parrot First is the best answer to the 70% help-seeking gap. Tonight's survey (`hack/SURVEY.md`, Q13–14) should decide.
+
+**Strong bench (≈20, kept):**
+- `bet-you-wrong` (bet how glad a friend will be, then send). Astra: don't show an individual score as proof.
+- `dial-dare` (banter-first 2-min call for guys/NS)
+- `chope-flip` / `chope-a-seat` / `chope-table` (best non-tech: a reversible "share table?" tissue pack)
+- `first-three-cards` (peer-supporter card game)
+- `two-beat` (hyperbole-vs-risk safety gate, now shared by all finalists)
+- `first-chair` (what a first session is like; merged into Parrot First)
+- `fortnight-crumb` (a 2-week map to hand your counsellor)
+- `before-you-knock` (emotion-coaching opener for parents)
+- `sub-in-bench` (NS/teams "tank low" jio)
+- `pocket-pebble` (ITE / shared-phone audio reset)
+- `lantern-lens` (faith/culture-aware coping)
+- `clock-out-clip` (working students / young carers)
+- `stage-rope` (pull-the-curtain on demand)
+- `sunday-encore` (a weekly savoring show)
+- `late-thanks`
+- `oyen-photo-cat` / `kopi-receipt` (a vision savoring cat)
+- `kopi-mood` (affect labelling)
+- `boss-hugger`
+- `plot-twist-cafe`
+
+## Gen-2 log (variants, ≤2 lines each; detail in `hack/ideas/gen2/`)
+| slug | family | summary | verdict |
+|---|---|---|---|
+| `curtain-call` | curtain-theatre (best) | Park worries backstage. At Worry Time the pet performs them as third-person acts, you direct the ending, and a Stage Door leads to a human. | merged into Worry Bird (AI narration ≠ Kross's self-produced talk; iOS can't overlay other apps) |
+| `worry-matinee` | curtain-theatre | A 7 pm worry theatre show of the day's worries. | FLAG → merged |
+| `stage-rope` | curtain-theatre | Pull the curtain rope yourself when spiralling, for an instant one-act show. | KEEP (bench) |
+| `backstage-pass` | curtain-theatre | Curtain friction before distracting apps. | KILL (one sec does this) |
+| `sunday-encore` | curtain-theatre | A weekly savoring show of good moments plus a thank-you ticket. | FLAG (bench) |
+| `worry-bird-exam` | worry-bird | Exam-Eve worry nest. | FLAG → finalist core |
+| `worry-bird-bookin` | worry-bird | Sunday Kitbag preset for NS book-in, one-tap/voice. | FLAG → finalist preset |
+| `worry-bird-tele` | worry-bird | A Telegram bot version. | KILL (worries stored in Telegram's cloud) |
+| `worry-bird-thirdperson` | worry-bird | A Step-Back card in third person. | FLAG → Flipside module |
+| `highlight-buddy` | friend-coach (best) | **Hi-Lite.** | FLAG → finalist |
+| `rewind-booth` | friend-coach | Rewind one turn of a practice chat with a fictional friend. | FLAG → Hi-Lite practice mode |
+| `first-three-cards` | friend-coach | A card game for peer-supporter training. | KEEP (bench) |
+| `whisper-bot` | friend-coach | A Telegram bot. | KILL (forwarded messages leak) |
+| `first-call-parrot` | say-the-hard-thing (best) | **Parrot First.** | FLAG → finalist |
+| `mynah-bridge` | say-the-hard-thing | Phrase coaching for telling mum/prof/groupmates. | FLAG → Parrot First path |
+| `sofa-shield` | say-the-hard-thing | CNY/results-day boundary rehearsal. | KILL standalone (exists) |
+| `bunk-check` | say-the-hard-thing | NS mode. | FLAG → Parrot First preset |
+| `flipside` | self-distancing (best) | Your spiral becomes a friend's text, you write the kind reply, and it flips back to your name. | KEEP as module in Worry Bird |
+| `field-note` | self-distancing | A nature-doc narrator. | KILL (invents facts, risks mocking) |
+| `tape-over` | self-distancing | Sharma 2024 reframing. | FLAG (MHA already does this) |
+| `timeout-board` | self-distancing | An action-first halftime board. | FLAG (bench) |
+| `bet-you-wrong` | reach-out (best) | Bet how glad they'll be, send via your own WhatsApp, and see the gap. | FLAG (bench #1) |
+| `dial-dare` | reach-out | A banter-first 2-min call; compare expected vs experienced awkwardness. | KEEP (bench) |
+| `late-thanks` | reach-out | Say a specific late thank-you. | FLAG (bench) |
+| `chope-flip` | reach-out | A reversible tissue pack, campus pilot. | KEEP (bench) |
+| `sub-in-bench` … `fortnight-crumb` | blind-spots | 8 ideas for gaps: boys/NS, the first session, parents, ITE, faith, crisis ambiguity, working students, counsellor tools. | see `reviews/astra-gen2-blind-spots.md` |
 
 ## Seeds from the user
 - **curtain-pet**: a cute macOS desk pet that drags theatre curtains across your screen and makes you type one thing you're grateful for, or breathe for 10 seconds, before the curtains reopen. → evolving as **Curtain Theatre**.
@@ -118,3 +165,4 @@ Gen 1 = 92 ideas, about 12 underlying interventions. Seven families are evolving
 - `desk-capy`: an existing app already photographs a messy room and highlights one tiny task (Astra).
 - `postbox-2028`: personalised future-self letters already exist, and the sample invents a successful future outcome (false reassurance).
 - `doomscroll-kueh`: one sec already offers exactly this app-open pause with alternatives (Astra). The friction mechanic lives on inside Curtain Theatre.
+- `backstage-pass`, `worry-bird-tele`, `whisper-bot`, `field-note`, `sofa-shield` (standalone): gen-2 kills: an existing product does it, Telegram cloud privacy, forwarded-message leaks, invented facts/mockery risk, and reunion roleplay already exists.
