@@ -50,3 +50,4 @@
 - 2026-12-08 13:01 stage 8: parrot-first UX audit done (Pip poses rebuilt, wow screen clarified, copy ≤6 words, slop stripped, a11y, 'talk to a person now' on every screen). See wireframes/parrot-first/AUDIT.md.
 - 2026-12-08 13:03 stage 8: hi-lite UX audit done (safety path on every screen, wow choreography fixed, slop/badges/dev controls stripped, copy tightened, contrast ≥6.3:1). See wireframes/hi-lite/AUDIT.md.
 - 2026-12-08 13:06 stage 8: worry-bird UX audit done (safety on every screen, belly-bulge + cough-up rebuilt, gradients/badges stripped, real buttons, AA contrast). All 3 wireframes audited.
+- 2026-12-08 13:07 orchestrator visual check of all 21 wireframe screens (headless Chrome, 0 errors) → contact sheets saved as hack/wireframes/*/preview.png. Launching stage 10 judge-persona panel (5 Neon personas).
