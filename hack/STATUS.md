@@ -70,3 +70,4 @@
 - 2026-12-08 20:11 hb worry-bird: R1 running (PWA, 6 delegates, flow shots pass), no score yet
 - 2026-12-08 20:11 hb parrot-first: R1 Sol FAIL (safety recall) → R2 hardening, est 4.5/10; BLOCKED keys
 - 2026-12-08 20:11 hb: OPENAI + ELEVENLABS keys from voice-hk/.env rejected (expired/invalid); asked user for fresh keys
+- 2026-12-08 20:29 V2 RESTART: official problem statement received → hack/PROBLEM_STATEMENT.md; RUBRIC gains PS gate; PLAN_V2.md + v2/BUILD_THREAD_BRIEF_TEMPLATE.md. Ideation v2 launching. Lightsail: IAM user lacks permissions (BLOCKED).
