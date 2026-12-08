@@ -5,3 +5,4 @@
 - 2026-12-08 12:21 stage 1+2 launched: 6 research delegates (2 Terra, 4 Neon) + 9 Neon ideation angles in parallel. Common brief: hack/BRIEF_COMMON.md, roster: hack/ROSTER.md.
 - 2026-12-08 12:22 research: sg-stats.md done (Terra, 40+ cited stats; headline: 25.5% of 18–29 poor MH NPHS 2024; 70% of symptomatic youth didn't seek help; suicide leading cause of death 10–29).
 - 2026-12-08 12:25 ideation: games.md done (10 ideas; Neon top: boss-hugger, reframe-court). Astra review launched → reviews/astra-games.md.
+- 2026-12-08 12:25 ideation: voice.md done (10; Neon top: otter-hum, kind-echo). Astra review launched.
