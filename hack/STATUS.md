@@ -7,3 +7,4 @@
 - 2026-12-08 12:25 ideation: games.md done (10 ideas; Neon top: boss-hugger, reframe-court). Astra review launched → reviews/astra-games.md.
 - 2026-12-08 12:25 ideation: voice.md done (10; Neon top: otter-hum, kind-echo). Astra review launched.
 - 2026-12-08 12:25 ideation: social.md done (10; Neon top: otter-ear, chope-a-seat). Astra review launched.
+- 2026-12-08 12:26 ideation: sg-culture.md done (10; Neon top: void-deck-cat, chope-break). Astra review launched.
