@@ -18,7 +18,8 @@ A JC/poly/ITE student revising for a paper (hero: the night before H2 Chem durin
 
 ## Safety: the Two-Beat gate on every input
 - Clear risk language → the bird goes still, plain copy, SOS 1767 · SOS CareText (WhatsApp 9151 1767) · mindline 1771 · 995.
-- Ambiguous ("sian until want to die lah") → a calm one-tap check: "Just venting, or feeling unsafe?"
+- **Always:** a small "talk to a person now" button on every screen (user-controlled, no detection needed).
+- Ambiguous phrasing ("sian until want to die lah") → a calm check-in **with the support options already visible**. A "just venting" tap never counts as proof of safety (Astra: one message can't establish safety).
 - Show this once in the video, never as the ending.
 
 ## Paper slide (verified, see research/anchors-verified.md)

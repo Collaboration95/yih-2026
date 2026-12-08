@@ -16,6 +16,7 @@
    - stay, and don't promise secrecy
    - bring in a human *together*: a trusted adult, SOS 1767, SOS CareText (WhatsApp 9151 1767), mindline 1771, or 995.
    It ends with "you don't have to carry this alone either".
+   A "talk to a person now" button is on every screen for the helper too.
 7. **Practice mode:** 5 fictional SG scenarios for peer-supporter onboarding (MOE Peer Support Leaders, IHL peer supporters).
 
 ## Paper slide (verified)

@@ -15,7 +15,7 @@
 7. **Next day (optional):** "Did you send it?" Pip does a tiny celebration either way and offers a gentle second try.
 
 ## Safety: the Two-Beat gate
-Risk language → Pip goes still, plain copy, SOS 1767 · SOS CareText (WhatsApp 9151 1767) · mindline 1771 · 995. Ambiguous → "Just venting, or feeling unsafe?" Out of scope: abuse at home. Show the support path and never role-play an abuser.
+Risk language → Pip goes still, plain copy, SOS 1767 · SOS CareText (WhatsApp 9151 1767) · mindline 1771 · 995. Ambiguous → a calm check-in with support options already visible. "Just venting" never counts as proof of safety. A "talk to a person now" button sits on every screen. Out of scope: abuse at home. Show the support path and never role-play an abuser.
 
 ## Paper slide (to verify, see anchors-verified.md round 2)
 - Gulliver, Griffiths & Christensen 2010, *BMC Psychiatry*: a review of 22 studies. Youth help-seeking barriers include stigma, difficulty recognising symptoms, and preferring self-reliance.
