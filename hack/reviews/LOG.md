@@ -1,0 +1,1 @@
+- 2026-12-08 review thread: wrote 00-judge-lens.md and 00-blind-ideas.md (8 blind ideas, citations verified; top: Worry Bird, Kaki Coach). Shortlist not ready yet; waiting for heartbeat.
