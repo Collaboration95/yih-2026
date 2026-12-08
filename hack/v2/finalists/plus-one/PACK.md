@@ -12,46 +12,46 @@ A student might be ready to tell a tutor they're struggling, or to open a counse
 
 ## 2. Presentation storyboard
 
-**4:45 planned, with 15 seconds to spare.** Use one slide per row. Keep “Dramatised demo” on phone shots. Put “Fictional example” directly beside the ratings. Leave the urgent-help screen silent and still.
+**Planned runtime 4:45 (285 seconds across 11 slides).** Use one slide per row. Keep “Dramatised demo” on phone shots. Put “Fictional example” directly beside the ratings. Hold on the urgent-help contacts in silence after the emergency instruction.
 
 | Time | Show | Say |
 |---|---|---|
-| 0:00–0:25 | Allow a brief guess before revealing the result. Show a student at a booking page. | “In a survey of 940 Singapore students aged 14–18, how many expected most friends to see them as weak if they thought they had a mental illness? 35.1%. Now picture a student at the counsellor's door. They'd like company.” |
+| 0:00–0:25 | Allow a brief guess before revealing the result. Show a student outside class after the bell. | “In a survey of 940 Singapore students aged 14–18, how many expected most friends to see them as weak if they thought they had a mental illness? 35.1%. Now the bell's gone. You want to tell your form teacher you're struggling. Who would you like beside you on the walk over?” |
 | 0:25–0:55 | NPHS 2025. Put the age group and question beside each figure. | “Asked what they'd do if they couldn't cope with stress, 86.9% of residents aged 18–29 said they would seek informal support. That includes family, friends and others. Separately, among residents aged 18–74, willingness to seek help from healthcare professionals was 53.6%, down from 64.0% in 2024.” |
-| 0:55–1:20 | Show the help-seeking ladder. Highlight a friend conversation, a tutor and the school counsellor. | “A first step can be small. Today it might be asking a friend for a proper talk. Tomorrow it might be telling your form teacher you're struggling. Pick the step you want. You can ask someone to come, go on your own, or leave it for today.” |
-| 1:20–1:55 | Walk through the five screens. Pause on the exact outgoing preview and the solo option. | “Meet Pango. That iron plate says ‘CAN TAHAN’. Our student chooses the school counsellor, guesses how awkward asking will feel and picks ‘Zero questions’. Before sending, they preview the invitation, which asks for company and leaves out the appointment. They can arrange to meet at the canteen in their chat.” |
-| 1:55–2:15 | Show both phones, the chat reply and the doorway. Finish with the plate dropping and the fictional reflection. See §4. | “The friend sees both choices. Today they can come, so they reply in chat. They walk to the door and wait outside. The student marks the step.” *Pause for clang.* “Here they enter three. Someone else might enter eight again, ten, or skip.” |
-| 2:15–2:45 | Show Gulliver, NCSS and the question for the pilot. | “A review of 22 studies found that stigma, difficulty recognising symptoms and self-reliance can get in the way of asking for help. NCSS reports that encouragement from someone's social circle can matter for young adults. Our question is narrower. Does choosing a friend's role make it easier to ask for the company you actually want?” |
-| 2:45–3:10 | Open “Need urgent help now?” on each phone. Hold on the contact list in §10, with 995 first. | “Either person can get help right here, including after the pass has been shared. In an immediate medical emergency, call 995. You don't have to wait for a reply or go there yourself. The urgent route skips the invitation, rehearsal and celebration.” |
-| 3:10–3:35 | Credit NYP, MindSG and NUS. Show the requester's boundary chips beside the three sources. | “NYP already suggests offering to accompany a friend to a first counselling session. MindSG gives similar advice for a first consult in its addiction guidance. NUS has trained peer supporters. Our addition is on the other side of the invitation. The person taking the step chooses who to ask and what they'd like them to do.” |
+| 0:55–1:20 | Caption “Aware of mental-health support and resources”. Slide footnote: “as reported; n=2,087 programme participants; secondary press”. Show the ladder. Select **Tell my tutor / form teacher**. | “The brief cites Beyond the Label FY2025: 94.1% aware, yet supportive attitudes and help-seeking willingness fell. Our student knows who they want to talk to today. They tap ‘Tell my form teacher’. What they want from a friend is company to the door.” |
+| 1:20–1:55 | Show Pango, the starting rating and the pass builder. Keep **Fictional example** beside the first rating. Pause on the exact outgoing text, optional Wingman link and solo option. | “Meet Pango. That iron plate says ‘CAN TAHAN’. How awkward will asking feel? The student picks eight out of ten. Then they choose ‘Zero questions’ and preview what their friend will see. ‘Can you come with me somewhere? Zero questions. Just walk me to the door.’ They send it to one friend and arrange to meet at the canteen in their chat.” |
+| 1:55–2:15 | Show both phones, the form teacher's door and the reflection. Keep **Fictional example** beside both ratings, including in crops. See §4. | “The friend opens the Wingman card. ‘I can come.’ They send that in chat and walk over together. ‘Cher, got a minute?’ The friend waits outside.” *Pause for clang.* “Eight became three.” |
+| 2:15–2:45 | Second beat: on another day, select **School counsellor**. The booking link stays on the requester's phone. Show Gulliver and NCSS. | “On another day the step is seeing the school counsellor. The booking link stays on the student's phone. Their friend gets the same simple ask. A review of 22 studies identified stigma, difficulty recognising symptoms and self-reliance as barriers. NCSS identifies encouragement from a young adult's social circle as one influence on seeking help.” |
+| 2:45–3:10 | Open “Need urgent help now?” on each phone. After the voice-over, hold the contact list in §10 in silence, with 995 first. | “Either person can reach help here, including after sharing. In an immediate medical emergency, call 995. You don't have to wait for a reply. The urgent route skips the invitation, rehearsal and celebration.” |
+| 3:10–3:35 | Credit NYP, MindSG and NUS. Show the requester's boundary chips beside the three sources. | “NYP already suggests offering to accompany a friend to a first counselling session. MindSG gives similar advice for a first consult in its addiction guidance. NUS has trained peer supporters. With Plus-One, the person taking the step chooses whom to ask and tells that friend exactly what they'd like them to do.” |
 | 3:35–3:55 | Show one action per outcome. Pick a step, ask the friend to wait outside, leave the destination private. | “Asking is a way to take charge of your next step. For the friend, waiting outside is something concrete to do. For the student, getting company doesn't require naming a condition. We'll ask both people whether they felt free to choose.” |
-| 3:55–4:25 | Show the two pilot invitations side by side, then the separate day-seven questions. | “We propose a campus pilot. Both groups get the same accompaniment advice and booking link. One can send an ordinary private invitation. The other can use the pass. At seven days we'll ask separately about contact, attendance, company and conversations. We'll also ask about pressure and unwanted disclosure.” |
-| 4:25–4:45 | Return to the doorway. The friend waits with iced Milo. End on the pitch. | “Our student asked a friend to walk to the door and wait outside. Another student might go alone. Want company for the first step? Send one friend a +1 Pass.” |
+| 3:55–4:25 | Proposed adult campus pilot. Show the two private invitations side by side, then the separate day-seven questions. | “Our pilot compares the pass with an ordinary private invitation. Both groups get the same accompaniment advice and booking link. At seven days, we'll ask everyone about four things separately. Did they make contact? Attend a visit? Have company? Have the conversation they wanted? We'll ask each person privately about pressure and unwanted disclosure.” |
+| 4:25–4:45 | Return to the classroom door. The friend waits with iced Milo. End on the pitch. | “Back outside class, the friend has two iced Milos. The student got to speak to their form teacher in their own words. Want company for the first step? Send one friend a +1 Pass.” |
 
 ## 3. Deck outline
 
 | Slide | Title | What judges should see |
 |---|---|---|
-| 1 | Outside Student Care | Pang survey question and reveal, then the fictional student |
+| 1 | After the bell | Pang survey question and reveal, then the fictional student |
 | 2 | What people said they would do | NPHS populations and willingness questions |
 | 3 | Choose your first step | Everyday and formal rungs on the same ladder |
 | 4 | What your friend will see | Five screens, a generic pass preview and a solo route |
-| 5 | Walk me to the door | The two-phone demo and fictional reflection |
-| 6 | Why test this? | Evidence for the barrier and an open question about the pass |
+| 5 | Walk me to the door | The two-phone walk to the form teacher and fictional reflection |
+| 6 | Why test this? | School counsellor as the second example, plus evidence for the barrier |
 | 7 | Help now, on either phone | Direct help before sharing and on an already-opened friend card |
 | 8 | Who already offers support? | NYP, MindSG and NUS, with the requester's addition beside them |
 | 9 | Three outcomes | Help-seeking as strength, respectful action and everyday inclusion |
 | 10 | What happens after a week? | The pilot comparison, separate outcomes and proposed campus/community hosts |
-| 11 | Want company for the first step? | The doorway, the invitation and team credits |
+| 11 | Want company for the first step? | The classroom door, the invitation and team credits |
 
 ## 4. Demo and five-screen flow
 
 | Screen | What to show or do |
 |---|---|
-| 1. Choose a step | Show **Ask a friend for a proper talk**, **Tell my tutor / form teacher**, **School counsellor**, **mindline 1771 (WhatsApp)**, **CHAT**, **Tell a parent**. Ask “How awkward will asking a friend feel?” on a 1–10 scale. The chosen rung stays on the requester's device. |
+| 1. Choose a step | Show **Ask a friend for a proper talk**, **Tell my tutor / form teacher**, **School counsellor**, **mindline 1771 (WhatsApp)**, **CHAT**, **Tell a parent**. Ask “How awkward will asking a friend feel?” on a 1–10 scale. Select the form teacher for the main demo. The chosen rung stays on the requester's device. |
 | 2. Build the pass | Put **“Need urgent help now?”** above sharing. Offer **Zero questions**, **Don't read my screen**, **Kopi after**, **Just walk me to the door**. Before the sender opens WhatsApp or Telegram, preview the outgoing text and the generic friend card if they choose to include its link. **“Continue on my own”** and **“Cancel”** remain available throughout the requester's flow. |
 | 3. Friend's Wingman card | Show **“Need urgent help now?”** at the top. The three moves are “Sit beside them or walk to the door”, “Don't peek or quiz”, and “Mark the win together, then kopi if you like”. Add “You're a friend, not their counsellor.” Give **“I can come”** and **“I can't today”** equal size and emphasis. Either choice prepares a reply the friend can send in the existing chat, with no explanation required. A local tap sends no notification. |
-| 4. Doorway | The requester can open a booking page or mindline WhatsApp on their own phone and copy their first line locally. They decide whether to send. Optional drawers offer a two-turn rehearsal or a Parent draft. The Parent drawer opens with **“Is it safe to tell them?”** **No** or **Not sure** hides the draft and offers the school counsellor or mindline directly. **Yes** offers Mandarin, Malay or Tamil wording with an English back-translation to check. |
+| 4. Doorway | At the classroom door the student asks their form teacher for a minute. In the separate school-counsellor example the requester opens the booking page. For a mindline step they can open WhatsApp on their own phone and copy their first line locally. They decide whether to send. Optional drawers offer a two-turn rehearsal or a Parent draft. The Parent drawer opens with **“Is it safe to tell them?”** **No** or **Not sure** hides the draft and offers the school counsellor or mindline directly. **Yes** offers Mandarin, Malay or Tamil wording with an English back-translation to check. |
 | 5. Mark the step | “Sent / walked in” is the student's own report. Pango's “CAN TAHAN” plate drops whether the student went with a friend or alone. “How awkward was asking, really?” starts blank. The student may enter any real rating from 1–10, including the same or a higher number, or skip. |
 
 **What the friend sees.** Example outgoing text: “Can you come with me somewhere? Zero questions. Just walk me to the door.” Neutral link preview: **“+1 Pass · An invitation for you.”** Opening it shows the generic friend card described above. Put selected boundaries in the visible invitation text. Use the same neutral card link for everyone. Keep venue, service, appointment or meeting time, names, reasons, symptoms and tracking IDs out of the pass, URL and preview. Neither the branding nor the preview identifies a clinic. “Meet at the canteen” is an example of a *separate private chat reply* after sharing. The recipient can still forward an invitation or guess the destination. The sender chooses whom to ask.
@@ -62,7 +62,7 @@ A student might be ready to tell a tutor they're struggling, or to open a counse
 |---|---|
 | 0–4 s | Sender previews the generic invitation and friend card, then shares with one friend. |
 | 4–9 s | Friend opens the card, sees both choices, selects “I can come” and sends that reply through chat. |
-| 9–13 s | Cut to the canteen, then the doorway. The friend waits outside. |
+| 9–13 s | Meet at the canteen and cut to the classroom. The student speaks to the form teacher while the friend waits outside. |
 | 13–16 s | Student taps “Sent / walked in”. The plate drops with one clang. |
 | 16–20 s | Student enters the second rating. Caption **“Fictional example: 8 → 3”**. Hold on the two iced Milos. |
 
@@ -122,7 +122,7 @@ Report each outcome against the number enrolled in its group, alongside the numb
 
 1. **What behaviour will you count?** Whether the student sent the invitation and took the step they wanted. Day-seven contact, attendance, accompaniment and conversations each get a separate answer.
 2. **Why would someone use it in an ordinary week?** A student can ask a friend for a proper talk or tell their form teacher they're struggling. They choose the rung that fits today.
-3. **Why wouldn't I just text?** That's the pilot control. Both groups can text a friend and get the same advice and service link. We're testing whether choosing boundaries and seeing the friend's role adds anything.
+3. **Why wouldn't I just text?** The invitation is a text. Plus-One helps the student choose a step, put a boundary like “zero questions” into words, and give the friend a Wingman card with something specific to do. The pilot compares that with an ordinary private text.
 4. **Who gets to know where I'm going?** The preview shows the complete friend-facing invitation. The sender can arrange a neutral meeting point privately. A friend could still guess the destination or forward the message.
 5. **What if my friend says no or doesn't reply?** “Continue on my own” goes straight to the chosen step. Cancel is always available. Either person can take the urgent-help route immediately.
 6. **Does the demo show asking gets easier?** The student in the demo enters a fictional rating. A real student can enter the same number, a higher number or a lower one, or leave it blank.
@@ -155,3 +155,8 @@ Report each outcome against the number enrolled in its group, alongside the numb
 - Aligned the pitch and everyday ladder with the revised SPEC. Made the sender preview, neutral meeting arrangement, both reply choices, solo route and Parent safety question explicit.
 - Put urgent help on both phones. Credited NYP, MindSG and NUS, scoped the survey claims, and labelled the demo ratings fictional.
 - Replaced the static-card comparison with an ordinary private invitation. Separated day-seven outcomes, declines, solo contacts and missing follow-up. Removed unverified survey, funding and impact claims.
+
+## Narration fix log
+
+- Moved the demo to the form teacher’s door. The school counsellor follows as a separate example.
+- Kept both NPHS age groups and the BtL source footnote. Let the clang and labelled fictional rating finish the scene. The optional rating and its full range remain in the flow notes.

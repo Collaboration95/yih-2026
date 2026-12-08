@@ -16,4 +16,6 @@ Shared rules for every build: 995 first · SOS 1767 · SOS CareText WhatsApp 915
 
 Judge panel (`hack/v2/FINAL_EVAL.md`): **Care Label 7.11** (3/5 first places: PAYM, NYC, youth) · **Plus-One 7.01** (2/5: practitioner, academic) · **Hi-Lite v2 6.39** (the review thread's single pick at 8.25 on evidence fit). Each wins a different seat. If the team must submit one: **Care Label** (upside, all 3 outcomes, partner-runnable), with **Plus-One** as the safe clinical choice.
 
+**Media priority (review thread + panel agree): Care Label > Plus-One > Hi-Lite.** Final narration pass done (caveats in footnotes, ≤1 hedge per 30 s; storyboards 4:13 / 4:45 / 4:45).
+
 Build-thread notes: SPECs are canonical (they include every panel fix). PACKs get Sol's final claim edits in place (`hack/v2/reviews/sol-claims.md`), so re-pull PACK.md before recording media.

@@ -46,7 +46,7 @@ A fictional Singlish ramble ("idk when I'm sian I just go MIA, don't lecture me,
   - Mulfinger 2018 (HOP): "A small adolescent trial found that peer-led support for personal disclosure decisions reduced stigma stress and improved short-term quality of life." This is why the user chooses what to share.
   - WRAP's [supporter worksheet](https://www.wellnessrecoveryactionplan.com/wp-content/uploads/2015/07/CrisisPlan2012Manual.pdf#page=3) inspires the preference field. [Cook et al. (2012)](https://pmc.ncbi.nlm.nih.gov/articles/PMC3406522/) studied the full multi-session programme for adults with severe and persistent mental illness.
 - **SG:** In a 2016 survey of 940 Singapore students aged 14–18, 35.1% anticipated that most friends would see them as weak if they thought they had a mental illness. [Pang et al. (2017), Table 4](https://doi.org/10.1136/bmjopen-2017-016432)
-- **What we'll test:** label vs generic tip card, with the **same outcome in both arms**. Recipients are asked: "In the past 14 days, did your friend offer company or invite you again in a way you wanted?" (yes / no / no opportunity / unwelcome / skip). Counts and denominators are reported by arm.
+- **What we'll test:** randomise by group (whole CCA or intake) to Care Label or a generic tip card, with the **same outcome in both arms**. Recipients are asked: "In the past 14 days, did your friend offer company or invite you again in a way you wanted?" (yes / no / no opportunity / unwelcome / skip). Counts and denominators are reported by arm.
 
 ## Safety
 - **"When quiet stops being ordinary":** every label and the facilitator guide include the proposed copy "If I'm quiet much longer than usual, or you're worried, check in today and loop someone in."
@@ -63,7 +63,7 @@ A fictional Singlish ramble ("idk when I'm sian I just go MIA, don't lecture me,
 - **Consent:** under PDPC guidance, 13–17-year-olds may consent if they understand collection, use, disclosure, withdrawal and the consequences of consenting or withdrawing. Seek guardian consent when understanding is insufficient. Agree the process with the host's data-protection lead, including any stricter school policy and a private, plain-language opt-out. [PDPC guidance, §4.2](https://www.dataguidance.com/sites/default/files/advisory_guidelines_on_the_pdpa_for_childrens_personal_data_in_the_digital_environment_mar24.pdf#page=5)
 
 ## What's new vs existing
-- **Prior art:** Iowa State's *Handle with Care* curriculum has students make care labels about stress and support. Care Label proposes an editable tag stitched from the owner's words, use in chat and recipient follow-up. [Iowa State curriculum, p. 1](https://childwelfareproject.hs.iastate.edu/files/documents/2025-02/Current%20Curriculum%20Jan%20%26%23039%3B25.pdf#page=1)
+- **Prior art:** PIAL (Parenting: It's a Life), an Iowa State University partnership — 'Handle with Care' care-label activity. Theirs is a one-off class worksheet; ours is stitched from your words, lives in your friends' chat, and we count whether a friend acted. [Iowa State curriculum, p. 1](https://childwelfareproject.hs.iastate.edu/files/documents/2025-02/Current%20Curriculum%20Jan%20%26%23039%3B25.pdf#page=1)
 - **Beyond the Label:** its mini-series suggests everyday half steps. The tag lets someone share the actions they prefer. [Beyond the Label](https://beyondthelabel.sg/btl-mini-series)
 - **Kognito Friend2Friend:** adolescents practise in a role-play simulation. The tag shares an existing friend's preferences. [Kognito](https://kognito.com/solution/friend2friend/)
 - **Empact's Chat Circles:** scheduled conversations pair young people with volunteer listeners. The tag's two-minute creation and five-second reading times are design targets. [MCCY](https://www.mccy.gov.sg/about-us/news-and-resources/launch-of-empact-s-chat-circles/)
@@ -80,7 +80,7 @@ A fictional Singlish ramble ("idk when I'm sian I just go MIA, don't lecture me,
 
 ## Pilot + cost
 - **Proposed outreach:** PAYM Sengkang East Youth Network for a paper activity at Rivervale CC, and Impart and young people with lived experience for copy review.
-- **Month 1:** week 1 co-review copy. Week 2 target a ten-minute session with about 40 consenting participants. Weeks 3–4 ask both arms the 14-day recipient question and optional attitude and willingness questions.
+- **Month 1:** week 1 co-review copy. Week 2 target about 40 consenting participants in a feasibility pilot. Randomise whole CCAs or intakes and offer a ten-minute session in each group. Weeks 3–4 ask both arms the 14-day recipient question and optional attitude and willingness questions.
 - **Cost (estimates pending quotes):** about S$300 for the first month (including about S$180 for printing and S$15 for fictional model tests, using an illustrative S$0.01 per stitched label). Static hosting assumes S$0/month within a suitable free tier. Ask PAYM about local funding and consider the NYC Microgrant. Eligibility and caps are to verify.
 
 ## Demo/build notes

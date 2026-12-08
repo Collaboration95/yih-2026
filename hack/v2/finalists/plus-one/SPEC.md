@@ -5,22 +5,22 @@
 **Repo:** reuse `parrot-first` (Collaboration95/parrot-first); rename at the build thread's discretion. v1 spec: hack/finalists/parrot-first/SPEC.md. Gen-2 detail: hack/v2/ideas/gen2/D-plus-one.md (variant `plus-one-pango`). Red team: hack/reviews/v2-gen1.md.
 
 ## The problem moment
-You've decided you probably should see the school counsellor, or WhatsApp mindline 1771. You've had the booking page open for a week. For this student, going **alone** and finding the first words feel hard. Asking a friend for company feels like a burden.
+The bell has gone. You want to tell your form teacher you're struggling. Walking up **alone** and finding the first words feel hard. On another day the step is contacting the school counsellor. Asking a friend for company feels like a burden.
 
 ## Who
 A student aged 16–25 who wants company for a first step, from telling a parent or tutor to contacting a counsellor, mindline 1771 or CHAT. Offer a "spotter" skin as an option.
 
 ## The one flow (5 screens)
-1. **Step + paiseh meter.** Pick a rung on the **help-seeking ladder**: `Ask a friend for a proper talk` · `Tell my tutor / form teacher` · `School counsellor` · `mindline 1771 (WhatsApp)` · `CHAT` · `Tell a parent`. The low rungs make it an everyday tool, not a once-a-year one. Drag "how awkward will asking a friend be?" (1–10).
+1. **Step + paiseh meter.** Pick a rung on the **help-seeking ladder**: `Ask a friend for a proper talk` · `Tell my tutor / form teacher` · `School counsellor` · `mindline 1771 (WhatsApp)` · `CHAT` · `Tell a parent`. In the demo, select the form teacher first. Show the school counsellor as a separate second example. Drag "how awkward will asking a friend be?" (1–10).
 2. **Build the +1 Pass.** At the top: **"Need urgent help now?"** (995 first for immediate danger, then the support contacts below). Tap boundary chips: `Zero questions` · `Don't read my screen` · `Kopi after` · `Just walk me to the door`. **The output is a natural chat message you send yourself** to one friend through WhatsApp or Telegram, e.g. "eh can you come with me somewhere? zero questions, kopi after 🙏". Preview it with the optional generic "how to be my +1" card link. Keep the reason, symptoms, service, venue, names, time and tracking IDs out of the pass, URL and preview. Arrange details in a separate private chat reply, e.g. "meet at the canteen 3:30?". "Continue on my own" and "Cancel" are always available.
 3. **Friend's Wingman card** (the friend's phone). Three moves: **1. Sit beside / walk to the door. 2. Don't peek or quiz. 3. Mark the win, then kopi.** Plus the line "You're a friend, not their counsellor." The friend gets two equally visible buttons, **"I can come"** and **"I can't today"**, with no explanation needed. The friend card also shows "Need urgent help now?" (995 first). The friend's answer goes back through the chat itself, since a tap on one phone can't notify the other.
-4. **Doorway** (together or solo). Open the booking page or mindline's WhatsApp on the requester's phone. Copy a first line only if requested. Optional: "practise your first line", a two-turn rehearsal (the v1 Parrot First mechanic, now a drawer). The optional Parent drawer opens with **"Is it safe to tell them?"** No or Not sure offers the school counsellor or mindline. Yes offers a Mandarin, Malay or Tamil first line with an English back-translation to check.
+4. **Doorway** (together or solo). In the main scene the friend waits outside while the requester speaks to their form teacher. In the school-counsellor example, open the booking page on the requester's phone. The mindline rung opens WhatsApp. Copy a first line only if requested. Optional: "practise your first line", a two-turn rehearsal (the v1 Parrot First mechanic, now a drawer). The optional Parent drawer opens with **"Is it safe to tell them?"** No or Not sure offers the school counsellor or mindline. Yes offers a Mandarin, Malay or Tamil first line with an English back-translation to check.
 5. **Clang + reflection.** Tap "Sent / walked in". **CLANG**: the iron **"CAN TAHAN"** plate falls off Pango. An optional "How awkward was asking, really?" lets you enter your real number, even if it's the same or worse. The demo's 8 → 3 is labelled fictional. Pango clinks an iced Milo with the friend.
 
 The safety screen is reachable from every screen.
 
 ## Wow moment (projector, split screen, 20 s)
-The requester sends a zero-questions +1 Pass → the friend opens the Wingman card and replies in chat → the two walk to the door → **CLANG**, the plate drops → the student enters 3. Label the ratings **"Fictional example: 8 → 3"** on screen.
+The requester sends a zero-questions +1 Pass → the friend opens the Wingman card and replies in chat → the two walk to the form teacher’s door and the friend waits outside → **CLANG**, the plate drops → the student enters 3. Label the ratings **"Fictional example: 8 → 3"** on screen. After the clang and reflection, cut to the separate school-counsellor rung.
 
 ## Character
 **Pango**, a Sunda pangolin slumped under a clunky iron plate stamped "CAN TAHAN". [NParks on Singapore's native pangolin](https://www.nparks.gov.sg/florafaunaweb/fauna/2/1/212)

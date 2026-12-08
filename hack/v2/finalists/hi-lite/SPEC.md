@@ -10,12 +10,12 @@
 Any 16–25 student who is the friend someone texts. Proposed first users include MOE Peer Support Leaders and HPB-trained IHL peer supporters.
 
 ## Entry point
-Propose a 20-minute **Marker & Beam** introduction at a peer-supporter club, a CCA or a PAYM youth night. Friends discuss fictional drafts and try practice mode. A QR code on the card lets them open the app again when writing a reply. Invite IHL peer supporters aged 18+ first, and approach IMPART LEVEL and Youth Corps Singapore about facilitating. Approach JC Peer Support Leader cohorts after agreeing consent arrangements with the school.
+Use the proposed 20-minute **Marker & Beam** table game as optional onboarding for the pocket tool at a peer-supporter club, CCA or PAYM youth night. Friends try a fictional draft and scan the card to open Hi-Lite. A student can also open it directly. During a real reply, on-device rules select a cue from the phrase library. Invite IHL peer supporters aged 18+ first, and approach IMPART LEVEL and Youth Corps Singapore about facilitating. Approach JC Peer Support Leader cohorts after agreeing consent arrangements with the school.
 
 ## The one flow (5 screens)
 1. **Situation.** First and biggest: **"⚠ I'm worried they may be unsafe"**, which goes straight to the crisis bridge, before any typing. Then chips, with no login and no paste: `heavy text` · `they opened up` · `exhausted / numb` · `family / NS`. Subline: "their text stays out".
 2. **Your draft.** You type only *your* reply. An on-device pasted-quote blocker runs, plus the two-beat safety gate. A quiet cue sits on heavy-text chips: "could 'done' mean more? You can ask directly."
-3. **The coach (the wow).**
+3. **The coach (the wow).** For everyday use, rules on the phone select the highlighted span and move. The cloud model only handles fictional practice.
    - *Heavy text:* Nib the highlighter sighs at "sleep early can already" and squeaks a yellow streak under "don't stress bro". It holds up **one** dismissible move card: **"Name the weight"**. There is **no rewrite button**.
    - *They opened up:* Nib tips the **Balance Beam** (Avoid ← Equal teammate → Pity) toward *Pity* over "poor thing, we'll take your slides" and shows one move: **"Offer choice, not pity"**.
 4. **Your words → Copy.** You rewrite in your own voice. Nib nods and the beam levels. With consent, "Copy to WhatsApp" logs a content-free local timestamp. That's the **reply copied** metric. Whether it was **sent** comes from the 7-day self-report. The friend replies (in the demo, labelled **"Dramatised"**): "actually yeah, can call for 10 mins?"
@@ -29,7 +29,7 @@ Propose a 20-minute **Marker & Beam** introduction at a peer-supporter club, a C
 Optional: **Practice mode** with 5 fictional SG scenarios (H2 Chem prelims, poly FYP groupmate, NS book-in Sunday, family clash, a facilitated safety drill) for daytime peer-supporter sessions.
 
 ## Wow moment (projector, 20 s)
-Messy draft → Nib's deadpan sigh → the marker **squeak** under "don't stress bro" → one move card. The camera shows **no "rewrite" button** → the student retypes in their own Singlish → the friend's reply bubble arrives. A 10-second second beat: the disclosure chip, with the beam tipping to "Pity" and then snapping level.
+Caption the everyday demo **On-device rules**. Messy draft → Nib's deadpan sigh → the marker **squeak** under "don't stress bro" → one move card. The camera shows **no "rewrite" button** → the student retypes in their own Singlish → the friend's reply bubble arrives. A 10-second second beat: the disclosure chip, with the beam tipping to "Pity" and then snapping level.
 
 ## Character
 **Nib**, a chunky lime-yellow felt-tip highlighter with stubby arms, big eyes and a clickable cap.
@@ -85,5 +85,5 @@ Messy draft → Nib's deadpan sigh → the marker **squeak** under "don't stress
 
 ## Pilot + cost
 - **Proposed outreach:** one IHL peer-supporter club, IMPART LEVEL and Youth Corps Singapore as possible facilitators, and one JC Peer Support Leader cohort after school consent arrangements. Ask practitioners to review the copy.
-- **Month 1:** consent and baseline → facilitated introduction with ten minutes of practice, followed by optional everyday use. Compare Hi-Lite with a static tip card using seven-day self-report and blind vignette ratings.
+- **Month 1:** consent and baseline → table-game onboarding for the pocket tool, including ten minutes with fictional drafts, followed by optional everyday use. Compare Hi-Lite with a static tip card using seven-day self-report and blind vignette ratings.
 - **Cost:** proposed free access for students. About S$380–620/year for hosting and model use at 1,000 active students, a planning estimate using the assumptions in PACK §8. Ask PAYM about local funding and consider NYC's Young ChangeMakers grant. Eligibility and caps are to verify.

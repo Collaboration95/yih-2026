@@ -13,22 +13,21 @@ The owner chooses who sees it. A friend can read the label image in their chat a
 
 ## 2. Five-minute presentation storyboard
 
-**Target 4:45.** Twelve slides for the PDF and recorded presentation. Mark every app and chat frame **Dramatised demo**. Both phones, the voice and the replies are fictional. Allow time to read the label on a phone. No music under the human-help screen.
+**Planned runtime 4:13 (253 seconds across 11 slides).** Mark every app and chat frame **Dramatised demo**. Both phones, the voice and the replies are fictional. Allow time to read the label on a phone. No music under the human-help screen.
 
 | Slide | Time | Show | Say |
 |---|---|---|---|
-| 1. Guess the room | 0:00–0:15 | Ask the audience to guess. Reveal **35.1%**. Credit Pang et al. (2017), Table 4. | “In a survey of 940 Singapore students aged 14–18, what share anticipated that most friends would see them as weak if they thought they had a mental illness? 35.1%.” |
-| 2. The missed invite | 0:15–0:38 | In a fictional lunch chat, a friend declines. At the next lunch plan, the invite is left unsent. | “Last week your friend said, ‘I'll skip lunch today.’ This week you're getting noodles again. You don't want to pressure her. She doesn't want to explain what happened. You leave her off the message, even though you'd gladly save her a seat.” |
-| 3. Who this is for | 0:38–1:02 | ITE, poly, JC and uni students aged 16–25 in a CCA, project team, NS section, hall or friend group. Put the qualified BtL context in the speaker notes (§6). | “Care Label is for friends who already know each other. The brief cites a Beyond the Label evaluation suggesting a gap between awareness and supportive attitudes. The original evaluation was unavailable to verify. When lunch comes around again, what would help one friend invite the other?” |
-| 4. Make it on a calm day | 1:02–1:32 | Basket → Stitch → Swap. Show *Ramble 30 s* and *Just vibes* side by side. Introduce Peggy, the olive-backed sunbird with a clothes-peg beak. Inset of an optional Clothesline with fictional tags and a Move card. | “On a calm day, tell Peggy what helps or pick ‘Just vibes’. You can edit each line, keep it private or share the image with a friend. At a group session you can try a fictional example or pass without anyone knowing. The tag in the chat has everything your friend needs. The little bamboo Clothesline is there if they'd like to save it.” |
-| 5. Two phones, one invitation | 1:32–1:52 | Play the 20-second sequence in §4. Pause on the image, then on the reply. | Owner, fictional voice: “When I'm sian, I go quiet. Just ask me for lunch again. No lectures.” Friend, next lunch: “Want me to save you a seat again?” Owner: “Yes please. I'll bring the tea.” |
-| 6. What the evidence supports | 1:52–2:18 | Hart et al. (2022), intended responses and reported helping. Mulfinger et al. (2018), choice about disclosure. | “Teen mental-health first aid improved responses students intended to give in a scenario. Measured peer helping didn't significantly improve at twelve months. In a small adolescent trial, peer-led disclosure support reduced stigma stress. Care Label makes sharing optional. We'd test whether recipients welcome the next invitation.” |
-| 7. When it feels heavy | 2:18–2:50 | Show the export footer at chat size. Then a failed check, Still Peggy, and the human-help card (§10). | “A screenshot might be all a friend has. Every export and move card says, ‘Everyday preference. Ask what helps today. Danger now? Call 995.’ In the proposed flow, the whole draft waits for checks. If a check fails or times out, the tag stays hidden and human help opens. Anyone can open help directly. A friend can call for urgent help straight away.” |
-| 8. Where it came from | 2:50–3:16 | Credit Iowa State's **Handle with Care** on the slide. Place the workshop activity beside the friend's chat image (§7). | “Iowa State already has students make laundry-style care labels about stress and support. We build on that activity. Peggy can stitch a messy ramble into the owner's words. A friend can read the image at the next lunch plan, when there's something they can do. Then we ask the recipient whether a welcome invitation actually happened.” |
-| 9. Three outcomes | 3:16–3:39 | A personal move, a re-invite, and the optional *Who I'd want looped in* field (§5). | “The symbol gives me an idea for what to offer. ‘Keep jio-ing me’ reminds me to invite you again and leave room for a no. If things feel heavy, you can choose who you'd want us to contact together. Leaving that field blank is fine.” |
-| 10. How we'd test it | 3:39–4:10 | Proposed label and generic-tip-card arms. Show the same follow-up question and all response choices (§8). | “We'd invite about forty students to a feasibility pilot. One group gets Care Label, the other a generic peer-support tip card. In both groups we ask the recipient, ‘In the past 14 days, did your friend offer company or invite you again in a way you wanted?’ They can say the offer was unwelcome, there was no opportunity, or skip. We'd report missing replies in each group.” |
-| 11. Who could run it | 4:10–4:32 | Proposed host PAYM Sengkang East Youth Network at Rivervale CC. Proposed copy review by Impart. A paper kit and estimated month-one budget. | “We'd ask PAYM Sengkang East Youth Network to host and Impart to review the wording. Volunteers could use paper and show fictional tags. Our first-month estimate is about three hundred Singapore dollars, pending quotes and partner agreement.” |
-| 12. Seat saved | 4:32–4:45 | At the canteen, the friend pulls out a chair. Two cups of tea. Peggy tucks a wing. End slate with team names. | “She remembered to ask. Today her friend wanted the seat. Next time she can say, ‘Maybe tomorrow.’ Not a diagnosis. A care label.” |
+| 1. Guess the room | 0:00–0:18 | Ask the audience to guess. Reveal **35.1%**. Credit Pang et al. (2017), Table 4. | “In a survey of 940 Singapore students aged 14–18, what share anticipated that most friends would see them as weak if they thought they had a mental illness? 35.1%.” |
+| 2. The missed invite | 0:18–0:32 | A friend declines lunch. At the next lunch plan, leave her invitation unsent. | “Last week your friend said, ‘I'll skip lunch today.’ Today you're getting noodles again. You'd save her a seat, but you don't want to push. You leave her off the message.” |
+| 3. Make it on a calm day | 0:32–0:55 | An existing friend group (students aged 16–25). Caption “Aware of mental-health support and resources”. Slide footnote: “as reported; n=2,087 programme participants; secondary press”. Cut to Basket: *Ramble 30 s* and the offline *Just vibes* preset. | “The brief cites Beyond the Label FY2025: 94.1% aware, yet supportive attitudes and help-seeking willingness fell. What would help you invite her again? On a calm day, she can tell Peggy what helps, pick a preset or pass privately.” |
+| 4. Two phones, one invitation | 0:55–1:15 | Play §4. At **1:00** Peggy stitches the checked Singlish ramble into a tag. Show the owner's edit and approval, then hold on the PNG in the friend's chat. | Owner: “When I'm sian, I go quiet. Just ask me for lunch again. No lectures.” Friend, next lunch: “Want me to save you a seat again?” Owner: “Yes please. I'll bring the tea.” |
+| 5. What the evidence supports | 1:15–1:43 | Hart et al. (2022), Australian teen MHFA trial. Mulfinger et al. (2018), adolescent disclosure decisions. Show a private draft, a preset and an invisible pass. | “In a teen mental-health first-aid trial, students improved the replies they intended to give in a scenario. Measured peer helping didn't significantly improve at twelve months. In a small adolescent trial, peer-led support for disclosure decisions reduced stigma stress. Here the owner decides what to share and who sees it.” |
+| 6. When it feels heavy | 1:43–2:15 | Hold the footer at chat size. Show the everyday check-in line, a failed check, Still Peggy, then the human-help card (§10). | “Read the bottom of the screenshot. ‘Everyday preference. Ask what helps today. Danger now? Call 995.’ If she's quiet much longer than usual, or you're worried, check in today and loop someone in. Watch what happens when a draft check fails. The tag stays hidden and human help opens. A friend can also open help directly.” |
+| 7. Where it came from | 2:15–2:33 | PIAL (Parenting: It's a Life), an Iowa State University partnership — 'Handle with Care' care-label activity. Show the class worksheet during the credit, then hold it beside the chat image for the ten-second comparison. | “PIAL (Parenting: It's a Life), an Iowa State University partnership — 'Handle with Care' care-label activity. Theirs is a one-off class worksheet; ours is stitched from your words, lives in your friends' chat, and we count whether a friend acted.” |
+| 8. Three outcomes | 2:33–3:01 | A personal move, a re-invite, and the optional *Who I'd want looped in* field (§5). Show the blank field before the optional choices. | “Did the invitation feel welcome? The person who received it gets to say. ‘Keep jio-ing me’ gives a friend something to do after a raincheck. If things feel heavy, I can also choose who I'd like us to contact together. I can leave that line blank.” |
+| 9. How we'll test it | 3:01–3:35 | Proposed feasibility pilot. Randomise by group (whole CCA or intake). Both arms see the same 14-day question and all five response choices (§8). | “Our pilot target is forty students. We randomise whole CCAs or intakes to Care Label or a generic tip card. Friends share labels within those groups. In both arms we ask the recipient, ‘In the past 14 days, did your friend offer company or invite you again in a way you wanted?’ We count unwelcome offers, no opportunities, skips and missing replies separately.” |
+| 10. Who could run it | 3:35–3:58 | Proposed host: PAYM Sengkang East Youth Network, Rivervale CC. Proposed copy review: Impart and young people with lived experience. Month-one estimate S$300. Footnote: “Pending partner agreement and quotes; co-review honoraria separate.” | “Week one, we'll invite Impart and young people with lived experience to review the wording and ask PAYM Sengkang East Youth Network to host. Volunteers can introduce the labels on paper using fictional examples. Our month-one budget estimate is three hundred Singapore dollars.” |
+| 11. Seat saved | 3:58–4:13 | At the canteen, the friend pulls out a chair. Two cups of tea. Peggy tucks a wing. End slate with team names. | “She remembered to ask. Today her friend wanted the seat. Next time she can say, ‘Maybe tomorrow.’ Not a diagnosis. A care label.” |
 
 ## 3. Deck outline
 
@@ -36,20 +35,19 @@ The owner chooses who sees it. A friend can read the label image in their chat a
 |---|---|---|
 | 1 | These students anticipated judgement. | Pang survey population, hypothetical question, answer and source. |
 | 2 | Quiet can be mistaken for wanting to be left out. | One missed lunch invitation. |
-| 3 | The audience is an existing friend group. | Group settings and the organisers' qualified BtL context. |
-| 4 | The owner controls what to share. | Five screens, chat image first, offline preset and private pass. |
-| 5 | A friend can act without opening the app. | Two phones and a lunch invitation the owner can decline. |
-| 6 | Existing studies inform the design. | Hart and Mulfinger findings with their measured outcomes. |
-| 7 | Human help is available even with a screenshot. | Exact footer, held draft, plain help card. |
-| 8 | Iowa State uses a laundry-label activity. | Credit the curriculum, then show what happens in chat. |
-| 9 | Each proposed outcome needs its own measure. | Three rows from §5. |
-| 10 | The recipient judges whether the action was welcome. | Both pilot arms and the identical 14-day question. |
-| 11 | A host can use a cardstock kit. | Proposed partners, estimates and assumptions. |
-| 12 | The invitation leaves room for a choice. | “Seat saved.” End with **Not a diagnosis. A care label.** |
+| 3 | Existing friends choose what to share. | BtL context and footnote, ramble, offline preset and private pass. |
+| 4 | A friend can act without opening the app. | Two phones, an approved image and a lunch invitation the owner can decline. |
+| 5 | Existing studies inform the design. | Hart and Mulfinger findings with their measured outcomes. |
+| 6 | Human help is available even with a screenshot. | Exact footer, held draft, plain help card. |
+| 7 | PIAL used the care-label activity in class. | Full partnership credit beside the chat image. |
+| 8 | Each proposed outcome needs its own measure. | Three rows from §5, starting with the recipient's answer. |
+| 9 | The recipient judges whether the action was welcome. | Whole-group allocation and the identical 14-day question. |
+| 10 | A host can use a cardstock kit. | Proposed partners, estimates and assumptions. |
+| 11 | The invitation leaves room for a choice. | “Seat saved.” End with **Not a diagnosis. A care label.** |
 
 ## 4. The 20-second demo
 
-| Time within slide 5 | Picture and action |
+| Time within slide 4 | Picture and action |
 |---|---|
 | 0:00–0:05 | **Owner's phone, calm day.** A short excerpt from a fictional Singlish ramble appears in Basket. Cut to the completed checks before Peggy starts stitching. |
 | 0:05–0:10 | **Stitch.** A hand-wash bowl, fold square and tumble circle mean *Just Listen*, *Help Me Sort* and *Distract Me*. The owner highlights *Just Listen* and approves “Ask me for lunch again. No lectures.” The contact field stays blank. The tag carries the fine print “A care label, not a diagnosis.” |
@@ -79,9 +77,9 @@ All student dialogue in the pitch is scripted. The cited studies supply context.
 
 ## 7. Existing solutions and finalist comparison
 
-| Precedent | What to credit on slide 8 | What Care Label adds |
+| Precedent | What to credit on slide 7 | What Care Label adds |
 |---|---|---|
-| Iowa State, *Handle with Care* | Students already make personalised laundry-style labels about stress and how others can support them. This directly precedes the metaphor and the workshop. [Iowa State curriculum, p. 1](https://childwelfareproject.hs.iastate.edu/files/documents/2025-02/Current%20Curriculum%20Jan%20%26%23039%3B25.pdf#page=1) | An editable tag stitched from the owner's words, a friend reading it in chat when making a plan, and a recipient follow-up about the action. |
+| PIAL (Parenting: It's a Life), an Iowa State University partnership — 'Handle with Care' care-label activity | Students already make personalised laundry-style labels about stress and how others can support them. This directly precedes the metaphor and the workshop. [Iowa State curriculum, p. 1](https://childwelfareproject.hs.iastate.edu/files/documents/2025-02/Current%20Curriculum%20Jan%20%26%23039%3B25.pdf#page=1) | An editable tag stitched from the owner's words, a friend reading it in chat when making a plan, and a recipient follow-up about the action. |
 | Beyond the Label's everyday “half steps” | The campaign encourages everyday supportive actions. [Beyond the Label](https://beyondthelabel.sg/btl-mini-series) | A friend can use the owner's own words to offer one of those actions. |
 | Empact's Chat Circles and school peer support | Chat Circles schedules conversations between youth and volunteer listeners. MOE teaches peer support to students generally and selects peer support leaders for an additional role. [Chat Circles](https://www.mccy.gov.sg/about-us/news-and-resources/launch-of-empact-s-chat-circles/) · [MOE CCE factsheet, p. 3](https://www.moe.gov.sg/news/press-releases/-/media/files/news/press/2020/infosheet-on-key-changes-under-cce2021.pdf#page=3) | A private exchange between existing friends, available between organised activities. |
 | WRAP | Its supporter materials let people write down who can help and what they want them to do. [WRAP supporter worksheet](https://www.wellnessrecoveryactionplan.com/wp-content/uploads/2015/07/CrisisPlan2012Manual.pdf#page=3) | A chat-sized image the owner can share with a particular friend. |
@@ -99,7 +97,7 @@ All student dialogue in the pitch is scripted. The cited studies supply context.
 
 **Week 1 — prepare.** Ask PAYM Sengkang East Youth Network about hosting at Rivervale CC and Impart about helping review the prompts, safety text and invitation wording. Invite young people with lived experience to review the copy. Both organisations are prospective partners. Agree consent, withdrawal and follow-up arrangements with the host's data-protection lead. Test the safety cases in §10 and check footer legibility on exported and printed tags. [OnePA](https://www.onepa.gov.sg/events/sengkang-east-youth-network-tides-ties-2027-14112922) · [Impart Mental Health Care](https://impart.sg/mentalhealth/)
 
-**Week 2 — offer a ten-minute session.** Aim to recruit about 40 consenting participants as a feasibility target. Compare Care Label with a generic peer-support tip card. Demonstrate with fictional tags only. Anyone can try a fictional example, keep a private draft, share privately later or pass invisibly. No round-robin swaps, photos, public choices or participation tallies. Offer locally edited typed text, offline presets or cardstock. Two minutes to make a tag and five seconds to read it are design targets pending timed testing.
+**Week 2 — offer a ten-minute session.** Aim to recruit about 40 consenting participants as a feasibility target. Randomise each whole CCA or intake to Care Label or a generic peer-support tip card so friends sharing labels within a group stay in the same arm. Demonstrate with fictional tags only. Anyone can try a fictional example, keep a private draft, share privately later or pass invisibly. No round-robin swaps, photos, public choices or participation tallies. Offer locally edited typed text, offline presets or cardstock. Two minutes to make a tag and five seconds to read it are design targets pending timed testing.
 
 **Weeks 3–4 — ask recipients privately.** Give the person who might receive the invitation the same question in both arms:
 
@@ -115,7 +113,7 @@ Static hosting assumes **S$0/month** if usage stays inside a suitable free tier.
 
 1. **What changes for the friend?** At the next lunch plan they have a concrete invitation to offer. The recipient says whether it was welcome.
 2. **Why would anyone open another app?** They can read the shared image in the chat they already use. Saving a tag to the Clothesline is optional.
-3. **Where did the laundry-label activity come from?** Iowa State's *Handle with Care* already uses it with students. Our contribution is turning a ramble into an editable tag, using it in chat and asking the recipient what happened.
+3. **Where did the laundry-label activity come from?** PIAL (Parenting: It's a Life), an Iowa State University partnership — 'Handle with Care' care-label activity. Our contribution is turning a ramble into an editable tag, using it in chat and asking the recipient what happened.
 4. **Must someone explain why they're struggling?** No. A fictional tag, private draft, offline preset or invisible pass is available. Facilitators never ask who shared.
 5. **What if the image says “leave me alone”?** Its footer tells the reader to ask what helps today and call 995 in immediate danger. Urgent help does not depend on a named contact replying.
 6. **How do you know a tag works?** We have research on intentions and disclosure decisions. The pilot would provide the first recipient-reported evidence for Care Label.
@@ -151,3 +149,8 @@ Only the owner initiates sharing. An optional import link carries the label data
 - Added the 995 footer to every export and Move card, ordered the optional contact choices and specified how to test failed checks before release.
 - Made passing invisible, corrected the consent wording and documented speech processing, third-party names, forwarding and deletion limits.
 - Used one recipient outcome in both pilot arms, separated local taps and labelled partner roles, timing targets and costs as proposals or estimates.
+
+## Narration fix log
+
+- Combined the audience and Basket slides so the stitch starts at 1:00. Moved the BtL source qualification and partner assumptions to slide footnotes.
+- Credited PIAL, reduced the innovation line to ten seconds and specified whole-group randomisation and recipient follow-up.
