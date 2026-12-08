@@ -73,10 +73,10 @@ No judge thought a bench idea beats Hi-Lite. Several thought **`fortnight-crumb`
 ## Review-thread items (`reviews/gen2-finalists-review.md`): status
 | Item | Status |
 |---|---|
-| Caveats leaked into the VO and end cards → one "Dramatised demo" label plus one caveat box on the paper slide | **In progress**: Neon pitch-voice pass on all 3 PACKs (also one spoken stat, and claim → evidence → safeguard Q&A). Astra re-checks after. |
+| Caveats leaked into the VO and end cards → one "Dramatised demo" label plus one caveat box on the paper slide | **Fixed**: pitch-voice pass on all 3 PACKs, then Astra round-2 check (19 small fixes) |
 | Worry Bird: "13 became 2" at hero size | **Fixed**: the biggest text on screen 4 (`wireframes/worry-bird/preview.png`) |
 | Worry Bird: the crack ran through "letting mum down" | **Fixed**: the check now asks about a concrete prediction, with no / yes / not yet |
-| Worry Bird: Q11 "is exam worry mental health?", widget vs PWA | **In progress** (pitch-voice pass) |
+| Worry Bird: Q11 "is exam worry mental health?", widget vs PWA | **Fixed** (Q11 anchored on McGowan & Behar, N=53, verified) |
 | Parrot First: an AI-rewritten "your line" | **Fixed**: labelled "your words, 2nd try" (the student's own second attempt after the starter) |
 | Parrot First: mindline as hero / impersonation | **Fixed**: the counsellor is the hero in the SPEC and wireframe, mindline is an option, and the label reads "practice partner · not mindline" |
 | Hi-Lite: wow screen blank in a static render | **Fixed**: the end state is the default and the animation plays into it |
