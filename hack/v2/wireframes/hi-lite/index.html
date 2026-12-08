@@ -93,7 +93,7 @@
   .card-stage { margin-top: 28px; display: flex; flex-direction: column; align-items: center; }
   .wow-play .card-stage { animation: card-in 0.42s cubic-bezier(.2, .9, .3, 1) 0.8s both; }
   .move-card {
-    width: 100%; padding: 18px 36px 18px 18px; border-radius: 16px; background: #fff; border: 2px solid var(--ink);
+    width: 100%; padding: 18px 40px; border-radius: 16px; background: #fff; border: 2px solid var(--ink);
     text-align: center; font-size: 17px; font-weight: 700; letter-spacing: -0.01em; position: relative; z-index: 1;
   }
   .card-dismiss {
@@ -105,10 +105,10 @@
   .holder-mascot { width: 118px; margin-top: -4px; position: relative; z-index: 2; border-radius: 14px; }
 
   /* 4: Balance Beam coach (WOW 2 — "they opened up") */
-  .beam-btn { display: block; width: 100%; margin-top: 18px; padding: 6px 0 4px; border-radius: 16px; }
-  .beam-wrap { position: relative; height: 158px; display: flex; flex-direction: column; align-items: center; justify-content: flex-end; }
+  .beam-btn { display: block; width: 100%; margin-top: 16px; padding: 6px 0 4px; border-radius: 16px; }
+  .beam-wrap { position: relative; height: 172px; display: flex; flex-direction: column; align-items: center; justify-content: flex-end; }
   .beam-arm {
-    position: absolute; bottom: 44px; left: 50%; width: 266px; margin-left: -133px;
+    position: absolute; bottom: 54px; left: 50%; width: 264px; margin-left: -132px;
     display: flex; flex-direction: column; align-items: center;
     transform-origin: 50% 100%; transform: rotate(11deg);
   }
@@ -122,7 +122,7 @@
   }
   .beam-plank::before { left: -3px; }
   .beam-plank::after { right: -3px; background: var(--accent); }
-  .beam-fulcrum { width: 24px; height: 18px; margin-bottom: 26px; }
+  .beam-fulcrum { width: 24px; height: 18px; margin-bottom: 36px; }
   .beam-labels {
     position: absolute; bottom: 0; left: 0; right: 0;
     display: flex; align-items: center; justify-content: space-between;
@@ -139,8 +139,9 @@
   .nod-mascot { width: 104px; margin: 10px auto 12px; }
   .screen.active .nod-mascot { animation: happy-nod 0.82s ease-in-out 0.15s 2; }
   .beam-level-wrap { margin: 4px 0 12px; }
-  .beam-level-wrap .beam-wrap { height: 138px; }
-  .beam-level-wrap .beam-arm { transform: rotate(0deg); }
+  .beam-level-wrap .beam-wrap { height: 152px; }
+  .beam-level-wrap .beam-arm { bottom: 52px; transform: rotate(0deg); }
+  .beam-level-wrap .beam-fulcrum { margin-bottom: 34px; }
   .beam-level-wrap .beam-mascot { width: 76px; margin-bottom: -4px; transform: translateX(0); }
   .beam-level-wrap .beam-plank::after { background: var(--surface); }
   .level-play .beam-arm { animation: beam-level 0.72s cubic-bezier(.22, 1, .36, 1) 0.12s both; }
