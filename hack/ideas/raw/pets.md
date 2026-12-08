@@ -195,5 +195,6 @@
 ---
 
 ## My top 2 and why
-1. **Curtain Otter (`curtain-otter`)** — Instant dinner-story visual (two Singapore otters literally dragging velvet theatre curtains across a frantic 1am laptop screen), effortlessly buildable into a killer real live demo in <1 day, anchored to *Cell Reports Medicine* (Balban 2023) + Emmons & McCullough (2003), and uses local context-aware LLM humour without ever feeling like a chatbot.
-2. **Chichak on the Wall (`chichak-distancer`)** — Unmistakably Singaporean, deeply LLM-native (zapping the word "I" off a real self-critical spiral and rewriting it via Kross 2014 distanced self-talk right inside your open document), and solves a raw pain point every judge and student immediately nods at. *(Honourable mention: **Kampung Terrarium** for maximum institutional impact & NYC scalability if the team wants a bolder campus-wide pitch.)*
+1. **Curtain Otter (`curtain-otter`)** — The ultimate dinner-table visual (two Bishan otters dragging velvet theatre curtains across a 1am laptop screen), anchored to Balban 2023 + Emmons 2003, and demoable in <1 day.
+2. **Chichak on the Wall (`chichak-distancer`)** — Unmistakably Singaporean and genuinely impossible before LLMs: a ceiling gecko literally eats the word "I" off your self-critical spiral to run Kross 2014 distanced self-talk in place.
+Together they prove a desk pet can deliver real peer-reviewed regulation at the exact second of stress without ever looking like a chatbot (with **Kampung Terrarium** as our boldest NYC/campus-scale wildcard).

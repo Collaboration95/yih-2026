@@ -8,3 +8,4 @@
 - 2026-12-08 12:25 ideation: voice.md done (10; Neon top: otter-hum, kind-echo). Astra review launched.
 - 2026-12-08 12:25 ideation: social.md done (10; Neon top: otter-ear, chope-a-seat). Astra review launched.
 - 2026-12-08 12:26 ideation: sg-culture.md done (10; Neon top: void-deck-cat, chope-break). Astra review launched.
+- 2026-12-08 12:26 research: papers.md done (Terra, 37 papers; top anchors: one sec/Grüning 2023 PNAS, Project YES/Schleider 2022, Kumar 2024 savoring, Kross 2014). ideation: seeds-evolved.md done (12; Neon top: encore-curtain, keystroke-otter, sigh-mic). Astra review launched.
