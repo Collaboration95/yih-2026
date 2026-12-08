@@ -1,4 +1,4 @@
-# v2 Ideation — Peer-to-Peer Support Loops (10 Ideas)
+# v2 Ideation — Peer-to-Peer Support Loops (11 Ideas)
 
 Angle: everyday peer-to-peer support loops across friend pairs, small cliques, CCAs/halls/NS bunks, and trained peer supporters (HPB trained over 2,200 IHL peer supporters in 2023; MOE Peer Support Leaders). Focus: reciprocity, low-cringe rituals, inclusion, knowing when/how to bring in an adult or professional, and protecting the helper's own wellbeing. Every idea clears the v2 PS gate (behaviour over awareness, everyday touchpoint, explicit stigma/uncertainty/norms mechanism, zero passive monitoring, zero outing of any peer's MH status, zero friend messages pasted to cloud LLMs).
 
