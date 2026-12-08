@@ -3,3 +3,4 @@
 - 2026-12-08 setup: repo + EVENT/RUBRIC/PLAN/IDEAS written. T&Cs read. OPEN: the Mental Health problem statement text is missing and the user needs to paste it.
 - 2026-12-08 12:20 SGT threads launched: orchestrator (Opus 5.5 high) mcp:launch:efed46a9…; review (Opus 5.5 high) mcp:launch:20ad022a…. Heartbeat every 20 min from root thread; deadline reminder 9 Dec 07:00 SGT.
 - 2026-12-08 12:21 stage 1+2 launched: 6 research delegates (2 Terra, 4 Neon) + 9 Neon ideation angles in parallel. Common brief: hack/BRIEF_COMMON.md, roster: hack/ROSTER.md.
+- 2026-12-08 12:22 research: sg-stats.md done (Terra, 40+ cited stats; headline: 25.5% of 18–29 poor MH NPHS 2024; 70% of symptomatic youth didn't seek help; suicide leading cause of death 10–29).
