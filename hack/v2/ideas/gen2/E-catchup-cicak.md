@@ -1,0 +1,129 @@
+# Gen-2 Family E — Catch-Up Cicak + Still Invited (Reserve Outcome-② Finalist)
+
+> **Role:** Reserve **Outcome-② (Inclusive Spaces)** finalist — drop-in replacement for Family B (*Care Label*) if B's wireframe reads as "just a profile card."
+> **Core insight:** Returning to class, CCA, hall, or NS bunk after MC, LOA, or a quiet rough patch is where social distance happens in real life — classmates freeze (*"kaypoh to ask, rude to ignore"*) or blurt prying lines (*"why MC so long?"*), while returners dread the solo walk-in. Because Catch-Up Cicak is used identically for flu, dengue, injury, internship, or mental-health leave, **zero disclosure is ever required**.
+> **Sources merged & red-team fixes applied:** `catchup-cicak` + `raincheck-bao` (`inclusion-moments.md`), `landing-frog` + `jio-gecko` (`return-and-belong.md`), `milos-spare-seat` (`empathy-micro.md`, Astra #1), `comeback-pigeon` (`physical-nontech.md`, Astra #1), `cushion-cat` (`peer-to-peer.md`, Astra #1), and `V4 Still Invited` (`v2-blind-ideas.md`). Fixed all gen-1/Astra flags: removed attendance tracking, "MIA/withdrawn" rosters, third-party names, hosted response logs, and fake chat-rewrite access; kept `no-eggshells` Balance Beam in Family A to prevent overlap.
+
+---
+
+## Variant 1: `catchup-cicak-comic` — Catch-Up Cicak ("Previously On…" Comic + Walk-In Pass)
+
+- **Pitch (1 line):** A gecko turns messy class notes into a "Previously On…" comic—welcoming returners with zero awkward questions.
+- **Summary (≤2 lines):** When a classmate, CCA mate, or bunkmate misses a session, MC, or rough week, a peer drops 3 quick notes (no names) and 1 concrete tomorrow offer; **Cika the HDB gecko** flicks out prying lines and folds them into a warm 4-panel "Previously On…" comic with a 1-tap "how to welcome me" reply.
+- **The one flow (3–5 steps):**
+  1. **Pick the next real session (`Spot the Seat`):** Before tomorrow's tutorial, CCA training, makan, or bunk book-in (any absence — flu, dengue, injury, or rough patch), a peer opens Catch-Up Cicak, types 3–4 messy public class/CCA bullets (*no classmate names, no private chats*: e.g. *"prof cut ch 6; mala stall +$1; new dance chorus blocking"*), and picks **1 concrete offer for tomorrow** (*"Walk in together Wed 6:20pm from MRT?"* · *"Save Row 3 seat?"* · *"Kopi after?"*).
+  2. **Tail-flick & comic fold (`Previously On…`):** An on-device PII/safety gate runs first; then **Cika** flicks out any accidentally prying or pitying line (*"why u MC so long?"* / *"u better now?"*) with its tail and turns the bullets + tomorrow's offer into a pastel **4-panel Singlish comic card** rendered locally as a PNG + static hash link (no server storage).
+  3. **Private 1-to-1 send (`Send the Scroll`):** The peer reviews, edits in their own voice, and shares the card privately in WhatsApp/Telegram DM (never group-blasted).
+  4. **Returner's 1-tap landing (`Pick My Landing`):** Opening the card (zero login, zero hosted log), the returning peer taps one optional pre-filled WhatsApp reply chip back — **never asked why they were away**: *"Roast me like normal"* · *"Quiet welcome — walk in with me"* · *"Pass this week — still jio me next time!"*
+  5. **Tomorrow follow-through (`Seat Kept`):** Next day, an optional anonymous 1-tap check asks the sender whether they actually saved the seat or walked in together.
+- **Wow moment (what the judge sees in the video):** A poly student types 3 messy tutorial bullets plus `"btw why u MC 2 wks ah?"`. Cika scurries onto the bubble, *FLICKS* `"why u MC 2 wks ah?"` off the screen with its tail, and folds the notes into a crisp **4-panel "PREVIOUSLY ON TUT 04…"** comic (*1. Prof cut Ch 6!! 2. Mala stall +$1. 3. Row 3 seat choped. 4. Walk in Wed 6:20pm?*). Cut to the returning student exhaling, tapping *"Quiet welcome — walk in with me"*, and walking into tutorial beside her friend the next morning with zero interrogation.
+- **Character / cute factor:** **Cika**, a big-eyed translucent pastel-green Singapore HDB house gecko wearing a tiny folded-newspaper newsboy cap; clings to screen margins, swats prying bubbles with its tail, and sits on a red kopitiam/tutorial chair holding a rolled `"Previously On…"` scroll.
+- **Paper anchor:**
+  - Liu, P. J., Rim, S., Min, L., & Min, K. E. (2023), *The surprise of reaching out: Appreciated more than we think*, *JPSP* 124, 754–771, `https://doi.org/10.1037/pspi0000402` (abstract verified / PARTLY in `anchors-verified.md`: *"In preregistered experiments, people underestimated how much others appreciated a brief reach-out."*).
+  - Mulfinger, N., et al. (2018), *Honest, Open, Proud for adolescents with mental illness: pilot RCT*, *JCPP* 59(6), 684–691, `https://doi.org/10.1111/jcpp.12853` (VERIFIED in `behaviour-evidence.md`: *"A small adolescent trial found that peer-led support for personal disclosure decisions reduced stigma stress and improved short-term quality of life."* — motivates letting the returner control disclosure/welcome style with zero pressure).
+  - Supporting background: DeWall et al. (2010), *SPPS* ("one accepting peer buffers rejection most" — `UNVERIFIED` in repo; do not place on evidence slide until verified); Walton & Cohen (2011), *Science*, `https://doi.org/10.1126/science.1198364` (VERIFIED in `behaviour-evidence.md` for US college belonging under racial marginalization — background only, do not claim MH peer-inclusion transfer).
+- **Why it needed LLMs / on-device AI:** Static e-cards (*"Get Well Soon!"*) sound generic and spotlight illness; only an LLM can compress arbitrary, messy Singlish class/CCA/bunk notes (*"CS2040 lab 4 shifted, new drummer dropped sticks"*) into a punchy, genuinely funny 4-panel comic recap in natural local tone while catching subtle prying or pitying phrases before send. Includes a zero-LLM structured-template fallback offline.
+- **PS outcomes hit:**
+  - **② Inclusive spaces (HERO):** Normalises returning after any absence or rough patch without interrogation, pity, or forced disclosure, and keeps peers on the invite list via *"still jio me next time!"*
+  - **① Concrete, respectful action:** Replaces awkward bystander silence with a specific, verifiable tomorrow move (walk in from MRT / save a seat / share notes).
+  - **③ Help-seeking as strength (secondary):** Normalises stating boundaries (*"Quiet welcome"*) and keeps private human support 1 tap away if returning still feels too heavy.
+- **Barrier attacked:** **Uncertainty** (*"is it kaypoh to ask or rude to ignore?"*) and **social norms** (*"wah ponteng / MC king ah?"* teasing and quietly dropping peers who missed sessions).
+- **Everyday touchpoint:** Weekly tutorials, CCA trainings, hall suppers, and NS book-ins — whenever *anyone* missed a session, skipped a jio, or took MC/LOA (universal weekly habit, not rare hospitalisation only).
+- **Behaviour we'd measure:** (1) Voluntary anonymous count of concrete walk-in/seat offers sent AND self-reported fulfilled the next day; (2) Returning peer's voluntary anonymous Day-1 check (*"Did the welcome match what you picked?"*); (3) Repeat-invite rate within 14 days after a *"still jio me next time"* reply; secondary pre/post attitude & help-seeking items aligned to Beyond the Label axes.
+- **Singapore hook:** Universal local *"MC / ponteng"* teasing anxiety, HDB house cicak humour, *"chope seat"* / *"jio"* culture, and zero-login sharing inside WhatsApp and Telegram.
+- **Safety note:** Zero attendance rosters, zero "withdrawn/MIA" lists, zero health/MC reason fields, and zero third-party chat text or names sent to any server (on-device scrubber blocks names/pasted quotes; card builds locally with no hosted response log). Two-beat safety gate: if the sender types self-harm/crisis worries, Cika freezes into its calm **Still Pose** (no comic, no jokes), reminds the helper (*"You're a friend, not their counsellor — loop in an adult with them, don't promise secrecy"*), and surfaces **995** (emergency), **SOS 1767** (24h), **SOS CareText (WhatsApp 9151 1767)**, and **mindline 1771** (call `1771` / WhatsApp `+65 6669 1771` / webchat `mindline.sg/fsmh`). Persistent **"Talk to a person now"** button on every screen. No diagnosis claims.
+- **Closest existing thing + how we differ:** Generic e-cards (Kudoboard, *"Get Well Soon"*) frame the person as sick and invite pity; school LOA forms handle grades, not classmates; **Beyond the Label 3.0 half-steps** are watchable videos. Catch-Up Cicak pairs a lively, zero-disclosure campus comic with a concrete tomorrow walk-in offer and a returner-controlled welcome tap.
+- **Self-score 1–10:** PS 9 · W 9 · R 10 · C 10 · L 9 · B 9
+
+---
+
+## Variant 2: `doorway-cicak` — Doorway Cicak (Returner-First Landing Pass + Buddy 2-Move Cue)
+
+- **Pitch (1 line):** Returning after a rough week? Tap 2 tiles and a gecko hands one chosen buddy your zero-disclosure "walk-in pass."
+- **Summary (≤2 lines):** Flips initiation to the returning student on Sunday night: pick your tomorrow landing move and welcome rule (no reason shared), and **Cika** hands one trusted friend a breezy Boarding-Pass DM with 2 concrete buddy cues — eliminating doorway dread without waiting for peers to guess.
+- **The one flow (3–5 steps):**
+  1. **Pick tomorrow's landing (Sunday night / morning commute):** Returning student taps 2 structured tiles (zero medical/MC reason asked): **Tomorrow assist** (*"Walk in from MRT gantry"* · *"Save aisle/corner seat"* · *"5-min notes catch-up"*) + **Welcome rule** (*"Normal banter, skip 'where were you?'"* · *"Quiet company, ok if I step out"* · *"Might bail — keep jio-ing me next week"*).
+  2. **Optional private worry-to-plan translator:** If stuck, student types 1 tangled line privately on-device (*"heart racing about walking into studio late"*); an optional LLM trims it into a casual, non-clinical Singlish pass without exposing the worry.
+  3. **Generate & DM 1 chosen buddy:** Cika stamps a Changi-inspired turquoise **Landing Pass** (`GATE: MRT EXIT B 8:45 · SEAT: BACK ROW · SKIP: "WHY MC?"`) rendered locally as a PNG to send 1-to-1 in WhatsApp/Telegram.
+  4. **Buddy's 2-Move Flip Side:** On the card's bottom strip, the buddy sees 2 crisp moves: *(1) Meet at the agreed spot / save the seat; (2) Talk normal campus stuff — skip "are you better now?"*
+  5. **Private returner check:** After class/CCA, the returner can optionally log *"They met me as asked"* (anonymous pilot metric) or tap a private *"Today was still too heavy"* link straight to campus counselling / mindline 1771.
+- **Wow moment (what the judge sees in the video):** Sunday 10 pm: a student stares at a dreaded studio door on her phone. She taps *MRT Gantry + Normal Banter*; Cika waves two tiny Changi marshalling wands and stamps a crisp turquoise **Landing Pass**. Monday 8:45 am: her classmate waits casually at Exit B with two packet drinks, says *"eh prof cut Q3 lah"*, and they walk in side-by-side — zero stares, zero explanation.
+- **Character / cute factor:** **Cika in a neon Changi ground-crew vest**, waving two miniature glowing marshalling wands to guide the returner smoothly into their seat.
+- **Paper anchor:**
+  - Mulfinger et al. (2018), *JCPP*, `https://doi.org/10.1111/jcpp.12853` (VERIFIED in `behaviour-evidence.md`: *"A small adolescent trial found that peer-led support for personal disclosure decisions reduced stigma stress and improved short-term quality of life."*).
+  - Gulliver, Griffiths, & Christensen (2010), *BMC Psychiatry* 10, 113, `https://doi.org/10.1186/1471-244X-10-113` (VERIFIED in `anchors-verified.md`: *"A review of 22 studies identified stigma, difficulty recognizing symptoms, and self-reliance among youth help-seeking barriers."*).
+  - Supporting background: Clemens et al. (2011), *Preventing School Failure*, `UNVERIFIED` in repo; Bolger et al. (2000), *JPSP*, `UNVERIFIED` in repo.
+- **Why it needed LLMs / on-device AI:** Mostly structured choice architecture (low AI dependency); an optional lightweight LLM converts messy return anxiety into natural, non-dramatic Singlish wording while keeping raw worries strictly off the shared card.
+- **PS outcomes hit:**
+  - **② Inclusive spaces:** Gives returning students total agency over their Day-1 social environment without ever disclosing why they were away.
+  - **① Concrete, respectful action:** Hands the chosen buddy 2 unambiguous moves instead of awkward guesswork.
+  - **③ Help-seeking as strength:** Reframes asking a buddy for a smooth walk-in as smart preparation, plus offers a private bridge to formal care if returning feels overwhelming.
+- **Barrier attacked:** **Stigma** (dread of forced confession/rumours) and **uncertainty** (both sides unsure how to handle Day 1 back).
+- **Everyday touchpoint:** Sunday nights and weekday commutes before returning to any tutorial, lab, CCA, or NS camp gate after absence or a rough patch.
+- **Behaviour we'd measure:** Voluntary anonymous returner report (*"Sent pass → buddy met me as asked → attended session"*), plus pre/post perceived belonging and buddy confidence to welcome a returning peer.
+- **Singapore hook:** Changi boarding-pass visual vernacular applied to everyday MRT-gantry and lecture-theatre re-entry across ITE, Poly, JC, Uni, and NS.
+- **Safety note:** Strictly 1-to-1 and user-initiated; never labels illness/MC or exposes raw worries; zero server storage of passes or names. If the student signals they don't feel safe returning, Cika switches to **Still Pose** and surfaces **995**, **SOS 1767**, **SOS CareText (WhatsApp 9151 1767)**, and **mindline 1771** (call `1771` / WhatsApp `+65 6669 1771` / webchat `mindline.sg/fsmh`). No diagnosis claims.
+- **Closest existing thing + how we differ:** US hospital re-entry programmes like **BRYT** are clinician-to-teacher school protocols after psychiatric hospitalisation; **Wellbeing Passports** are general static profiles. Doorway Cicak is a 30-second, zero-medical peer-to-peer walk-in pass for *any* ordinary return. *(Why Variant 1 beats it as canonical: Variant 1 puts initiation on the **bystander peer** rather than the anxious returner, and has a stronger LLM-native projector wow.)*
+- **Self-score 1–10:** PS 9 · W 8 · R 9 · C 9 · L 5 · B 10
+
+---
+
+## Variant 3: `cicak-chope-pack` — Cicak Chope-Notes (Zero-Tech Stationery Card + Static Sticker Kit)
+
+- **Pitch (1 line):** A $0.25 comic bookmark inside everyday CCA and class stationery that lets peers scribble a "Previously On…" recap and save a seat—zero app needed.
+- **Summary (≤2 lines):** A physical, non-AI companion edition built for grassroots partners (**PAYM Sengkang East YN**, **IMPART PACT**, **CCSS SWISH**) and phone-restricted NS bunks: peers scribble 3 class/CCA updates onto a cute 3-panel gecko card, check 1 welcome offer, and hand or snap it to a returning mate — zero tech team required.
+- **The one flow (3–5 steps):**
+  1. **Stocked inside ordinary gear (never only counselling offices):** Stacks of pastel **Cicak Chope-Notes** cardstock bookmarks live inside CCA ball bags, tutorial stationery caddies, Rivervale CC youth tables, and NS bunk shelves so using one looks 100% ordinary.
+  2. **Peer scribbles 3 panels + 1 offer:** When any member misses a session (any reason), a peer jots 3 quick comic-panel updates (*"1. New drill · 2. Supper moved to Thu · 3. Kept your spot"*) and ticks 1 offer (*"Walk in from MRT?"* · *"Saved your seat"* · *"Notes photo attached"*), then hands it over or snaps a 1-to-1 photo in WhatsApp.
+  3. **Returner ticks the flip side:** Back of the card has 3 low-stakes checkboxes — `[ ] Roast me like normal` · `[ ] Quiet welcome, skip 'where were you?'` · `[ ] Pass today — still jio me next week!` — plus a 1-line seatmate cue (*"Say 'good to see you back' — skip 'why MC?'"*).
+  4. **Offline support strip:** Bottom edge permanently prints **995** (emergency), **SOS 1767**, **SOS CareText (WhatsApp 9151 1767)**, and **mindline 1771** (call `1771` / WhatsApp `+65 6669 1771`), plus an optional QR to the web comic card.
+- **Wow moment (what the judge sees in the video):** Real-life footage at a Rivervale CC / poly CCA room: a teammate pulls a cute Cika bookmark straight out of the badminton shuttlecock tube, scribbles 3 funny training bullets in 20 seconds, snaps a photo to an absent mate, and next week both walk through the sports-hall door grinning as the returner clips Cika onto their racket bag.
+- **Character / cute factor:** **Cika the Chope Gecko**, die-cut cardstock bookmark whose tiny curled tail physically clips over a notebook edge or lanyard strap with a *"SEAT CHOPED"* speech bubble.
+- **Paper anchor:**
+  - Liu et al. (2023), *JPSP*, `https://doi.org/10.1037/pspi0000402` (abstract verified / PARTLY in `anchors-verified.md`: *"In preregistered experiments, people underestimated how much others appreciated a brief reach-out."*).
+  - Corrigan, Morris, Michaels, Rafacz, & Rüsch (2012), *Psychiatric Services* 63(10), 963–973, `https://doi.org/10.1176/appi.ps.201100529` (VERIFIED in `behaviour-evidence.md`: *"A meta-analysis found both education and social contact reduced measured stigma; their relative effects differed between adults and adolescents."* — background context; bookmark itself is untested).
+- **Why it needed LLMs / on-device AI:** **Not AI.** Deliberately zero-battery, zero-server, zero-PDPA-risk print kit (~$0.25/card estimated, `UNVERIFIED` print quote) so a PA Youth Network volunteer or NS platoon can run it on Monday with zero software maintenance.
+- **PS outcomes hit:**
+  - **② Inclusive spaces:** Embeds zero-disclosure re-entry directly into physical classrooms, sports courts, PA community clubs, and phone-restricted NS bunks.
+  - **① Concrete, respectful action:** Gives uncertain peers a 20-second physical script and seat-saving ritual.
+- **Barrier attacked:** **Uncertainty** (blank-page freeze) and **social norms** (absence awkwardness in physical sports/CCA/NS spaces where phones stay in bags).
+- **Everyday touchpoint:** Weekly CCA equipment bags, classroom desks, PA Community Club youth lounges, and NS bunks.
+- **Behaviour we'd measure:** Weekly count of cards taken from ordinary stationery trays + voluntary anonymous 2-question end-of-month poll in pilot cohorts (*"Did a peer save your seat / walk in with you after you missed a session?"* and *"Did you send a Chope-Note to a peer?"*).
+- **Singapore hook:** Works in camera-restricted NS red zones, poly labs, and Rivervale CC heartland sessions — zero download friction.
+- **Safety note:** Zero digital data, zero tracking, stocked in ordinary stationery (never branded as a "mental health card" so holding one never outs anyone). Permanent printed footer lists **995**, **SOS 1767**, **SOS CareText (WhatsApp 9151 1767)**, and **mindline 1771** (call `1771` / WhatsApp `+65 6669 1771`). No diagnosis claims.
+- **Closest existing thing + how we differ:** Passive mental-health bookmarks/tip cards (forgotten in drawers) and **Wellbeing Passports** (solo self-advocacy). Cicak Chope-Notes is a **peer-written comic catch-up card** paired with a concrete tomorrow offer — and serves as **Variant 1's turnkey offline companion mode**.
+- **Self-score 1–10:** PS 9 · W 8 · R 10 · C 9 · L 1 · B 10
+
+---
+
+## Recommended canonical
+
+- **Pick:** **Variant 1 (`Catch-Up Cicak`)** + Variant 3's printable stationery card as its offline partner mode. **Why it rescues Outcome ② if Care Label feels static:** every card is a *live* weekly comic tied to tomorrow's real class/CCA move, never a one-off profile card.
+- **One-line pitch (14 words):** *"A gecko turns messy class notes into a 'Previously On' comic—zero awkward questions."*
+- **The ONE flow (5 screens):** (1) **Spot the Seat** — peer picks next real session (no roster/names), enters 3 messy class/CCA bullets + 1 tomorrow offer (*"Walk in Wed 6:20pm?"* / *"Save Row 3 seat?"*); (2) **Previously On…** — Cika tail-flicks prying lines (*"why MC so long?"*) and folds bullets into a 4-panel Singlish comic PNG/link locally; (3) **Send the Scroll** — peer edits & DMs 1-to-1 in WhatsApp/Telegram; (4) **Pick My Landing** — returner taps 1 optional reply chip (*"Roast me like normal"* · *"Quiet welcome — walk in with me"* · *"Pass this week — still jio me next time!"*); (5) **Seat Kept** — next-day voluntary 1-tap check (*"Did you save the seat / walk in?"*).
+- **The ONE wow moment (projector):** Peer types 3 tutorial bullets + `"btw why u MC 2 wks ah?"` → Cika darts out, *FLICKS* the prying line off-screen, and snaps the bullets into a hilarious **4-panel "PREVIOUSLY ON TUT 04…"** comic ending with *"Walk in Wed 6:20pm?"* → returner taps *"Quiet welcome"* → next morning, they walk in together with zero interrogation.
+- **Character:** **Cika**, pastel-green Singapore HDB house gecko in a folded-newspaper newsboy cap. **3 poses:** *Scurry & Scribble* (pencil over notes), *Tail-Flick* (swatting prying bubbles), *Scroll-Wave* (perched on a choped chair with comic scroll). **Voice (≤6 words):** *"No 'why MC'. Just campus lore."* · *"Seat choped. Zero interrogation."* · *"Pass today? Still jio next week."* **Safety still pose:** cap off, completely still, warm-grey frame, plain text—zero animation or humour.
+- **Evidence slide (verified safe wording):**
+  - **Liu et al. (2023), *JPSP* (`10.1037/pspi0000402`, PARTLY in `anchors-verified.md`):** *"In preregistered experiments, people underestimated how much others appreciated a brief reach-out."*
+  - **Mulfinger et al. (2018), *JCPP* (`10.1111/jcpp.12853`, VERIFIED in `behaviour-evidence.md`):** *"A small adolescent trial found that peer-led support for personal disclosure decisions reduced stigma stress and improved short-term quality of life."*
+  - **SG context:** Pang et al. (2017, VERIFIED): *"In a 2016 survey of 940 Singapore students aged 14–18, 44.5% associated at least one pejorative term with mental illness."* Beyond the Label FY2025 (secondary press): 94.1% of 2,087 programme participants knew where to get support, yet positive attitudes and help-seeking willingness declined. *(DeWall 2010 "one ally" = `UNVERIFIED`; keep off slide unless verified.)*
+- **PS mapping table:**
+
+| PS Outcome | Screen | Behaviour Metric (7–14 day pilot) |
+|---|---|---|
+| **② Inclusive spaces (HERO)** | `Previously On…` + `Pick My Landing` | % of returners anonymously reporting Day-1 welcome matched chosen chip; repeat invite rate within 14d after *"still jio me"* |
+| **① Concrete, respectful action** | `Spot the Seat` → `Send the Scroll` → `Seat Kept` | Count of walk-in/seat offers sent & self-reported fulfilled next day (voluntary anonymous sender check) |
+| **③ Help-seeking as strength (secondary)** | `Pick My Landing` + persistent footer | Voluntary taps stating a clear boundary (*"Quiet welcome"*) + private taps to campus counselling / mindline 1771 |
+
+- **Distinctness vs A & D:**
+
+| Family | Who's struggling | When | Outcome hero | Barrier | Wow | Partner |
+|---|---|---|---|---|---|---|
+| **A Hi-Lite v2** | Friend | 1 am text / disclosure | ① support | Uncertainty | Highlighter on *your* draft | MOE PSL / IHL peer supporters |
+| **D Plus-One** | Me | Before scary help step | ③ help-seeking | Self-reliance + uncertainty | +1 pass & clang at door | School counsellor / CCSS / mindline |
+| **E Catch-Up Cicak (Reserve ②)** | Returning peer (any reason: flu, injury, MH) | Night before returning to class/CCA/bunk | **② inclusion** (+ ①) | Uncertainty + *"why MC?"* norms | Messy notes → 4-panel "Previously On…" comic + walk-in offer | IMPART PACT / CCSS SWISH / PAYM Sengkang East YN |
+
+- **Safety:** Two-beat gate — on-device risk check runs *before* comic/LLM; distress or self-harm triggers Cika's **Still Pose**, helper boundary (*"You're a friend, not their counsellor — loop in an adult together, never promise secrecy"*), and direct routes. Persistent **"Talk to a person now"** on every screen: **995** (emergency) · **SOS 1767** (24h) · **SOS CareText (WhatsApp 9151 1767)** · **mindline 1771** (call `1771` · WhatsApp `+65 6669 1771` · `mindline.sg/fsmh`). Never cite the retired IMH number. No diagnosis claims.
+- **Privacy:** Names, attendance history, private chats, MC reasons, and returner replies **never leave the phone**. On-device scrubber blocks names/third-party quotes so **no third-party text touches a cloud LLM** (only anonymous class/CCA bullets; offline template fallback). Card exports locally as a PNG/static hash link — zero database, zero hosted logs, PDPA-safe for under-18s.
+- **What's new vs existing:** **BtL half-steps** = watchable videos (ours triggers a real tomorrow seat/walk-in); **Kognito Friend2Friend** = crisis avatar simulation (ours handles everyday non-clinical re-entry); **Chat Circles** = scheduled monthly group sessions (ours runs <60s inside existing 1-to-1 chats); **MOE PSL** = ~5% labelled leaders (ours equips the ordinary 95% with zero label stigma); **mindline 1771** = pull-based helpline (ours builds upstream classroom belonging and links privately when needed). **New for v2** (not a v1 carry-over; evolved from gen-1 `catchup-cicak` + `milos-spare-seat` + `cushion-cat` + `raincheck-bao` + `comeback-pigeon`, removing attendance tracking, names, and hosted logs to fit PS ② safely).
+- **Pilot partner + first-month plan + cost:** Co-pilot with **IMPART PACT** (weekly community sports) + **PAYM Sengkang East YN (Rivervale CC)** / 2 Poly/Uni CCAs (~80–120 youths). **Month 1:** Wk 1 co-design 12 Singlish comic styles & safety copy with IMPART NEXT lived-experience mentors; Wk 2 drop PWA link + physical Cicak stationery cards in ordinary CCA/PACT bags; Wks 3–4 run across 4 weekly sessions, logging voluntary anonymous seat-kept & welcome-match rates. **Cost:** ~$0–$20/mo static PWA + lightweight API; optional 400 physical bookmarks ~$150–$250 (`UNVERIFIED` print quote) — fundable via PAYM YN grant (≤$3k) or NYC Microgrant (≤$1k) / Young ChangeMakers (≤$3k–$5k).
