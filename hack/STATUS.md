@@ -21,3 +21,4 @@
 - 2026-12-08 12:35 review: astra-llm-native done (KILL desk-capy, postbox-2028 → graveyard). Only astra-rituals pending.
 - 2026-12-08 12:35 review: astra-rituals done (KILL doomscroll-kueh; posture-merlion already in graveyard). All 9 gen-1 Astra reviews complete.
 - 2026-12-08 12:37 gen2: curtain-theatre done (best: 'Curtain Call' — park worries backstage, pet performs them in third person at Worry Time, you direct the ending, Stage Door to a human). Astra gen-2 review launched.
+- 2026-12-08 12:38 gen2: reach-out done (best: 'Bet You Wrong' — bet how glad a friend will be, send via your own WhatsApp, Gap Card shows guess 3 vs reality 9). Astra gen-2 review launched.
