@@ -15,11 +15,11 @@ Any 16–25 student who is the friend someone texts. Peer supporters (MOE PSLs, 
 3. **The coach (the wow).**
    - *Heavy text:* Nib the highlighter sighs at "sleep early can already" and squeaks a yellow streak under "don't stress bro". It holds up **one** dismissible move card: **"Name the weight"**. There is **no rewrite button**.
    - *They opened up:* Nib tips the **Balance Beam** (Avoid ← Equal teammate → Pity) toward *Pity* over "poor thing, we'll take your slides" and shows one move: **"Offer choice, not pity"**.
-4. **Your words → Copy.** You rewrite in your own voice. Nib nods and the beam levels. "Copy to WhatsApp" logs a content-free local timestamp (for the reply-within-1-h metric). The friend replies (in the demo): "actually yeah, can call for 10 mins?"
+4. **Your words → Copy.** You rewrite in your own voice. Nib nods and the beam levels. "Copy to WhatsApp" logs a content-free local timestamp. That's the **reply copied** metric; whether it was **sent** comes from the 7-day self-report. The friend replies (in the demo, labelled **"Dramatised"**): "actually yeah, can call for 10 mins?"
 5. **Crisis bridge** (from ⚠, "talk to a person now", or a clear-risk gate). Nib caps shut and goes grey and still:
    - **"You're not their counsellor. Bring in an adult *with* them."**
    - **Danger now? Call 995 first.**
-   - 1. Ask directly (practitioner-reviewed wording). 2. Stay in touch if safe. **Don't promise secrecy:** "I care too much to keep this secret, so let's tell someone together." 3. Bring in a trusted adult now, even if they say no.
+   - 1. Ask directly (practitioner-reviewed wording). 2. Stay in touch if safe. **Don't promise secrecy:** "I care too much to keep this secret, so let's tell someone together." 3. If you think they might not be safe, bring in a trusted adult now, even if they say no.
    - **SOS 1767** · **SOS CareText WhatsApp 9151 1767** · **mindline 1771** (WhatsApp +65 6669 1771).
    - "You don't have to carry this alone either."
 
@@ -36,7 +36,7 @@ Messy draft → Nib's deadpan sigh → the marker **squeak** under "don't stress
 ## PS mapping
 | Outcome | Screen | Behaviour metric | Barrier |
 |---|---|---|---|
-| ① Concrete, respectful action | 2–4 | **Reply sent within 1 h** (local copy tap + 7-day self-report); blind-rated empathy on fictional vignettes (EPITOME-style) vs a static tip card | Uncertainty ("I don't know what to say") |
+| ① Concrete, respectful action | 2–4 | **Reply copied within 1 h** (local tap) + **reply sent** (7-day self-report); blind-rated empathy on fictional vignettes (EPITOME-style) vs a static tip card | Uncertainty ("I don't know what to say") |
 | ② Inclusive spaces | Chip 2 + Balance Beam | "Equal-choice offer sent" (7-day self-report); BtL-comparable attitude item | Benevolent stigma / pity, avoidance |
 | ③ Help-seeking as strength | Crisis bridge | Bridge completion in practice; the helper brings in an adult; the helper's own help-seeking item; helper WHO-5 | "Snitching" norm, secrecy |
 
@@ -73,7 +73,7 @@ Messy draft → Nib's deadpan sigh → the marker **squeak** under "don't stress
 
 ## What's new vs existing
 - **BtL half-steps:** content to watch. Hi-Lite coaches your live draft and counts the reply sent.
-- **Kognito Friend2Friend:** a 30-min simulated role-play. Hi-Lite is under 30 s on your real draft.
+- **Kognito Friend2Friend** (https://kognito.com/solution/friend2friend/): a simulated role-play. Hi-Lite is under 30 s on your real draft.
 - **Chat Circles:** monthly groups. Hi-Lite is in your pocket at 1 am.
 - **MOE PSL / HPB:** training beforehand that decays. Hi-Lite is a scaffold at the moment.
 - **ChatGPT:** writes the reply for you. Hi-Lite never does. The moat is the constraint, the flow and the distribution.

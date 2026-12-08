@@ -1,7 +1,8 @@
 # Care Label — SPEC (v2 finalist B, canonical)
 
 **Pitch:** Everyone gets a care label that tells friends exactly what helps on bad days.
-**Tagline:** Beyond the Label? We gave everyone one.
+**Tagline:** Not a diagnosis. A care label.
+(Don't use "Beyond the Label? We gave everyone one": BtL's message is "see the person, not the label", so NCSS/TOUCH judges would read it as anti-campaign. Present it as complementary to BtL.)
 **Repo:** new, `care-label`. Source: hack/v2/ideas/gen2/B-care-label.md (variant B1), review thread V1 (hack/reviews/v2-blind-ideas.md), red team hack/reviews/v2-gen1.md.
 
 ## The problem moment
@@ -16,10 +17,10 @@ ITE / poly / JC / uni students (16–25) in an existing small group: a CCA, proj
    - **3 wash symbols** redrawn as care icons. One or two are highlighted as "mine": **Just Listen** (a hand-wash bowl), **Help Me Sort** (a fold square), **Distract Me** (a tumble circle).
    - **Keep jio-ing me:** "If I'm quiet 3 days, still invite. No need to reply."
    - **Please don't:** one line ("Do not wring for details").
-   - **Who I'd want looped in:** "If it's ever really heavy, bringing in an adult is loyalty, not snitching", plus a chosen person (a counsellor, Mum, or mindline 1771). Never called a "safety plan", and never makes a friend the rescuer.
+   - **Who I'd want looped in:** "If it's ever really heavy, bringing in an adult is loyalty, not snitching", plus a chosen person. Options are offered in this order: school counsellor · mindline 1771 · a trusted adult I name. Nothing is pre-filled (not Mum by default). Never called a "safety plan", and never makes a friend the rescuer.
    - Fine print: "A care label, not a diagnosis."
-3. **Swap.** Edit any line, then share as a PNG or sticker to chosen friends. Sharing is owner-only, and nothing is group-visible by default.
-4. **Clothesline (the everyday touch).** Your friends' labels hang on a little HDB bamboo pole. When a friend says "rough day", you tap their tag.
+3. **Swap.** Edit any line, then share as a PNG or sticker to chosen friends. **The label image living in the chat is the everyday touch.** If shared by link, the label data sits in the URL **fragment** (#…), so link previews never fetch it. Sharing is owner-only, and nothing is group-visible by default.
+4. **Clothesline (a convenience).** Friends' labels you've saved hang on a little HDB bamboo pole (the label image in the chat works without it). When a friend says "rough day", you tap their tag.
 5. **Move card (the behaviour).** It shows their symbol (e.g. **Just Listen**) and one move in their own words ("sit with me, no advice"). You do it in WhatsApp. Tap "Did it ✓" (stored locally). Peggy nods: "Seat saved."
 
 The safety screen is reachable from every screen (see below).

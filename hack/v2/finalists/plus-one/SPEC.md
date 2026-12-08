@@ -11,10 +11,10 @@ You've decided you probably should see the school counsellor, or WhatsApp mindli
 A 16–25 student who is ready-ish to take a first formal step (a counsellor, mindline 1771, CHAT, or telling a parent), and the one friend they trust. Guys / NS get a "spotter" skin.
 
 ## The one flow (5 screens)
-1. **Step + paiseh meter.** Pick the step: `School counsellor` · `mindline 1771 (WhatsApp)` · `CHAT` · `Tell a parent`. Drag "how awkward will asking a friend be?" (1–10).
-2. **Build the +1 Pass.** Tap boundary chips: `Zero questions` · `Don't read my screen` · `Kopi after` · `Just walk me to the door`. Add a time and place. Send the pass link to **one** friend through your own WhatsApp/Telegram. The pass carries **no reason and no symptoms**.
+1. **Step + paiseh meter.** Pick a rung on the **help-seeking ladder**: `Ask a friend for a proper talk` · `Tell my tutor / form teacher` · `School counsellor` · `mindline 1771 (WhatsApp)` · `CHAT` · `Tell a parent`. The low rungs make it an everyday tool, not a once-a-year one. Drag "how awkward will asking a friend be?" (1–10).
+2. **Build the +1 Pass.** Tap boundary chips: `Zero questions` · `Don't read my screen` · `Kopi after` · `Just walk me to the door`. Add a time and a place. The place can be **neutral** ("meet at the canteen"), so the pass never reveals where you're going or why. Send the pass link to **one** friend through your own WhatsApp/Telegram. The pass carries **no reason and no symptoms**.
 3. **Friend's Wingman card** (the friend's phone). Three moves: **1. Sit beside / walk to the door. 2. Don't peek or quiz. 3. Mark the win, then kopi.** Plus the line "You're a friend, not their counsellor." The friend taps **"I'm your +1"**.
-4. **Doorway** (together). One tap opens the booking page or mindline 1771 WhatsApp, with your first line copied locally. Optional: "practise your first line", a 2-turn rehearsal (the v1 Parrot First mechanic, now a drawer). Optional Parent option: draft in Mandarin, Malay or Tamil with an English back-translation, locked out if the home is unsafe.
+4. **Doorway** (together). One tap opens the booking page or mindline 1771 WhatsApp, with your first line copied locally. Optional: "practise your first line", a 2-turn rehearsal (the v1 Parrot First mechanic, now a drawer). Optional Parent option: it opens with an **"Is it safe to tell them?"** chip (No / Not sure → counsellor or mindline instead). Then a draft in Mandarin, Malay or Tamil with an English back-translation.
 5. **Clang + proof.** Tap "Sent / walked in". **CLANG**: the iron **"CAN TAHAN"** plate falls off Pango. Paiseh proof: "You guessed asking would be 8/10 awkward. It was 3." Pango clinks an iced Milo with the friend.
 
 The safety screen is reachable from every screen.
@@ -43,6 +43,8 @@ The requester sends a zero-questions +1 Pass → the friend's phone pops the Win
 - **Pang 2017 (verified):** "In a survey of 940 Singapore students aged 14–18, 35.1% anticipated that most friends would see them as weak if they thought they had a mental illness."
 - **Paiseh proof (verified, qualified):** "Studies suggest people can underestimate others' willingness to help and how positively helpers feel" (Flynn & Lake 2008; Zhao & Epley 2022). Don't quote a percentage.
 - **What's new:** services may allow a trusted person to accompany you (generic guidance; a specific MindSG companion page was NOT FOUND). We make the *asking* easy, give the friend a role, and count whether it happened.
+
+**No "impossible before LLMs" claim for Plus-One.** The pass and Wingman card work without a model, and that's a feature (cheap, robust). The model only powers the optional rehearsal and translation.
 
 ## Safety
 - Two-beat gate (`safety.ts`, before any model call). Clear risk shows Still Pango and help now. Ambiguous input gets a check-in with help visible.
