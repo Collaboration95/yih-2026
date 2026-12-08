@@ -18,6 +18,8 @@ Slugs: `hi-lite`, `worry-bird`, `parrot-first`.
 
 Judge verdicts and fixes: `hack/FINAL_EVAL.md`.
 
+**It's a split decision.** The 5-judge persona panel picks **Hi-Lite** (safest on the rubric). The independent Opus review thread picks **Worry Bird** ("every judge relates in 10 seconds; the only wow that's visual on a projector; smallest harm surface; your own taste"). Both are strong. Choose Hi-Lite to minimise risk, or Worry Bird to be the one they remember.
+
 ## The bench (kept, ≈20)
 `bet-you-wrong`, `dial-dare`, `chope-flip`/`chope-a-seat` (best non-tech), `first-three-cards`, `fortnight-crumb`, `first-chair`, `before-you-knock`, `sub-in-bench`, `pocket-pebble`, `lantern-lens`, `clock-out-clip`, `stage-rope`, `sunday-encore`, `late-thanks`, `oyen-photo-cat`/`kopi-receipt`, `kopi-mood`, `boss-hugger`, `plot-twist-cafe`. All have ≤2-line summaries in `hack/IDEAS.md`, plus a graveyard with one-line reasons.
 

@@ -152,12 +152,12 @@
       <div class="s1-cluster">
         <div class="perch-stack">
           <div class="pip-wrap" data-pip="perched"></div>
-          <button class="round-choice hero selected" data-who="mindline" type="button">
-            <span>mindline</span><span class="round-sub">1771</span>
+          <button class="round-choice hero selected" data-who="counsellor" type="button">
+            <span>counsellor</span>
           </button>
         </div>
         <div class="round-row">
-          <button class="round-choice" data-who="counsellor" type="button"><span>counsellor</span></button>
+          <button class="round-choice" data-who="mindline" type="button"><span>mindline</span><span class="round-sub">1771</span></button>
           <button class="round-choice" data-who="mum" type="button"><span>mum</span></button>
         </div>
       </div>
@@ -208,7 +208,7 @@
       <div class="chat-col">
         <div class="chat-turn">
           <span class="sender-tag">Pip</span>
-          <div class="bubble bubble-pip" id="pipPrompt">practice for mindline. try any words.</div>
+          <div class="bubble bubble-pip" id="pipPrompt">practice for counsellor. try any words.</div>
         </div>
         <div class="chat-turn is-user">
           <span class="sender-tag">you</span>
@@ -268,7 +268,7 @@
           </button>
           <div class="wa-avatar" id="waAvatar" aria-hidden="true">M</div>
           <div>
-            <div class="wa-name" id="waTitle">mindline 1771</div>
+            <div class="wa-name" id="waTitle">school counsellor</div>
             <div class="wa-sub" id="waSub">WhatsApp</div>
           </div>
         </div>
@@ -397,7 +397,7 @@
   const $ = id => document.getElementById(id), screens = [...document.querySelectorAll(".screen")];
   const deck = $("deck"), cards = [...deck.querySelectorAll(".card")], cardDots = [...document.querySelectorAll(".card-dot")];
   const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
-  let idx = 0, lastMain = 0, who = "mindline", waOpen = false, wingTapped = false, starterIdx = 0;
+  let idx = 0, lastMain = 0, who = "counsellor", waOpen = false, wingTapped = false, starterIdx = 0;
 
   const dots = Array.from({ length: 6 }, (_, i) => {
     const b = document.createElement("button");
@@ -470,7 +470,7 @@
     if (e.key === "ArrowLeft") { e.preventDefault(); stepBack(); }
     if (e.key === "Escape" && idx === 6) { e.preventDefault(); go(lastMain); }
   });
-  applyWho("mindline"); go(0);
+  applyWho("counsellor"); go(0);
 })();
 </script>
 </body>

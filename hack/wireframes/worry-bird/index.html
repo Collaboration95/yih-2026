@@ -185,6 +185,7 @@ button:focus-visible, a:focus-visible, input:focus-visible { outline: 2.5px soli
 .foot { flex: 0 0 auto; padding: 2px 16px 14px; display: flex; flex-direction: column; align-items: center; gap: 4px; }
 .phone.is-still .foot { display: none; }
 .pager { height: 24px; display: flex; align-items: center; justify-content: center; gap: 8px; }
+.money { margin: 4px 0 0; font-size: 30px; font-weight: 800; letter-spacing: -0.02em; text-align: center; color: var(--ink); }
 .dot { width: 8px; height: 8px; padding: 0; border-radius: 99px; border: 0; background: #D7D0C2; transition: width .22s ease, background-color .2s ease; }
 .dot:hover { background: #B8B0A0; } .dot[aria-current="step"] { width: 22px; background: var(--ink); }
 @media (prefers-reduced-motion: reduce) {
@@ -232,7 +233,7 @@ button:focus-visible, a:focus-visible, input:focus-visible { outline: 2.5px soli
     </section>
 
     <section class="screen s4" data-screen="4" aria-label="Screen 4: Cough-up into 2 eggs" inert aria-hidden="true">
-      <p class="label">13 became 2</p>
+      <p class="money" aria-live="polite">13 became 2</p>
       <button type="button" class="bird-btn" id="coughBirdBtn" aria-label="replay cough-up">
         <span class="bird-wrap" data-bird="full" data-size="sm" id="coughBirdWrap"></span>
       </button>

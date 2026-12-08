@@ -6,12 +6,12 @@
 10:15 pm. A student has mindline 1771's WhatsApp open, types "Hi I think I'm…" and deletes it. Or they've been told to "go see the school counsellor" and don't know what to say. Or they want to tell their mum they'd like to see someone. 70% of young people with symptoms didn't seek professional help (MOH summary of NYMHS; exact wording pending verification). The first message is the wall.
 
 ## The one flow (text-first; voice optional)
-1. **Pick who you want to reach:** mindline 1771 (hero) · school counsellor · a parent.
+1. **Pick who you want to reach:** your school counsellor (hero) · a parent · mindline 1771. Mindline is an option, not the hero; we don't front a national service without its sign-off.
 2. **"What happens next" cards (from First Chair):** 3 swipe cards. What a first text or session is actually like, that you can stay anonymous on mindline, that you don't need the "right words".
-3. **Practice with Pip:** Pip is labelled **"practice partner"** and puts on a tiny headset: "Pretend I'm the person at mindline. Say it however it comes out." 2–3 gentle, realistic turns.
+3. **Practice with Pip:** Pip is labelled **"practice partner"** and puts on a tiny headset: "Pretend I'm your counsellor. Say it however it comes out." The role label always reads "practice partner · not mindline / not your counsellor". 2–3 gentle, realistic turns.
 4. **Stuck?** Tap Pip's wing for a 5-word starter. You still say it your way.
 5. **Your line, polished by you:** Pip proudly repeats **your** best sentence back (parrots repeat, that's the joke and the point) and shows it side by side with your first try. Optional light tweaks. You stay the author.
-6. **Send it for real (the wow):** one tap copies your sentence and opens the real mindline 1771 WhatsApp / counsellor email / parent chat. Paste and send. Your text is never put in a URL.
+6. **Send it for real (the wow):** one tap copies your sentence and opens the real counsellor booking/email, the parent chat, or mindline 1771 WhatsApp. Paste and send. Your text is never put in a URL.
 7. **Next day (optional):** "Did you send it?" Pip does a tiny celebration either way and offers a gentle second try.
 
 ## Safety: the Two-Beat gate

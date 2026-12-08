@@ -178,3 +178,19 @@ Checked 8 December 2026. Sources below were opened in the browser; a public abst
 - **Citation / opened:** Dippel, A., Brosschot, J. F., & Verkuil, B. (2024; published online 14 November 2023). “Effects of Worry Postponement on Daily Worry: a Meta-Analysis.” *International Journal of Cognitive Therapy* 17, 160–178. https://doi.org/10.1007/s41811-023-00193-x; publisher abstract https://link.springer.com/article/10.1007/s41811-023-00193-x.
 - **Finding:** Seven randomized trials, N=999, including 250 for whom worry was burdensome. Compared with worry registration, small effects on worry duration **d=0.313** and frequency **d=0.189**; long-term follow-up lacking.
 - **Safe slide:** “A meta-analysis of seven trials found small reductions in daily worry duration and frequency compared with worry registration.” **Do not claim:** youth-specific or lasting benefit, a clinical cure, or that the unrelated PMC RCT is this meta-analysis.
+
+## Round 3: NYMHS age bands
+
+- **VERIFIED — age-band values, with access qualification.** The indexed full-text extract of Subramaniam et al., *Asian Journal of Psychiatry* 105 (2025), 104405, [DOI](https://doi.org/10.1016/j.ajp.2025.104405), Table 2, displays severe and extremely severe anxiety symptoms as follows. The DOI page itself returned an access error when opened in this check; these values were read from the search-indexed article text, not a successfully opened publisher page.
+
+  | Age | Anxiety cases, N | Unweighted % | Weighted % |
+  |---|---:|---:|---:|
+  | 15–19 | 231 | 36.6 | 33.8 |
+  | 20–24 | 225 | 33.5 | 34.1 |
+  | 25–29 | 178 | 28.1 | 25.2 |
+  | 30–35 | 151 | 22.8 | 20.2 |
+
+  The article extract says DASS-21 measured symptoms in the preceding week; these are symptom scores, not diagnoses. The population sampled was Singapore residents aged 15–35, with fieldwork October 2022–June 2023. The 33.8% and 34.1% are weighted estimates, not the raw proportions of the participants.
+- **VERIFIED — overall 30.6%.** A [government-hosted presentation, page 21](https://isomer-user-content.by.gov.sg/151/c792ed84-9589-4520-b714-922229d17e8c/bridging-research-and-communities-advancing-mental-health-policy-through-epidemiological-studies.pdf#page=21) lists youths aged 15–35: depression 14.9%, anxiety 27.0%, stress 12.9%, **any one 30.6%**, and all three 8.1%, for severe and very severe symptoms. A [third-party copy of the 19 September 2024 IMH media release](https://id.scribd.com/document/910736191/Nymhs-Press-Release-Final19sep2024) calls this severe or extremely severe depression, anxiety and/or stress, and states symptoms do not necessarily indicate a mental disorder. The original IMH PDF redirected to the IMH homepage in this check; [MOH's contemporaneous release](https://www.moh.gov.sg/newsroom/whole-of-society-efforts-to-support-mental-health-and-well-being-of-youths-in-singapore/) corroborates approximately one in three.
+- **Safe slide wording:** “In Singapore's National Youth Mental Health Study, an estimated 33.8% of residents aged 15–19 and 34.1% aged 20–24 scored in the severe or extremely severe range for anxiety symptoms in the previous week (weighted estimates; not diagnoses). Across ages 15–35, 30.6% reported severe or extremely severe symptoms of depression, anxiety and/or stress.” Cite Subramaniam et al. Table 2 and the IMH release or government presentation respectively.
+- **PACK check:** `hack/finalists/worry-bird/PACK.md:14` and `:72` contain both age-band figures. The figures and age bands need no numerical correction; if greater precision is wanted, change “of participants” to “an estimated … of Singapore residents” and identify the estimates as weighted at line 14 too. No other finalist PACK contains either figure.
