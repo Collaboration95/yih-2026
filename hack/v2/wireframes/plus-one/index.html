@@ -98,7 +98,9 @@
   .move-item { display: flex; align-items: center; gap: 10px; font-size: 14px; font-weight: 650; line-height: 1.25; }
   .move-num { width: 23px; height: 23px; flex: none; border-radius: 50%; background: var(--accent-soft); color: var(--accent-ink); font-size: 12.5px; font-weight: 800; display: grid; place-items: center; }
   .wing-guard { padding: 9px 11px; border-radius: 11px; background: var(--soft); font-size: 12.5px; font-weight: 700; color: var(--ink); text-align: center; }
-  .status-note { font-size: 12px; font-weight: 650; color: var(--accent-ink); min-height: 16px; text-align: center; }
+  .status-note { font-size: 12px; font-weight: 650; color: var(--muted); min-height: 16px; text-align: center; }
+  .status-note.is-live { color: var(--accent-ink); }
+  .status-note:empty { display: none; }
   .equal-row { width: 100%; display: grid; grid-template-columns: 1fr 1fr; gap: 9px; }
 
   /* Screen 4: Doorway */
@@ -206,11 +208,11 @@
         <button class="chip" data-chip="Just walk me to the door" aria-pressed="false" type="button">Just walk me to the door</button>
       </div>
       <div class="preview-wrap">
-        <div class="preview-lbl"><span>What your friend will see</span><span>No reason shared</span></div>
+        <div class="preview-lbl"><span>What your friend will see</span></div>
         <div class="pass-ticket" aria-live="polite">
           <div class="ticket-top">
             <span class="ticket-badge">+1 PASS</span>
-            <span class="ticket-lock">Generic invite</span>
+            <span class="ticket-lock">No reason shared</span>
           </div>
           <p class="ticket-msg" id="ticketMsg">"Can you come with me somewhere on Wed? Zero questions."</p>
           <div class="place-row" role="group" aria-label="Neutral meeting place">
@@ -247,10 +249,12 @@
         </ol>
         <p class="wing-guard">You're a friend, not their counsellor.</p>
       </div>
-      <div class="status-note" id="friendNote" aria-live="polite"></div>
-      <div class="equal-row">
-        <button class="btn-primary" id="canComeBtn" type="button">I can come</button>
-        <button class="btn-equal-alt" id="cantBtn" type="button">I can't today</button>
+      <div class="stack-actions">
+        <div class="equal-row">
+          <button class="btn-primary" id="canComeBtn" type="button">I can come</button>
+          <button class="btn-equal-alt" id="cantBtn" type="button">I can't today</button>
+        </div>
+        <div class="status-note" id="friendNote" aria-live="polite">No explanation needed.</div>
       </div>
     </section>
 
@@ -265,7 +269,7 @@
           <div class="door-dest"><span id="doorDest">School counsellor booking</span><span>Local only</span></div>
           <p class="door-line" id="doorLine">"Hi, struggling since poly FYP &amp; prelims. Can I book a slot this week?"</p>
           <button class="btn-secondary" id="copyOpenBtn" type="button">Copy line &amp; open booking</button>
-          <div class="status-note" id="copyNote" aria-live="polite"></div>
+          <div class="status-note is-live" id="copyNote" aria-live="polite"></div>
         </div>
         <details class="drawer" id="rehearseDrawer">
           <summary><span>Practise first line (optional)</span><span class="drawer-chev" aria-hidden="true">▾</span></summary>
@@ -304,7 +308,7 @@
       <div class="proof-card">
         <div class="proof-top">
           <label class="proof-q" for="actualRange">How awkward was it, really?</label>
-          <span class="demo-tag" id="demoTag">Demo</span>
+          <span class="demo-tag" id="demoTag">Demo bars</span>
         </div>
         <div class="bar-row">
           <span class="bar-lbl">Guessed</span>
@@ -408,7 +412,7 @@
   };
 
   function pangoSVG(mode) {
-    const heights = { "armoured-s1": 88, "armoured-sm": 78, walk: 108, "walk-sm": 86, win: 148, still: 132 };
+    const heights = { "armoured-s1": 106, "armoured-sm": 94, walk: 122, "walk-sm": 110, win: 156, still: 132 };
     const pose = mode.startsWith("armoured") ? "armoured" : mode.startsWith("walk") ? "walk" : mode;
     const h = heights[mode] || 110;
     const baseW = pose === "win" ? 230 : pose === "walk" ? 216 : 186;
@@ -587,7 +591,7 @@
     $("barActual").style.setProperty("--actual-pct", `${n * 10}%`);
     $("barActual").classList.toggle("anim", !userEdited);
     $("numActual").textContent = `${n}/10`;
-    $("demoTag").textContent = userEdited ? "Yours" : "Demo";
+    $("demoTag").textContent = userEdited ? "Yours" : "Demo bars";
     $("demoTag").classList.toggle("is-user", userEdited);
   }
 
@@ -629,10 +633,10 @@
   $("actualRange").addEventListener("input", e => applyActual(e.target.value, true));
   document.querySelectorAll("[data-next]").forEach(b => b.addEventListener("click", () => go(idx + 1)));
   document.querySelectorAll("[data-safety]").forEach(b => b.addEventListener("click", openSafety));
-  $("sendPassBtn").addEventListener("click", () => { solo = false; $("actPill").textContent = STEPS[stepKey].act; $("friendNote").textContent = ""; go(2); });
+  $("sendPassBtn").addEventListener("click", () => { solo = false; $("actPill").textContent = STEPS[stepKey].act; $("friendNote").textContent = "No explanation needed."; $("friendNote").classList.remove("is-live"); go(2); });
   $("soloBtn").addEventListener("click", () => { solo = true; $("actPill").textContent = "Walked in on your own"; go(3); });
   $("canComeBtn").addEventListener("click", () => { solo = false; $("actPill").textContent = STEPS[stepKey].act; go(3); });
-  $("cantBtn").addEventListener("click", () => { $("friendNote").textContent = "Reply in chat — no explanation needed."; });
+  $("cantBtn").addEventListener("click", () => { $("friendNote").textContent = "Reply in chat — no explanation needed."; $("friendNote").classList.add("is-live"); });
   $("copyOpenBtn").addEventListener("click", () => {
     const txt = $("doorLine").textContent.replace(/^"|"$/g, "");
     if (navigator.clipboard?.writeText) navigator.clipboard.writeText(txt).catch(() => {});
