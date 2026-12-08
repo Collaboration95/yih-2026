@@ -33,3 +33,4 @@
 - 2026-12-08 12:43 review: astra-gen2-reach-out (Best=FLAG: Liu is an average gap, so don't show an individual friend's score as proof; Dial Dare & Chope Flip KEEP). GLOBAL CORRECTION: CHAT webchat is unavailable → use CHAT assessment booking.
 - 2026-12-08 12:43 review: astra-gen2-friend-coach (Hi-Lite=FLAG: drop cloud fallback or be explicit, show adult takeover in crisis, label as adaptation of HAILEY; First 3 Replies card game KEEP; SqueakBot KILL).
 - 2026-12-08 12:44 review: astra-gen2-self-distancing (Flipside KEEP as optional module; Field Note/nature-doc narrator KILL: invents facts + mockery risk).
+- 2026-12-08 12:44 review: astra-gen2-worry-bird (Best=FLAG; Telegram delivery KILL: worries sit in Telegram cloud. Exam Eve = strongest variant; student must correct suggested groups; drop the 'Worry Reality Rate' as a validated score). Supports merging into Curtain Call as an on-device app.
